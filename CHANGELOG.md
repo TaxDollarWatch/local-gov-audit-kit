@@ -5,6 +5,14 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.2.0] — 2026-12-24
+### Added
+- **Legal Reference Guides (`legal/`):** Added `legal/50_STATE_LEGAL_MATRIX.md` (50-state + D.C. public-records, anti-SLAPP, privacy, and speech-defense matrix, including the 10 Universal All-50-State Guardrails) and `legal/FEDERAL_LEGAL_FRAMEWORK.md` (federal legal framework and practical defense checklist).
+- **Legal Safeguards (All 50 States & Federal):** Added a concise safeguards summary to `README.md`, `PLAYBOOK.md`, `TEAM_SETUP.md`, `/ai`, and `/ai.txt`: the 10 Universal All-50-State Guardrails plus key federal bright lines (never allege crime, fraud, or intent; never publish individuals' home addresses or personal contact details; check state public-records residency, ID, and commercial-use rules before filing; extra care in states with no anti-SLAPP statute; strictly public, unauthenticated portals only; no commercial or solicitation use of donor lists; never seek or publish DPPA, HIPAA, FERPA, or confidential IRS tax-return data; never condition publication on anything), with the MIT "AS IS" / educational-only, not-legal-advice disclaimer and links to both legal guides.
+- **README Structure:** Updated the repository structure listing to include `CHANGELOG.md` and the `legal/` guides.
+
+---
+
 ## [1.1.0] — 2026-12-24
 ### Added
 - **Turnkey Bot-Team Setup (`TEAM_SETUP.md`):** Added a 3-line *First 5 Minutes* launch block, copy-paste starter prompts for both single-chat AI and a streamlined 5-bot multi-agent team, and guidance on when to expand to 9 bots for large counties.
