@@ -57,6 +57,8 @@ When primary records confirm a serious anomaly, **sequence matters**:
 
 ## Multi-Agent Hub-and-Spoke Architecture (Optional Blueprint)
 
+> **Want a zero-confusion, copy-paste setup?** See [`TEAM_SETUP.md`](./TEAM_SETUP.md) for the 3-line "First 5 Minutes" launch block, turnkey single-chat and 5-bot core team role cards, hands-off governance rules (starting with *Zero Confusion, Zero Discouragement*), and guidance on expanding to 9 bots for larger counties.
+
 If you run this workflow with AI agents, avoid one overloaded generalist bot. Split responsibilities into a **hub-and-spoke unit**:
 - **Coordinator Agent (Hub / Chief of Staff):** The only agent the human operator talks to; decomposes tasks, routes work, enforces gates, and batches human approvals.
 - **Operations Tracker:** Sole writer to `board.md` and `decisions.md`; tracks FOIA deadlines, spots stalls, and maintains the living playbook.

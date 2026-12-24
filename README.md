@@ -17,6 +17,8 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
 5. **Neutral Identity From Day One:** Keep personal identity, records-request operations, and public publishing strictly separated.
 
 ## Quickstart
+- **Launch Your AI Audit Team in 5 Minutes ([TEAM_SETUP.md](./TEAM_SETUP.md)):** Hand this link to any single-chat AI (ChatGPT, Claude, Grok, Gemini) or a 5-bot multi-agent team—built around a "Zero Confusion, Zero Discouragement" design rule (no jargon, one bite-sized step at a time if you ever need to click anything) so you only step in for fees, external sends, and verified findings.
+
 1. **Run the Built-In Demo & Test Suite** (synthetic sample data in `examples/`):
    ```bash
    python3 scripts/run_demo.py
@@ -31,11 +33,12 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
    - [`skills/public-records-entity-cross-check/SKILL.md`](./skills/public-records-entity-cross-check/SKILL.md) — Link vendors, principals, donors, officials, and property owners across disparate registries while excluding false-positive homonyms.
 6. **Initialize Your Local Workspace:** Create an isolated working directory for your county (`data/`, `analysis/`, `scripts/`, `notes/`, `board.md`, `decisions.md`, `submissions_log.md`) and start at **Step 1** of `PLAYBOOK.md`.
 
-## Repository Structure (19 Files)
+## Repository Structure (20 Files)
 ```text
 local-gov-audit-kit/
 ├── README.md                                        # Overview, quickstart, and kit structure
 ├── PLAYBOOK.md                                      # Six-step county-agnostic citizen audit gameplan
+├── TEAM_SETUP.md                                    # First-5-Minutes guide, single-chat & 5-bot prompts, hands-off rules
 ├── CASE_STUDIES.md                                  # Five anonymized, rounded illustrative audit patterns
 ├── LICENSE                                          # MIT License (Copyright 2026 TaxDollarWatch)
 ├── examples/
