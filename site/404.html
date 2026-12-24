@@ -22,7 +22,7 @@
         --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
         --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         --header-h: 4.25rem;
-        --max: 72rem;
+        --max: 48rem;
       }
       * { box-sizing: border-box; }
       body {
@@ -37,13 +37,14 @@
       a:hover { color: var(--navy-hover); }
       a:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
       .site-header { position: sticky; top: 0; z-index: 10; background: rgba(248, 249, 251, 0.96); border-bottom: 1px solid var(--line); }
-      .header-inner, .footer-inner, main { width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; }
+      .header-inner, main, .footer-inner { width: min(var(--max), calc(100% - 2rem)); margin-inline: auto; }
       .header-inner { min-height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
       .wordmark { font-family: var(--serif); font-size: 1.35rem; font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
       .site-nav { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 0.55rem 0.75rem; }
       .pill { display: inline-flex; align-items: center; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 0.82rem; padding: 0.28rem 0.65rem; letter-spacing: 0.01em; text-decoration: none; }
       a.pill:hover { border-color: var(--ink); color: var(--ink); }
-      main { padding: 2.25rem 0 3rem; max-width: 46rem; }
+      main { padding: 2.25rem 0 4rem; }
+      .page-card { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--crimson); border-radius: 0; padding: 1.25rem 1.3rem 1.3rem; }
       h1 { font-family: var(--serif); font-size: clamp(2rem, 4.2vw, 3.15rem); line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 1rem; }
       p { color: var(--slate); }
       .kicker { margin: 0 0 0.6rem; color: var(--crimson); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
@@ -55,11 +56,12 @@
       .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin: 0; }
       .footer-links a { color: var(--navy); font-size: 0.95rem; line-height: 1.4; text-decoration: none; }
       .footer-links a:hover { color: var(--navy-hover); text-decoration: underline; }
-      .footer-notes { margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--line); max-width: 42rem; }
+      .footer-notes { margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
       .disclaimer { margin: 0; color: var(--muted); font-size: 0.84rem; line-height: 1.55; }
       @media (max-width: 560px) {
-        .header-inner, .footer-inner, main { width: min(var(--max), calc(100% - 1.25rem)); }
+        .header-inner, main, .footer-inner { width: min(var(--max), calc(100% - 1.25rem)); }
         .wordmark { font-size: 1.15rem; }
+        .page-card { padding: 1.1rem 0.95rem 1.15rem; }
         h1 { font-size: 2rem; }
       }
     </style>
@@ -75,13 +77,15 @@
       </div>
     </header>
     <main>
-      <p class="kicker">Page not found</p>
-      <h1>This page is not on TaxDollarWatch</h1>
-      <p>The address may be mistyped, or the page may have moved. You can return to the home page or open the playbook for your AI.</p>
-      <p class="links">
-        <a href="/">Back to TaxDollarWatch</a>
-        <a href="/ai">Open the AI playbook</a>
-      </p>
+      <section class="page-card">
+        <p class="kicker">Page not found</p>
+        <h1>This page is not on TaxDollarWatch</h1>
+        <p>The address may be mistyped, or the page may have moved. You can return to the home page or open the playbook for your AI.</p>
+        <p class="links">
+          <a href="/">Back to TaxDollarWatch</a>
+          <a href="/ai">Open the AI playbook</a>
+        </p>
+      </section>
     </main>
     <footer class="site-footer">
       <div class="footer-inner">
