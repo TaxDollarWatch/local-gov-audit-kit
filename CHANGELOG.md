@@ -5,6 +5,10 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.3.0] — 2026-12-24
+### Added
+- **Proof-of-Existence Timestamps (`docs/PROOF_OF_EXISTENCE.md`):** Added an 11th-grade plain-English guide to creating free, Bitcoin-anchored SHA-256 timestamps with OpenTimestamps (zero wallet, zero personal data on-chain) so citizen auditors can prove downloaded public records existed untouched on a given date—plus a mandatory privacy/takedown warning for optional self-directed IPFS/Arweave archiving.
+
 ## [1.2.0] — 2026-12-24
 ### Added
 - **Legal Reference Guides (`legal/`):** Added `legal/50_STATE_LEGAL_MATRIX.md` (50-state + D.C. public-records, anti-SLAPP, privacy, and speech-defense matrix, including the 10 Universal All-50-State Guardrails) and `legal/FEDERAL_LEGAL_FRAMEWORK.md` (federal legal framework and practical defense checklist).

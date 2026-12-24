@@ -32,8 +32,9 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
    - [`skills/reproducible-data-analysis/SKILL.md`](./skills/reproducible-data-analysis/SKILL.md) — Acquire, clean, join, and assert public datasets with deterministic scripts.
    - [`skills/public-records-entity-cross-check/SKILL.md`](./skills/public-records-entity-cross-check/SKILL.md) — Link vendors, principals, donors, officials, and property owners across disparate registries while excluding false-positive homonyms.
 6. **Initialize Your Local Workspace:** Create an isolated working directory for your county (`data/`, `analysis/`, `scripts/`, `notes/`, `board.md`, `decisions.md`, `submissions_log.md`) and start at **Step 1** of `PLAYBOOK.md`.
+- **Timestamp Your Evidence (`docs/PROOF_OF_EXISTENCE.md`):** Learn how to create free, tamper-proof Bitcoin-anchored SHA-256 timestamps with [OpenTimestamps](https://opentimestamps.org) (zero wallet, zero personal data on-chain) and why permanent storage (IPFS/Arweave) carries strict takedown and privacy risks.
 
-## Repository Structure (23 Files)
+## Repository Structure (24 Files)
 ```text
 local-gov-audit-kit/
 ├── README.md                                        # Overview, quickstart, and kit structure
@@ -42,6 +43,8 @@ local-gov-audit-kit/
 ├── CASE_STUDIES.md                                  # Five anonymized, rounded illustrative audit patterns
 ├── CHANGELOG.md                                     # Release notes for each kit version
 ├── LICENSE                                          # MIT License (Copyright 2026 TaxDollarWatch)
+├── docs/
+│   └── PROOF_OF_EXISTENCE.md                        # Free OpenTimestamps proof-of-existence guide & privacy warnings
 ├── legal/
 │   ├── 50_STATE_LEGAL_MATRIX.md                     # 50-state (+ D.C.) public-records, speech & privacy matrix
 │   └── FEDERAL_LEGAL_FRAMEWORK.md                   # Federal legal framework & practical defense checklist

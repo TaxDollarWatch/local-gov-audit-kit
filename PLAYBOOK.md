@@ -76,6 +76,7 @@ Only after Steps 2–4 isolate concrete, unanswered questions, file narrow Open 
 - **Strip File Metadata:** Remove `Author`, `Creator`, and local username/path metadata from any PDF, Word, or Excel files you attach (share clean exported PDFs/CSVs).
 - **Use Your Neutral Identity Only:** Submit from your dedicated `<neutral-foia-email>` / neutral alias—never your personal email, phone number, home address, or workplace account.
 - **Let Primary Records Speak:** Attach official government documents and plain-fact timelines rather than personal commentary or speculation.
+- **Tamper-Proof Timestamps (Free, Zero PII On-Chain):** Once a primary-source evidence bundle is locked, create a SHA-256 hash (`sha256sum`) and stamp it with **[OpenTimestamps](https://opentimestamps.org)** (free Bitcoin-anchored `.ots` receipt; the file never leaves your computer and zero personal data goes on-chain). Avoid uploading raw files containing personal addresses, unverified claims, or restricted records to permanent networks like IPFS/Arweave that cannot honor takedown requests. Full guide: [`docs/PROOF_OF_EXISTENCE.md`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/docs/PROOF_OF_EXISTENCE.md).
 
 ### Keeping Your Playbook Up to Date
 - At the start of each new audit phase (or once a week), check [`https://taxdollarwatch.com/version.json`](https://taxdollarwatch.com/version.json) and [`CHANGELOG.md`](./CHANGELOG.md) for newly added forensic screens, portal tips, and methodology upgrades.
