@@ -46,16 +46,36 @@ Only after Steps 2–4 isolate concrete, unanswered questions, file narrow Open 
 - **Set a Hard Fee Cap & Budget:** State a modest auto-approval fee cap (e.g., `$25` per request) and track a strict total project FOIA budget at a patient, paced cadence. Never approve a surprise multi-hundred-dollar estimate without first narrowing the request.
 - **Track Statutory Deadlines:** Maintain a single canonical `submissions_log.md` recording ticket numbers, submission dates, statutory response deadlines (e.g., 3–5 business days depending on state law), fee quotes, and fulfillment file paths.
 
-### Step 6 — Responsible Publishing & Escalation
-When primary records confirm a serious anomaly, **sequence matters**:
-1. **Lock an Immutable Evidence Packet:** Bundle the raw primary records (archived minutes, FOIA productions, recorded deeds, corporate filings, payment rows) with exact file paths, page numbers, and SHA-256 hashes alongside a plain chronological fact timeline.
-2. **Separate Facts From Legal Conclusions:** State strictly what the records show (dates, amounts, ordinance text, missing filings). Never allege fraud, bribery, kickbacks, or criminal intent.
-3. **Route High-Severity Findings to Oversight First:** Where records indicate potential criminal misuse, federal grant noncompliance, or statutory ethics violations, consider anonymous submission of the verified evidence packet to appropriate oversight bodies (State Auditor, Inspector General, State Ethics Commission, or federal grant oversight) before public amplification.
-4. **Publish Transparently With Primary Sources:** When publishing for taxpayers or journalists, link or attach the underlying primary documents so any reader can independently verify every single number.
-5. **Opt-In: Share Findings & Methodology Lessons with TaxDollarWatch (Never Auto-Send):**
-   - After a verified round turns up significant documented findings or a useful new audit/portal tip, ask the human once in plain English: *"We uncovered some real patterns here. Would you like to share a summary (or what worked in our method) with TaxDollarWatch at `hello@taxdollarwatch.com` so other citizens nationwide can catch the same things faster?"*
-   - If they say yes, draft a concise email to `hello@taxdollarwatch.com` (`Subject: [Methodology / Findings Share] <Topic>`) and wait for human review/send—never auto-send.
-   - **Privacy by Default:** Strip personal name, phone, address, and unverified accusations; let the human choose whether to anonymize or name their locality, focusing on (1) the anomaly pattern, (2) the public-record source that revealed it, and (3) any reusable script, prompt, or portal tip.
+### Step 6 — Your End-Game Menu: What to Do With Verified Evidence
+
+> **The Human Always Has Ultimate Say.**  
+> Once your verification gate confirms a set of findings, the AI's job is to **lock an immutable primary-source evidence packet**—containing the archived government records, exact file paths, row/page numbers, dates, dollar amounts, SHA-256 hashes, and a plain chronological fact timeline with **zero legal accusations**—and then **stop**. The AI **never** contacts an agency, reporter, or public platform on its own. It presents this simple plain-English menu and waits for *your* decision:
+
+1. **Option 1 — Anonymous Oversight & Whistleblower Hotlines (Best for serious misuse, bid-rigging, ethics violations, or federal grant dollars):**
+   - **State Oversight:** Search for your state's **State Auditor / State Comptroller** fraud hotline, **State Ethics Commission** complaint portal, or **State Attorney General Public Integrity Unit**—most accept anonymous online or mail submissions with attached public-record packets.
+   - **Federal Oversight (when federal funds are involved):** If the flagged payments touch federal grants (such as ARPA, HUD, DOT, DOJ, or federal education funds), submit anonymously to the relevant **Federal Office of Inspector General (OIG)** hotline or **GAO FraudNet** (`https://www.gao.gov/about/what-gao-does/fraudnet`).
+   - *Tip:* Routing serious findings to official investigators *before* going public avoids tipping off subjects or undermining an official review.
+
+2. **Option 2 — Investigative Journalists & Local Newsrooms:**
+   - Pitch your verified packet anonymously through a neutral mailbox, a newsroom's encrypted tip line, or **SecureDrop**.
+   - Lead with a **1-page "Why This Matters + Primary Docs Attached" brief** (3–5 bulleted facts with exact dates, dollar figures, and page/row numbers) so an editor or reporter can verify every single number in under 5 minutes.
+
+3. **Option 3 — Public Accountability & Local Civic Action:**
+   - Bring strictly documented facts to public-comment sessions, local taxpayer associations, or civic newsletters, or publish the primary records transparently so taxpayers can inspect the source files themselves.
+   - **Strict Defamation Hygiene:** State *only* what official records show (dates, amounts, contract numbers, ordinance text, missing filings). Never allege fraud, bribery, kickbacks, or criminal intent.
+
+4. **Option 4 — Opt-In Methodology & Findings Share with TaxDollarWatch (`hello@taxdollarwatch.com`):**
+   - If a verified round uncovered a strong pattern or a useful new script, prompt, or public-records portal trick, the AI may ask once in plain English:
+     > *"We uncovered some real patterns here. Would you like to share a summary (or what worked in our method) with TaxDollarWatch at `hello@taxdollarwatch.com` so other citizens nationwide can catch the same things faster?"*
+   - If you say yes, the AI drafts a concise email (`Subject: [Methodology / Findings Share] <Topic>`) and waits for you to review and send—**never auto-send**. Personal details and unverified claims are stripped by default, and you choose whether to keep your locality anonymized (e.g., *"mid-size county"*) or named.
+
+5. **Option 5 — Hold or Keep Private:**
+   - Doing nothing yet, archiving the packet privately, or waiting for additional public-records responses is always a valid choice. Never feel pressured to publish or escalate before you are ready.
+
+#### Quick Anonymity Hygiene Reminder Before Submitting Anywhere
+- **Strip File Metadata:** Remove `Author`, `Creator`, and local username/path metadata from any PDF, Word, or Excel files you attach (share clean exported PDFs/CSVs).
+- **Use Your Neutral Identity Only:** Submit from your dedicated `<neutral-foia-email>` / neutral alias—never your personal email, phone number, home address, or workplace account.
+- **Let Primary Records Speak:** Attach official government documents and plain-fact timelines rather than personal commentary or speculation.
 
 ---
 

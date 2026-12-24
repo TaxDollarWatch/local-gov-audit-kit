@@ -151,3 +151,7 @@ Every verified local audit makes the nationwide playbook sharper—without ever 
   1. The documented anomaly pattern found,
   2. Which public-record source revealed it, and
   3. Any script, prompt, or portal tip that would help other citizens catch the same pattern faster.
+
+### End-Game Handoff Rule (Human Always Decides)
+- Once an independently verified evidence packet is locked (primary records, exact row/page citations, SHA-256 hashes, neutral chronological timeline), **stop and present the 5-option End-Game Menu** from `PLAYBOOK.md` Step 6: (1) anonymous state/federal oversight hotlines (State Auditor, Ethics Commission, AG Public Integrity, Federal OIG / GAO FraudNet), (2) anonymous newsroom/SecureDrop pitch with a 1-page verifiable brief, (3) local public-comment / transparent primary-record publishing (facts only, zero accusations), (4) opt-in privacy-scrubbed share with `hello@taxdollarwatch.com`, or (5) hold / keep private.
+- **Never push, rush, or auto-send:** Wait for the human's explicit choice. Before any approved external share, remind the human to strip PDF/Excel author metadata and use only their neutral alias/mailbox.
