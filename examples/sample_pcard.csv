@@ -1,0 +1,65 @@
+txn_id,txn_date,cardholder,department,merchant,gl_code,amount,description
+PC-0001,2025-01-08,Jordan Patel,Facilities,Northstar Office Goods,5210,312.45,Printer paper and toner
+PC-0002,2025-01-10,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,1240.00,Network cables
+PC-0003,2025-01-15,Taylor Brooks,Parks,Harborview Landscaping,5410,865.20,Mulch delivery
+PC-0004,2025-01-17,Alex Rivera,Public Works,Riverbend Supplies Corp,5215,148.90,Safety gloves
+PC-0005,2025-01-22,Riley Chen,Finance,Northstar Office Goods,5210,96.30,Desk organizers
+PC-0006,2025-01-24,Jordan Patel,Facilities,Riverbend Supplies Corp,5215,2210.00,Cleaning equipment
+PC-0007,2025-01-29,Casey Morgan,Information Technology,Pinecone IT Solutions,5320,2310.00,Laptop accessories
+PC-0008,2025-02-03,Taylor Brooks,Parks,Northstar Office Goods,5210,410.75,Field office supplies
+PC-0009,2025-02-05,Alex Rivera,Public Works,Maple Ridge Hardware Depot,5220,1875.00,Traffic cones
+PC-0010,2025-02-07,Riley Chen,Finance,Birch Street Cafe,5230,184.50,Budget meeting refreshments
+PC-0011,2025-02-12,Jordan Patel,Facilities,Northstar Office Goods,5210,980.00,Filing cabinets
+PC-0012,2025-02-12,Jordan Patel,Facilities,Northstar Office Goods,5210,915.40,Chairs
+PC-0013,2025-02-14,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,640.00,USB drives
+PC-0014,2025-02-19,Taylor Brooks,Parks,Harborview Landscaping,5410,2890.00,Riding mower repair
+PC-0015,2025-02-21,Alex Rivera,Public Works,Riverbend Supplies Corp,5215,760.00,Work lights
+PC-0016,2025-02-26,Riley Chen,Finance,Northstar Office Goods,5210,1120.00,Copier lease supplies
+PC-0017,2025-02-26,Riley Chen,Finance,Northstar Office Goods,5210,1295.00,Shredder and supplies
+PC-0018,2025-03-03,Jordan Patel,Facilities,Cedar Mill Lumber Yard,5220,1740.60,Lumber for repairs
+PC-0019,2025-03-05,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,1180.00,Monitor replacements
+PC-0020,2025-03-05,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,1250.00,Docking stations
+PC-0021,2025-03-07,Taylor Brooks,Parks,Northstar Office Goods,5210,225.10,Signage supplies
+PC-0022,2025-03-12,Alex Rivera,Public Works,Maple Ridge Hardware Depot,5220,2380.00,Power tools
+PC-0023,2025-03-14,Riley Chen,Finance,Birch Street Cafe,5230,142.80,Training refreshments
+PC-0024,2025-03-19,Jordan Patel,Facilities,Riverbend Supplies Corp,5215,530.25,Light bulbs
+PC-0025,2025-03-21,Casey Morgan,Information Technology,Northstar Office Goods,5210,1890.00,Office chairs
+PC-0026,2025-03-26,Taylor Brooks,Parks,Harborview Landscaping,5410,1120.00,Irrigation parts
+PC-0027,2025-03-28,Alex Rivera,Public Works,Riverbend Supplies Corp,5215,3420.00,Generator rental
+PC-0028,2025-04-02,Riley Chen,Finance,Northstar Office Goods,5210,88.40,Binders
+PC-0029,2025-04-04,Jordan Patel,Facilities,Cedar Mill Lumber Yard,5220,640.00,Plywood
+PC-0030,2025-04-09,Casey Morgan,Information Technology,Pinecone IT Solutions,5320,975.00,Software subscription
+PC-0031,2025-04-11,Taylor Brooks,Parks,Northstar Office Goods,5210,1540.00,Picnic tables
+PC-0032,2025-04-14,Jordan Patel,Facilities,Northstar Office Goods,5210,2310.00,Office furniture order A
+PC-0033,2025-04-14,Jordan Patel,Facilities,Northstar Office Goods,5210,2280.00,Office furniture order B
+PC-0034,2025-04-14,Jordan Patel,Facilities,Northstar Office Goods,5210,2250.00,Office furniture order C
+PC-0035,2025-04-16,Alex Rivera,Public Works,Maple Ridge Hardware Depot,5220,415.30,Fasteners
+PC-0036,2025-04-18,Riley Chen,Finance,Birch Street Cafe,5230,210.00,Audit team lunch
+PC-0037,2025-04-23,Taylor Brooks,Parks,Harborview Landscaping,5410,780.00,Seed and fertilizer
+PC-0038,2025-04-25,Jordan Patel,Facilities,Riverbend Supplies Corp,5215,1340.00,Floor care supplies
+PC-0039,2025-04-30,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,1620.00,Wireless access point
+PC-0040,2025-05-02,Alex Rivera,Public Works,Northstar Office Goods,5210,690.00,Field clipboards
+PC-0041,2025-05-06,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,2200.00,Workstation order A
+PC-0042,2025-05-06,Casey Morgan,Information Technology,Pinecone IT Solutions,5320,2150.00,Software licenses order B
+PC-0043,2025-05-07,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,2100.00,Workstation order C
+PC-0044,2025-05-09,Riley Chen,Finance,Northstar Office Goods,5210,375.60,Envelopes
+PC-0045,2025-05-14,Taylor Brooks,Parks,Harborview Landscaping,5410,2460.00,Playground mulch
+PC-0046,2025-05-16,Jordan Patel,Facilities,Cedar Mill Lumber Yard,5220,890.00,Trim boards
+PC-0047,2025-05-21,Alex Rivera,Public Works,Riverbend Supplies Corp,5215,1125.00,Barricades
+PC-0048,2025-05-23,Casey Morgan,Information Technology,Pinecone IT Solutions,5320,480.00,Backup drives
+PC-0049,2025-05-28,Riley Chen,Finance,Northstar Office Goods,5210,1990.00,Label printers
+PC-0050,2025-06-02,Taylor Brooks,Parks,Northstar Office Goods,5210,560.00,Recreation supplies
+PC-0051,2025-06-04,Jordan Patel,Facilities,Northstar Office Goods,5210,3100.00,Conference table
+PC-0052,2025-06-06,Alex Rivera,Public Works,Maple Ridge Hardware Depot,5220,1240.00,Hand tools
+PC-0053,2025-06-11,Casey Morgan,Information Technology,Pinecone IT Solutions,5310,2480.00,Tablet devices
+PC-0054,2025-06-13,Riley Chen,Finance,Birch Street Cafe,5230,96.75,Staff meeting refreshments
+PC-0055,2025-06-18,Taylor Brooks,Parks,Harborview Landscaping,5410,1330.00,Sprinkler heads
+PC-0056,2025-06-20,Jordan Patel,Facilities,Riverbend Supplies Corp,5215,720.40,Paint supplies
+PC-0057,2025-06-25,Casey Morgan,Information Technology,Northstar Office Goods,5210,840.00,Keyboard replacements
+PC-0058,2025-06-27,Alex Rivera,Public Works,Riverbend Supplies Corp,5215,410.00,Marking paint
+PC-0059,2025-07-02,Riley Chen,Finance,Northstar Office Goods,5210,1180.00,Storage boxes
+PC-0060,2025-07-02,Riley Chen,Finance,Northstar Office Goods,5210,1045.00,Shelving
+PC-0061,2025-07-09,Jordan Patel,Facilities,Northstar Office Goods,5210,1500.00,Waiting room chairs
+PC-0062,2025-07-16,Jordan Patel,Facilities,Northstar Office Goods,5210,1600.00,Waiting room tables
+PC-0063,2025-07-11,Taylor Brooks,Parks,Harborview Landscaping,5410,2999.00,Trailer rental
+PC-0064,2025-07-18,Casey Morgan,Information Technology,Pinecone IT Solutions,5320,299.99,Headset replacements

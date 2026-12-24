@@ -1,0 +1,41 @@
+contribution_id,donation_date,donor_name,donor_address,recipient,amount
+DN-0001,2024-02-20,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Comm. Elena Vance,1000.00
+DN-0002,2024-03-15,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",Chair Diane Foster,1500.00
+DN-0003,2024-04-03,Avery Quinn,"27 Birch Ln, Oakridge, XX 99005",Comm. Marcus Bell,250.00
+DN-0004,2024-06-06,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Comm. Marcus Bell,1000.00
+DN-0005,2024-07-12,Paving Co Maple Ridge,"88 Oak St, Oakridge, XX 99002",Comm. Owen Grant,1500.00
+DN-0006,2024-08-08,Cedar Creek Advisory & Consulting Group,"15 Cedar Blvd, Oakridge, XX 99003",Chair Diane Foster,750.00
+DN-0007,2024-09-02,Morgan Ellis,"53 Oak St, Oakridge, XX 99002",Comm. Elena Vance,100.00
+DN-0008,2024-10-30,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Chair Diane Foster,1500.00
+DN-0009,2024-11-20,Maple Ridge Paving LLC,"88 Oak St, Oakridge, XX 99002",Comm. Elena Vance,2000.00
+DN-0010,2024-12-05,Aspen Ridge Security LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",Comm. Marcus Bell,500.00
+DN-0011,2025-01-14,Summit Bakery Services,"140 Maple Ave, Oakridge, XX 99006",Comm. Owen Grant,300.00
+DN-0012,2025-02-11,Riverbend Supplies Corp,"220 Birch Ln, Oakridge, XX 99005",Chair Diane Foster,400.00
+DN-0013,2025-03-07,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Comm. Owen Grant,1000.00
+DN-0014,2025-04-10,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",Comm. Marcus Bell,1500.00
+DN-0015,2025-04-22,Oakridge Charter School,"210 Cedar Blvd, Oakridge, XX 99003",Comm. Elena Vance,200.00
+DN-0016,2025-05-19,Jamie Hollis,"71 Birch Ln, Oakridge, XX 99009",Chair Diane Foster,150.00
+DN-0017,2025-06-02,Silver Oak Builders Inc,"9 Maple Ave, Oakridge, XX 99006",Comm. Marcus Bell,1200.00
+DN-0018,2025-07-09,Riverbend Supplies Corp,"220 Birch Ln, Oakridge, XX 99005",Comm. Owen Grant,400.00
+DN-0019,2025-08-28,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Comm. Elena Vance,1000.00
+DN-0020,2025-08-15,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",Chair Diane Foster,1500.00
+DN-0021,2025-09-10,Cedar Creek Advisory & Consulting Group,"15 Cedar Blvd, Oakridge, XX 99003",Comm. Marcus Bell,750.00
+DN-0022,2025-09-25,Harborview Landscaping,"501 Maple Ave, Oakridge, XX 99001",Comm. Owen Grant,350.00
+DN-0023,2025-10-08,Drew Callahan,"6 Oak St, Oakridge, XX 99008",Comm. Elena Vance,100.00
+DN-0024,2025-11-03,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Chair Diane Foster,1500.00
+DN-0025,2025-11-18,Lakeshore Survey Partners LLC,"62 Maple Ave, Oakridge, XX 99006",Comm. Marcus Bell,600.00
+DN-0026,2025-12-02,Meadowbrook Legal Group,"18 Oak St, Oakridge, XX 99002",Comm. Owen Grant,800.00
+DN-0027,2025-12-09,Foxglove Mailing Services,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",Chair Diane Foster,250.00
+DN-0028,2025-12-15,Willow Lane Printing LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",Comm. Elena Vance,300.00
+DN-0029,2024-05-21,Pinecone IT Solutions,"77 Birch Ln, Oakridge, XX 99009",Comm. Marcus Bell,500.00
+DN-0030,2024-09-17,Summit Transit Services,"300 Cedar Blvd, Oakridge, XX 99007",Chair Diane Foster,700.00
+DN-0031,2025-01-28,Northstar Office Goods,"44 Oak St, Oakridge, XX 99008",Comm. Owen Grant,200.00
+DN-0032,2025-03-12,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",Comm. Marcus Bell,500.00
+DN-0033,2025-07-22,Avery Quinn,"27 Birch Ln, Oakridge, XX 99005",Chair Diane Foster,250.00
+DN-0034,2025-10-21,Silver Oak Builders Inc,"9 Maple Ave, Oakridge, XX 99006",Comm. Elena Vance,1000.00
+DN-0035,2024-01-30,Morgan Ellis,"53 Oak St, Oakridge, XX 99002",Comm. Owen Grant,100.00
+DN-0036,2025-05-27,Harborview Landscaping,"501 Maple Ave, Oakridge, XX 99001",Comm. Marcus Bell,350.00
+DN-0037,2024-11-06,Ironwood Staffing Agency,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",Comm. Elena Vance,150.00
+DN-0038,2025-02-25,Thistledown Courier Co,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",Chair Diane Foster,150.00
+DN-0039,2025-06-17,Bramble Hill Document Scanning,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",Comm. Owen Grant,150.00
+DN-0040,2024-08-27,Jamie Hollis,"71 Birch Ln, Oakridge, XX 99009",Comm. Marcus Bell,150.00

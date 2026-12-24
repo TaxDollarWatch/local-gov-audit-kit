@@ -1,0 +1,31 @@
+award_id,award_date,vendor_name,vendor_id,department,amount,contract_title
+AWD-0001,2024-01-20,Maple Ridge Paving Co,V-10077,Public Works,1250000.00,Annual road resurfacing
+AWD-0002,2024-02-15,Bluebell Civil Engineering LLC,V-10040,Public Works,480000.00,Bridge inspection program
+AWD-0003,2024-03-06,Silver Oak Builders LLC,V-10115,Facilities,910000.00,Library renovation
+AWD-0004,2024-03-19,Summit Transit Services,V-10123,Transit,365000.00,Paratransit operations
+AWD-0005,2024-04-09,Cedar Creek Consulting Inc,V-10088,Planning,145000.00,Comprehensive plan update
+AWD-0006,2024-05-08,Maple Ridge Paving Co,V-10077,Public Works,620000.00,Sidewalk replacement
+AWD-0007,2024-05-22,Harborview Landscaping,V-10144,Parks,88000.00,Park grounds maintenance
+AWD-0008,2024-06-10,Bluebell Civil Engineering LLC,V-10040,Public Works,310000.00,Drainage improvements design
+AWD-0009,2024-06-25,Pinecone IT Solutions,V-10137,Information Technology,240000.00,Network modernization
+AWD-0010,2024-07-16,Riverbend Supplies Corp,V-10101,Facilities,64000.00,Janitorial supplies contract
+AWD-0011,2024-08-13,Meadowbrook Legal Group,V-10151,County Attorney,120000.00,Outside counsel services
+AWD-0012,2024-09-14,Maple Ridge Paving Co,V-10077,Public Works,540000.00,Parking lot paving
+AWD-0013,2024-10-22,Bluebell Civil Engineering LLC,V-10040,Utilities,275000.00,Water line design
+AWD-0014,2024-11-05,Aspen Ridge Security LLC,V-10168,Facilities,96000.00,Building security services
+AWD-0015,2024-11-19,Willow Lane Printing LLC,V-10160,Communications,42000.00,Public notice printing
+AWD-0016,2024-12-10,Lakeshore Survey Partners LLC,V-10042,Public Works,73000.00,Right-of-way surveys
+AWD-0017,2025-01-14,Cedar Creek Consulting Inc,V-10088,Planning,160000.00,Parks master plan
+AWD-0018,2025-01-30,Maple Ridge Paving Co,V-10077,Public Works,710000.00,Intersection improvements
+AWD-0019,2025-02-18,Silver Oak Builders LLC,V-10115,Facilities,480000.00,Animal shelter expansion
+AWD-0020,2025-03-05,Bluebell Civil Engineering LLC,V-10040,Public Works,295000.00,Traffic signal design
+AWD-0021,2025-03-25,Summit Transit Services,V-10123,Transit,410000.00,Route operations
+AWD-0022,2025-04-15,Pinecone IT Solutions,V-10137,Information Technology,185000.00,Help desk services
+AWD-0023,2025-05-06,Harborview Landscaping,V-10144,Parks,52000.00,Irrigation repair
+AWD-0024,2025-06-18,Maple Ridge Paving Co,V-10077,Public Works,665000.00,Curb and gutter replacement
+AWD-0025,2025-07-08,Northstar Office Goods,V-10130,Finance,38000.00,Office supplies contract
+AWD-0026,2025-08-19,Bluebell Civil Engineering LLC,V-10040,Utilities,330000.00,Pump station design
+AWD-0027,2025-09-09,Cedar Creek Consulting Inc,V-10088,Planning,125000.00,Economic development strategy
+AWD-0028,2025-10-02,Maple Ridge Paving Co,V-10077,Public Works,590000.00,Rural road paving
+AWD-0029,2025-10-28,Meadowbrook Legal Group,V-10151,County Attorney,95000.00,Litigation support
+AWD-0030,2025-11-12,Bluebell Civil Engineering LLC,V-10040,Public Works,260000.00,Culvert design

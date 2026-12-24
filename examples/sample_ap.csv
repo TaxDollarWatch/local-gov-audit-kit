@@ -1,0 +1,73 @@
+payment_id,payment_date,vendor_id,vendor_name,vendor_address,po_number,department,amount,description
+AP-0001,2024-01-12,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",PO-24011,Public Works,18750.00,Bridge inspection services
+AP-0002,2024-01-19,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",PO-24015,Public Works,142300.00,Road resurfacing progress payment
+AP-0003,2024-01-26,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",,Planning,47250.00,Comprehensive plan consulting
+AP-0004,2024-02-02,V-10101,Riverbend Supplies Corp,"220 Birch Ln, Oakridge, XX 99005",PO-24022,Facilities,3420.75,Janitorial supplies
+AP-0005,2024-02-09,V-10115,Silver Oak Builders LLC,"9 Maple Ave, Oakridge, XX 99006",PO-24027,Facilities,86400.00,Library renovation progress payment
+AP-0006,2024-02-16,V-10123,Summit Transit Services,"300 Cedar Blvd, Oakridge, XX 99007",PO-24030,Transit,22150.00,Paratransit operations
+AP-0007,2024-02-23,V-10130,Northstar Office Goods,"44 Oak St, Oakridge, XX 99008",PO-24033,Finance,1284.60,Office supplies
+AP-0008,2024-03-01,V-10137,Pinecone IT Solutions,"77 Birch Ln, Oakridge, XX 99009",PO-24038,Information Technology,15600.00,Network hardware
+AP-0009,2024-03-08,V-10144,Harborview Landscaping,"501 Maple Ave, Oakridge, XX 99001",PO-24041,Parks,9875.00,Park grounds maintenance
+AP-0010,2024-03-15,V-10151,Meadowbrook Legal Group,"18 Oak St, Oakridge, XX 99002",PO-24045,County Attorney,6400.00,Outside counsel services
+AP-0011,2024-03-22,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",,Planning,48990.00,Zoning ordinance review
+AP-0012,2024-04-05,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",,Public Works,96500.00,Emergency pavement repair
+AP-0013,2024-04-12,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",PO-24052,Public Works,24300.00,Drainage design
+AP-0014,2024-04-19,V-10160,Willow Lane Printing LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",PO-24055,Communications,4125.00,Public notice printing
+AP-0015,2024-04-26,V-10168,Aspen Ridge Security LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",PO-24058,Facilities,7350.00,Building security monitoring
+AP-0016,2024-05-03,V-10042,Lakeshore Survey Partners LLC,"62 Maple Ave, Oakridge, XX 99006",PO-24061,Public Works,11200.00,Right-of-way survey
+AP-0017,2024-05-10,V-10182,Foxglove Mailing Services,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",PO-24064,Finance,2310.40,Bulk mailing
+AP-0018,2024-05-17,V-10189,Ironwood Staffing Agency,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",PO-24067,Human Resources,14680.00,Temporary staffing
+AP-0019,2024-05-24,V-10196,Thistledown Courier Co,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",PO-24070,Clerk,1875.25,Courier services
+AP-0020,2024-05-31,V-10203,Bramble Hill Document Scanning,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",PO-24073,Clerk,5940.00,Records scanning
+AP-0021,2024-06-07,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",,Planning,46100.50,Capital facilities study
+AP-0022,2024-06-14,V-10210,Oakridge Christian School,"35 Birch Ln, Oakridge, XX 99005",PO-24076,Parks,3200.00,Summer recreation facility rental
+AP-0023,2024-06-21,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",PO-24080,Public Works,98500.00,Sidewalk replacement
+AP-0024,2024-06-28,V-10101,Riverbend Supplies Corp,"220 Birch Ln, Oakridge, XX 99005",,Facilities,2215.90,Cleaning supplies
+AP-0025,2024-07-05,V-10040,Bluebell Civil Engineering,"120 Maple Ave, Oakridge, XX 99001",PO-24084,Public Works,16800.00,Traffic signal design
+AP-0026,2024-07-12,V-10115,Silver Oak Builders LLC,"9 Maple Ave, Oakridge, XX 99006",PO-24088,Facilities,50000.00,Courthouse roof replacement
+AP-0027,2024-07-19,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",PO-24091,Planning,47900.00,Housing needs assessment
+AP-0028,2024-07-26,V-10123,Summit Transit Services,"300 Cedar Blvd, Oakridge, XX 99007",,Transit,31240.00,Bus shelter maintenance
+AP-0029,2024-08-02,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",,Public Works,94275.35,Parking lot paving
+AP-0030,2024-08-09,V-10130,Northstar Office Goods,"44 Oak St, Oakridge, XX 99008",,Finance,948.12,Printer toner
+AP-0031,2024-08-16,V-10137,Pinecone IT Solutions,"77 Birch Ln, Oakridge, XX 99009",PO-24097,Information Technology,38900.00,Software licenses
+AP-0032,2024-08-23,V-10144,Harborview Landscaping,"501 Maple Ave, Oakridge, XX 99001",,Parks,4650.00,Tree trimming
+AP-0033,2024-08-30,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",,Planning,49750.00,Transit corridor study
+AP-0034,2024-09-06,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",PO-24103,Utilities,31250.00,Water line design
+AP-0035,2024-09-13,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",,Public Works,97820.10,Intersection improvements
+AP-0036,2024-09-20,V-10151,Meadowbrook Legal Group,"18 Oak St, Oakridge, XX 99002",PO-24107,County Attorney,8900.00,Litigation support
+AP-0037,2024-09-27,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",,Planning,50000.00,Stormwater fee study
+AP-0038,2024-10-04,V-10160,Willow Lane Printing LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",,Communications,2890.00,Brochure printing
+AP-0039,2024-10-11,V-10168,Aspen Ridge Security LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",PO-24111,Facilities,7650.00,Security patrol services
+AP-0040,2024-10-18,V-10042,Lakeshore Survey Partner Co,"62 Maple Ave, Oakridge, XX 99006",PO-24114,Public Works,9450.00,Easement survey
+AP-0041,2024-10-25,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",,Planning,45500.00,Comprehensive plan update phase 2
+AP-0042,2024-11-01,V-10115,Silver Oak Builders LLC,"9 Maple Ave, Oakridge, XX 99006",,Facilities,47500.00,Fire station repairs
+AP-0043,2024-11-08,V-10210,Oakridge Christian School,"35 Birch Ln, Oakridge, XX 99005",,Parks,2750.00,After-school program facility rental
+AP-0044,2024-11-15,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",PO-24120,Public Works,91200.00,Annual paving contract payment
+AP-0045,2024-11-22,V-10101,Riverbend Supplies Corp,"220 Birch Ln, Oakridge, XX 99005",PO-24123,Facilities,1875.40,Paper products
+AP-0046,2024-12-06,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",PO-24127,Public Works,27640.00,Construction inspection
+AP-0047,2024-12-13,V-10123,Summit Transit Services,"300 Cedar Blvd, Oakridge, XX 99007",PO-24130,Transit,19875.00,Transit dispatch services
+AP-0048,2024-12-20,V-10137,Pinecone IT Solutions,"77 Birch Ln, Oakridge, XX 99009",,Information Technology,12450.00,Server maintenance
+AP-0049,2025-01-10,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",PO-25004,Planning,46800.00,Parks master plan
+AP-0050,2025-01-17,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",,Public Works,100000.00,Bridge approach paving
+AP-0051,2025-01-24,V-10144,Harborview Landscaping,"501 Maple Ave, Oakridge, XX 99001",PO-25008,Parks,7320.00,Irrigation repair
+AP-0052,2025-01-31,V-10115,Silver Oak Builders LLC,"9 Maple Ave, Oakridge, XX 99006",PO-25011,Facilities,62300.00,Animal shelter expansion
+AP-0053,2025-02-07,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",PO-25014,Utilities,19800.00,Pump station design
+AP-0054,2025-02-14,V-10182,Foxglove Mailing Services,"700 Cedar Blvd, Suite 900, Oakridge, XX 99007",,Finance,1640.00,Tax notice mailing
+AP-0055,2025-02-21,V-10130,Northstar Office Goods,"44 Oak St, Oakridge, XX 99008",PO-25018,Finance,2110.35,Office furniture
+AP-0056,2025-02-28,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",PO-25021,Public Works,95400.00,Resurfacing payment
+AP-0057,2025-03-07,V-10151,Meadowbrook Legal Group,"18 Oak St, Oakridge, XX 99002",,County Attorney,5250.00,Contract review
+AP-0058,2025-03-14,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003", ,Planning,48200.00,Economic development strategy
+AP-0059,2025-03-21,V-10168,Aspen Ridge Security LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",PO-25025,Facilities,7420.00,Alarm monitoring
+AP-0060,2025-03-28,V-10123,Summit Transit Services,"300 Cedar Blvd, Oakridge, XX 99007",PO-25028,Transit,26750.00,Route operations
+AP-0061,2025-04-04,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",PO-25031,Public Works,22400.00,Culvert design
+AP-0062,2025-04-11,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",,Public Works,93110.45,Rural road paving
+AP-0063,2025-04-18,V-10101,Riverbend Supplies Corp,"220 Birch Ln, Oakridge, XX 99005",,Facilities,3120.60,Break room supplies
+AP-0064,2025-04-25,V-10115,Silver Oak Builders LLC,"9 Maple Ave, Oakridge, XX 99006",PO-25036,Facilities,45800.00,Senior center renovation
+AP-0065,2025-05-02,V-10042,Lakeshore Survey Partners LLC,"62 Maple Ave, Oakridge, XX 99006",,Public Works,6800.00,Boundary survey
+AP-0066,2025-05-09,V-10137,Pinecone IT Solutions,"77 Birch Ln, Oakridge, XX 99009",PO-25040,Information Technology,29400.00,Help desk services
+AP-0067,2025-05-16,V-10088,Cedar Creek Consulting Inc,"15 Cedar Blvd, Oakridge, XX 99003",PO-25043,Planning,49100.00,Transportation plan
+AP-0068,2025-05-23,V-10210,Oakridge Christian School,"35 Birch Ln, Oakridge, XX 99005",PO-25046,Parks,1800.00,Gymnasium rental
+AP-0069,2025-06-06,V-10040,Bluebell Civil Engineering LLC,"120 Maple Ave, Oakridge, XX 99001",,Utilities,15600.00,Sewer modeling
+AP-0070,2025-06-13,V-10144,Harborview Landscaping,"501 Maple Ave, Oakridge, XX 99001",PO-25050,Parks,5430.00,Mulch and planting
+AP-0071,2025-06-20,V-10077,Maple Ridge Paving Co,"88 Oak St, Oakridge, XX 99002",PO-25053,Public Works,97600.00,Curb and gutter replacement
+AP-0072,2025-06-27,V-10160,Willow Lane Printing LLC,"410 Birch Ln, Suite 200, Oakridge, XX 99004",PO-25056,Communications,3350.00,Voter guide printing
