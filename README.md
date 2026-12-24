@@ -4,6 +4,8 @@ An open-source, county-agnostic starter kit for **citizens, investigative journa
 
 Built by **TaxDollarWatch** to make public-records oversight repeatable in any U.S. county or municipality—without requiring a newsroom budget or custom enterprise software.
 
+**Mirror this website:** The full static site at https://taxdollarwatch.com is MIT-licensed and can be mirrored in under a minute. See [`MIRRORING.md`](./MIRRORING.md).
+
 ## Who This Is For
 - **Citizens & Taxpayer Groups** reviewing how county boards, city councils, school districts, and off-budget authorities award contracts and spend public funds.
 - **Local Journalists & Civic Researchers** cross-checking AP ledgers, P-Card logs, property tax rolls, corporate registries, and campaign-finance filings.
@@ -70,6 +72,8 @@ local-gov-audit-kit/
     └── test_kit.py                                  # Automated verification test suite for the kit
 ```
 
+Website mirror files (not part of the 24-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
+
 ## Defamation & Legal Hygiene
 This kit is strictly for **documenting verifiable public facts** from official government records. Always separate what primary records show from legal conclusions, never allege criminal intent or guilt, and verify every figure against original files before sharing or publishing.
 
@@ -105,6 +109,9 @@ Educational summary of the safeguards in the two verified reference guides linke
 Full references:
 - 50-State Legal Matrix: [`legal/50_STATE_LEGAL_MATRIX.md`](https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/legal/50_STATE_LEGAL_MATRIX.md) (raw: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/50_STATE_LEGAL_MATRIX.md)
 - Federal Legal Framework: [`legal/FEDERAL_LEGAL_FRAMEWORK.md`](https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/legal/FEDERAL_LEGAL_FRAMEWORK.md) (raw: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/FEDERAL_LEGAL_FRAMEWORK.md)
+
+## Mirroring the Website
+The full static website at https://taxdollarwatch.com is released under the same MIT License. [`MIRRORING.md`](./MIRRORING.md) is a 1-minute guide to building a complete copy with `python3 scripts/build_site_mirror.py` and hosting it on GitHub Pages, Cloudflare Pages, Netlify, or IPFS.
 
 ## License
 Released under the [MIT License](./LICENSE).

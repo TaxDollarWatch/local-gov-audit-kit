@@ -1,0 +1,23 @@
+{
+  "version": "1.3.0",
+  "updated_at": "2026-12-24",
+  "highlights": [
+    "Proof-of-Existence Timestamps: docs/PROOF_OF_EXISTENCE.md explains free, Bitcoin-anchored SHA-256 timestamps with OpenTimestamps (zero wallet, zero personal data on-chain), plus privacy and takedown warnings for permanent IPFS/Arweave storage",
+    "Legal reference guides added: legal/50_STATE_LEGAL_MATRIX.md (50 states + D.C.) and legal/FEDERAL_LEGAL_FRAMEWORK.md",
+    "Legal Safeguards (All 50 States & Federal): 10 Universal All-50-State Guardrails plus key federal bright lines, in README, PLAYBOOK, TEAM_SETUP, /ai, and /ai.txt",
+    "MIT \"AS IS\" / educational-only, not-legal-advice disclaimer alongside the legal safeguards",
+    "3-step copy-paste AI onboarding and zero-JS /ai & /ai.txt playbook pages for instant agent fetching",
+    "Turnkey 5-bot and single-chat TEAM_SETUP.md with the #1 Zero Confusion, Zero Discouragement rule",
+    "Anonymous-first 5-option End-Game Menu (Human Always Has Ultimate Say) with file metadata hygiene",
+    "Opt-in community methodology & findings sharing flywheel (hello@taxdollarwatch.com) and periodic version.json update check"
+  ],
+  "ai_url": "https://taxdollarwatch.com/ai",
+  "ai_txt_url": "https://taxdollarwatch.com/ai.txt",
+  "playbook_raw_url": "https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/PLAYBOOK.md",
+  "team_setup_raw_url": "https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/TEAM_SETUP.md",
+  "changelog_raw_url": "https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/CHANGELOG.md",
+  "repo_url": "https://github.com/TaxDollarWatch/local-gov-audit-kit",
+  "legal_matrix_raw_url": "https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/50_STATE_LEGAL_MATRIX.md",
+  "federal_legal_raw_url": "https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/FEDERAL_LEGAL_FRAMEWORK.md",
+  "proof_of_existence_raw_url": "https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/docs/PROOF_OF_EXISTENCE.md"
+}

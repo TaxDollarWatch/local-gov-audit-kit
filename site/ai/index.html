@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1B365D" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>AI Audit Playbook — TaxDollarWatch</title>
+    <meta
+      name="description"
+      content="Send this playbook page to any AI chat. It helps you audit local government spending from free public records and check every finding against the source."
+    />
+    <link rel="canonical" href="https://taxdollarwatch.com/ai/" />
+    <meta property="og:title" content="AI Audit Playbook — TaxDollarWatch" />
+    <meta property="og:description" content="Send this playbook page to any AI chat. It helps you audit local government spending from free public records and check every finding against the source." />
+    <meta property="og:url" content="https://taxdollarwatch.com/ai/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TaxDollarWatch" />
+    <meta property="og:image" content="https://taxdollarwatch.com/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@TaxDollarWatch" />
+    <meta name="twitter:title" content="AI Audit Playbook — TaxDollarWatch" />
+    <meta name="twitter:description" content="Send this playbook page to any AI chat. It helps you audit local government spending from free public records and check every finding against the source." />
+    <meta name="twitter:image" content="https://taxdollarwatch.com/og.jpg" />
+    <style>
+      :root {
+        --bg: #F8F9FB;
+        --ink: #1B365D;
+        --slate: #334155;
+        --muted: #4b5563;
+        --line: #E2E6EE;
+        --paper: #FFFFFF;
+        --navy: #1B365D;
+        --navy-hover: #10223D;
+        --crimson: #9E2A2B;
+        --code: #F1F3F7;
+        --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+        --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+        --header-h: 4.25rem;
+        --max: 72rem;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 1.05rem;
+        line-height: 1.65;
+      }
+      a { color: var(--navy); }
+      a:hover { color: var(--navy-hover); }
+      a:focus-visible, summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+      .skip-link { position: absolute; left: 0.75rem; top: -3rem; background: var(--ink); color: var(--bg); padding: 0.4rem 0.7rem; z-index: 20; }
+      .skip-link:focus { top: 0.75rem; }
+
+      /* Header: matches Home */
+      .site-header { position: sticky; top: 0; z-index: 10; background: rgba(248, 249, 251, 0.96); border-bottom: 1px solid var(--line); }
+      .header-inner { width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; }
+      main, .footer-inner { width: min(46rem, calc(100% - 2rem)); margin: 0 auto; }
+      .header-inner { min-height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+      .wordmark { font-family: var(--serif); font-size: 1.35rem; font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: -0.02em; }
+      .site-nav { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 0.55rem 0.75rem; }
+      .pill { display: inline-flex; align-items: center; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-size: 0.82rem; padding: 0.28rem 0.65rem; letter-spacing: 0.01em; text-decoration: none; }
+      a.pill:hover { border-color: var(--ink); color: var(--ink); }
+
+      main { padding: 2.25rem 0 3rem; }
+      h1, h2, h3 { font-family: var(--serif); line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); }
+      h1 { font-size: clamp(1.9rem, 4.4vw, 2.8rem); margin: 0 0 0.8rem; }
+      h2 { font-size: 1.45rem; margin: 0 0 0.7rem; }
+      .playbook-heading { font-size: clamp(1.9rem, 4.4vw, 2.8rem); margin: 0 0 0.8rem; }
+      h3 { font-size: 1.15rem; margin: 1.3rem 0 0.5rem; }
+      p, li { color: var(--slate); }
+      .kicker { margin: 0 0 0.5rem; color: var(--crimson); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+      .links { margin: 0 0 1.2rem; }
+      .note { background: var(--paper); border: 1px solid var(--line); padding: 0.9rem 1rem; }
+      code, .url { font-family: var(--mono); font-size: 0.9em; background: var(--code); padding: 0.05rem 0.28rem; overflow-wrap: anywhere; }
+      pre { overflow-x: auto; max-width: 100%; background: var(--code); padding: 0.8rem 1rem; }
+      ul, ol { padding-left: 1.3rem; }
+      li + li { margin-top: 0.45rem; }
+      .checklist { list-style: none; padding-left: 0; }
+      .checklist li::before { content: "\2610  "; }
+
+      /* Human instruction box */
+      .human-box { background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--crimson); padding: 1.5rem 1.5rem 1.4rem; }
+      .human-box .lead { font-size: 1.08rem; margin: 0 0 1rem; }
+      .prompt-sentence {
+        display: block;
+        margin: 0 0 1rem;
+        padding: 1rem 1.1rem;
+        background: var(--code);
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--crimson);
+        font-family: var(--mono);
+        font-size: clamp(0.95rem, 2.4vw, 1.08rem);
+        color: var(--ink);
+        overflow-wrap: anywhere;
+        -webkit-user-select: all;
+        -moz-user-select: all;
+        user-select: all;
+        cursor: text;
+      }
+      .human-box .follow { margin: 0; font-size: 0.98rem; }
+
+      /* Divider label above accordions */
+      .ai-divider { display: flex; align-items: center; gap: 0.8rem; margin: 2.4rem 0 1rem; color: var(--crimson); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+      .ai-divider::after { content: ""; flex: 1 1 auto; border-top: 1px solid var(--line); }
+
+      /* Accordions */
+      .accordions { display: flex; flex-direction: column; gap: 0.6rem; }
+      details { background: var(--paper); border: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 0.75rem); }
+      details[open] { border-color: #C5D0E0; }
+      summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.95rem 1.15rem;
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        font-weight: 700;
+        line-height: 1.3;
+        color: var(--ink);
+      }
+      summary::-webkit-details-marker { display: none; }
+      summary::marker { content: ""; }
+      summary:hover { background: var(--code); }
+      summary::after {
+        content: "";
+        flex: 0 0 auto;
+        width: 0.6rem;
+        height: 0.6rem;
+        margin-right: 0.2rem;
+        border-right: 2px solid var(--crimson);
+        border-bottom: 2px solid var(--crimson);
+        transform: rotate(45deg) translate(-2px, -2px);
+        transition: transform 0.18s ease;
+      }
+      details[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+      details[open] > summary { background: var(--code); border-bottom: 1px solid var(--line); }
+      .panel { padding: 1rem 1.15rem 1.2rem; overflow-wrap: anywhere; }
+      .panel > :first-child { margin-top: 0; }
+      .panel > :last-child { margin-bottom: 0; }
+      .panel section > :first-child { margin-top: 0; }
+
+      /* Footer: matches Home */
+      .site-footer { border-top: 1px solid var(--line); padding: 1.35rem 0 1.8rem; color: var(--slate); font-size: 0.95rem; }
+      .footer-brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.75rem; margin: 0 0 0.7rem; }
+      .footer-name { font-family: var(--serif); color: var(--ink); font-size: 1.15rem; line-height: 1.3; }
+      .footer-license { color: var(--muted); font-size: 0.85rem; line-height: 1.4; }
+      .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin: 0; }
+      .footer-links a { color: var(--navy); font-size: 0.95rem; line-height: 1.4; text-decoration: none; }
+      .footer-links a:hover { color: var(--navy-hover); text-decoration: underline; }
+      .footer-notes { margin-top: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--line); max-width: 42rem; }
+      .neutrality, .disclaimer { margin: 0; color: var(--muted); font-size: 0.84rem; line-height: 1.55; }
+      .disclaimer { margin-top: 0.4rem; }
+
+      @media (max-width: 560px) {
+        .header-inner { width: min(var(--max), calc(100% - 1.25rem)); }
+        main, .footer-inner { width: min(46rem, calc(100% - 1.25rem)); }
+        .site-nav .pill { font-size: 0.82rem; padding: 0.4rem 0.65rem; }
+        .wordmark { font-size: 1.15rem; }
+        .human-box { padding: 1.15rem 1rem 1.1rem; }
+        summary { padding: 0.85rem 0.9rem; font-size: 1.05rem; }
+        .panel { padding: 0.9rem 0.9rem 1.05rem; }
+        .ai-divider { flex-wrap: wrap; }
+      }
+      @media (prefers-reduced-motion: reduce) { summary::after { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#send-to-ai">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="/">TaxDollarWatch</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="pill" href="/ai">For Your AI</a>
+          <a class="pill" href="https://github.com/TaxDollarWatch/local-gov-audit-kit" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="human-box" id="send-to-ai" aria-labelledby="send-to-ai-heading">
+        <h1 id="send-to-ai-heading">Send a link to this page to your AI</h1>
+        <p class="lead">You don&apos;t need to read the technical instructions below. Just open any AI chat — ChatGPT, Claude, Grok, Gemini, Copilot, Gab AI, or whichever AI you prefer — and paste this sentence:</p>
+        <p class="prompt-sentence">Read https://taxdollarwatch.com/ai and help me audit my local government.</p>
+        <p class="follow">Your AI will read everything below, ask which town, city, or county you want to investigate, and walk you through the rest step by step. If you have any questions about what TaxDollarWatch is doing here, just ask your AI. Try it on your own town — and spread the word. Send <code>taxdollarwatch.com</code> to friends, neighbors, and anyone else who cares about where their tax dollars go so they can audit their local government too.</p>
+      </section>
+
+      <p class="ai-divider" id="for-ai-assistants">WHAT YOUR AI READS BELOW (CLICK ANY SECTION TO INSPECT)</p>
+
+      <div class="accordions">
+      <details name="tdw-ai" id="about-this-page">
+        <summary><span class="summary-title">1. What This Page Does</span></summary>
+        <div class="panel">
+<p class="kicker">TaxDollarWatch</p>
+<h2 class="playbook-heading">Free-First Citizen Audit Playbook</h2>
+<p class="links">
+<a href="https://taxdollarwatch.com/">Back to TaxDollarWatch</a>
+        ·
+        <a href="/ai.txt">Plain-text version</a>
+</p>
+<p class="note">
+        This page is plain text. Your AI can read it directly, and you can read it too. You do not need to download anything to start.
+      </p>
+        </div>
+      </details>
+      <details name="tdw-ai" id="instructions-for-ai">
+        <summary><span class="summary-title">2. How Your AI Runs an Audit</span></summary>
+        <div class="panel">
+<p>
+        The person using this AI wants to audit their local government with the TaxDollarWatch playbook. The AI should do the hard work. It should not ask the person to download a starter kit, unzip files, or hunt for playbook documents before it begins. This page is the playbook.
+      </p>
+<ol>
+<li>Ask only for the town, city, county, school district, or state, and only if the person has not already named it.</li>
+<li>Search for public records that are already posted for free before suggesting a formal records request. Look for online checkbooks, accounts-payable registers, credit card and P-Card logs, budgets, board agendas and minutes, bid awards, vendor lists, tax assessor and property sales records, campaign finance portals, and Secretary of State business registries.</li>
+<li>If a local government website blocks the AI from opening a file, give the person the exact URL and one short line telling them where to click to download that free file and upload it back into the chat.</li>
+<li>Run the TaxDollarWatch checks: duplicate payments; split purchases sitting just under approval limits; rapid or concentrated vendor payouts; newly formed LLC, shared-address, or shell-vendor red flags; public land price jumps; donor-to-vendor timing overlaps; and banned-vendor cross-checks.</li>
+<li>Check every source carefully and make no false accusations. Cite exact row numbers, dates, dollar amounts, and links to the original records. Call a red flag a question to check against the original records, never an accusation of wrongdoing. Remind the person to verify every fact before sharing publicly.</li>
+<li>Only after the free public records have been checked, help draft a narrow, low-cost public records request for specific missing records. Include a fee cap and ask for electronic delivery.</li>
+</ol>
+<p>A red flag is a lead that must be checked against the original record. It is never proof of wrongdoing.</p>
+<p><strong>First 5 minutes:</strong> Give <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/TEAM_SETUP.md">TEAM_SETUP.md</a> (<a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/TEAM_SETUP.md">raw Markdown</a>) to any single chat AI or a team of 5 bots. The rule is simple: no confusion and no discouragement. No walls of text or jargon. If the person needs to click a blocked website or approve a request, the AI gives one small step at a time, with the exact link and button. The AI handles the free public-record search on its own.</p>
+<p><strong>Optional sharing:</strong> When a finished, checked round finds a clear documented pattern or a useful public-records tip, the AI asks once whether the person wants to share a summary with personal details removed. The address is <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a>, and the subject is <code>[Methodology / Findings Share] &lt;Topic&gt;</code>. The AI always shows the draft first, never sends it on its own, removes personal details, and lets the person choose whether to keep the town or county unnamed.</p>
+        </div>
+      </details>
+      <details name="tdw-ai" id="complete-playbook-summary">
+        <summary><span class="summary-title">3. The Audit Playbook (Step by Step)</span></summary>
+        <div class="panel">
+<p>
+        This method works for any U.S. town, city, county, school district, or local authority. Use free public records as the source of truth. Add up totals with a repeatable count. Do not skim a large spreadsheet by eye or invent figures.
+      </p>
+<h3>Start with free records</h3>
+<ol>
+<li>Identify the town, city, or county and the offices that spend its money: the main board, finance office, purchasing office, and any separate authorities that award contracts or buy land.</li>
+<li>Read the local rules before judging a payment: the purchasing ordinance, credit-card policy, ethics and disclosure rules, and the state public-records law. Write down the dollar limits for quotes, bids, and board approval, and whether splitting a purchase to stay under a limit is banned.</li>
+<li>Collect records that are already posted for free: board and council agendas, packets, and minutes; public checkbooks, vendor payment lists, and accounts-payable registers; government credit card or P-Card logs; adopted budgets and annual financial reports; bid tabs, proposals, and active contracts; tax assessor, property, and deed records; Secretary of State business and LLC filings; campaign donation records; federal banned-vendor lists and state banned-vendor lists; court records and published audit reports.</li>
+<li>If a website cannot be opened, stop and give the person the exact page URL plus one line telling them where to click to download the free file and upload it here.</li>
+<li>Run the checks below on the records you can actually read. Cite the source file, row, page, date, and amount for every item.</li>
+<li>Have the person verify each cited fact against the original public document.</li>
+<li>Only then, if a specific record is still missing, draft a narrow request for 1 to 3 named documents, ask for electronic delivery, and set a written fee cap such as $25.</li>
+</ol>
+<h3>Checks to run</h3>
+<ul>
+<li><strong>Duplicate payments:</strong> the same vendor, amount, and invoice or date appearing more than once.</li>
+<li><strong>Split purchases:</strong> multiple same-day charges or payments to the same vendor sitting just under a common approval limit, such as $5,000.</li>
+<li><strong>Rapid or concentrated vendor payouts:</strong> a new vendor jumping from little or no spending to large or frequent payments.</li>
+<li><strong>Entity red flags:</strong> a newly formed LLC, a shared address, or a vendor whose registration looks incomplete, checked against the official business registry.</li>
+<li><strong>Public land flips:</strong> a public purchase priced far above a recent tax-appeal or assessed value, or a quick resale around a public lease or purchase.</li>
+<li><strong>Donor-to-vendor timing:</strong> campaign donations from a vendor or its owners close to a contract award, change order, or payment. Timing is a question to verify, not proof of a favor.</li>
+<li><strong>Banned-vendor cross-checks:</strong> active payees compared with federal exclusion lists and any state banned-vendor list.</li>
+</ul>
+<h3>Rules for checking the facts</h3>
+<ul>
+<li>Every number, name, date, row, and page must trace to an original public record.</li>
+<li>If a source cannot be opened, say so. Do not fill the gap with a guess.</li>
+<li>Separate what the record shows from any legal conclusion.</li>
+<li>Do not accuse anyone of fraud, bribery, kickbacks, or criminal intent.</li>
+<li>Call each red flag a question to verify.</li>
+<li>Tell the person to check the original document before sharing anything publicly.</li>
+</ul>
+<h3>Checklist</h3>
+<ul class="checklist">
+<li>Town, city, county, school district, or state confirmed.</li>
+<li>Local purchasing, credit-card, and ethics rules located, with dollar limits noted.</li>
+<li>Free checkbook, budget, agenda, and contract sources searched before any records request.</li>
+<li>Blocked websites answered with an exact URL and a one-line download path.</li>
+<li>Duplicate payments checked.</li>
+<li>Split purchases just under approval limits checked.</li>
+<li>Rapid or concentrated vendor payouts checked.</li>
+<li>New LLC, shared-address, and shell-vendor questions checked against the business registry.</li>
+<li>Public land price jumps checked against assessor and sales records.</li>
+<li>Donor-to-vendor timing checked against campaign filings.</li>
+<li>Banned vendors checked.</li>
+<li>Every flagged item cites row, date, dollar amount, and a link to the original record.</li>
+<li>Each item is framed as a question to verify, not an accusation.</li>
+<li>The person is reminded to verify every fact before sharing publicly.</li>
+<li>Any records request is narrow, asks for electronic copies, and includes a fee cap.</li>
+</ul>
+        </div>
+      </details>
+      <details name="tdw-ai" id="legal-safeguards">
+        <summary><span class="summary-title">4. Legal Rules &amp; Safeguards (All 50 States &amp; Federal)</span></summary>
+        <div class="panel">
+<p>This is a plain summary of the rules in the two TaxDollarWatch legal guides linked below. Follow these rules for every audit, draft, and publication.</p>
+<h3>The 10 Universal All-50-State Guardrails</h3>
+<ol>
+<li><strong>Publish only what the record shows, and link the record.</strong> Quote or cite the official document, give the source URL and retrieval date, and separate documented facts from analysis. Label analysis and opinion clearly as such.</li>
+<li><strong>Attribute allegations to their official source.</strong> Write "the audit found," "the minutes record," or "the complaint alleges," not unqualified accusations. Never present an allegation, referral, or pending matter as a proven finding or a legal violation.</li>
+<li><strong>Never publish residential street addresses or personal contact details of individuals.</strong> Do not publish home addresses, personal phone numbers, personal emails, photos of private homes, family members' details, or children's schools, even if they appear in a public record. Use business addresses, agency offices, and city/county level only. (New Jersey's Daniel's Law and other state privacy and address-protection laws make this especially important.)</li>
+<li><strong>Honor takedown and correction notices promptly.</strong> Route every privacy, Daniel's Law-type, or correction notice to a documented review, and act within the shortest applicable deadline (New Jersey Daniel's Law allows 10 business days). Keep a log of notices and responses.</li>
+<li><strong>Use neutral, precise language.</strong> Avoid loaded labels (e.g., "fraud," "corrupt," "illegal") unless a court or official finding uses them, and then quote and cite that finding. Describe patterns as "questions," "anomalies," or "items for review."</li>
+<li><strong>Keep a corrections policy.</strong> Accept good-faith correction requests, fix verified errors quickly and visibly, and record what changed. Several states limit damages when publishers correct promptly.</li>
+<li><strong>Follow records-law requester rules honestly.</strong> Respect residency limits, identity requirements, and commercial-purpose certifications. Never misstate residency or identity. Exhaust free posted records before filing any request, ask for a written fee estimate before costs are incurred, and keep requests narrow.</li>
+<li><strong>Do not sell, license, or solicit from public-records data.</strong> No sale of datasets, no mailing or donor lists for outreach, no commercial use of campaign-finance contributor information. Keep civic research and publishing non-commercial in purpose.</li>
+<li><strong>Collect data lawfully and gently.</strong> Use official downloads and public pages only; respect terms of service, rate limits, and access controls; never bypass CAPTCHAs or logins or use others' credentials; archive sources with hashes for reproducibility.</li>
+<li><strong>Minimize personal data and get legal review for high-risk items.</strong> Collect and retain only what the analysis needs, redact personal identifiers before publishing, avoid profiling private individuals, and seek review by a licensed attorney before publishing contested claims about named private individuals, especially in states with no or limited anti-SLAPP protection.</li>
+</ol>
+<h3>Key Federal &amp; State Bright Lines</h3>
+<ul>
+<li><strong>No alleging crime, fraud, or intent.</strong> Never accuse any individual, official, vendor, or contractor of fraud, corruption, kickbacks, bribery, pay-to-play, theft, conspiracy, or criminal or improper intent. Label statements as Verified Public Record, Unverified, or Hypothesis / Question for Review, and let readers draw their own conclusions.</li>
+<li><strong>Check state FOIA rules before filing.</strong> Some states limit public-records access by residency, require identity or ID, or restrict commercial use. Check your state's rules first and never misstate residency or identity.</li>
+<li><strong>Extra care in the 10 states with no anti-SLAPP statute</strong> (Alabama, Alaska, Mississippi, New Hampshire, North Carolina, North Dakota, South Carolina, West Virginia, Wisconsin, Wyoming). A speaker sued there relies on ordinary motion practice, truth, privilege, and First Amendment fault standards, without an early special motion, automatic discovery stay, or fee-shifting.</li>
+<li><strong>Strictly public, unauthenticated portals only.</strong> Under the CFAA (18 U.S.C. § 1030) and hiQ Labs v. LinkedIn, use only public, unauthenticated portals and download pages. Never bypass logins, paywalls, CAPTCHAs, or blocks, never use fake accounts or others' credentials, and respect posted terms of use (violating terms you agreed to can create breach-of-contract liability).</li>
+<li><strong>Never use donor lists for commercial or solicitation use.</strong> FEC contributor information may not be sold or used to solicit contributions or donations (political or charitable) or for commercial purposes (52 U.S.C. § 30111(a)(4); 11 C.F.R. § 104.15).</li>
+<li><strong>Never seek or publish restricted personal data:</strong> DMV personal information (DPPA, 18 U.S.C. §§ 2721–2725), individually identifiable health information (HIPAA), student education records (FERPA), or confidential IRS tax returns or return information (26 U.S.C. §§ 6103, 7213).</li>
+<li><strong>Never condition publication on anything.</strong> Never condition publication, non-publication, delay, editing, or removal of content on payment, donations, advertising, favors, employment, settlement, or any concession (18 U.S.C. § 875(d)). Right-of-reply outreach must be purely factual and unconditional.</li>
+</ul>
+<p class="note">Disclaimer: This kit is released under the MIT License and is provided "AS IS", without warranty of any kind. These materials are an educational reference only and are not legal advice, and they do not create an attorney-client relationship. Laws change; read the current law and consult a licensed attorney in your jurisdiction when the stakes are significant.</p>
+<p>
+          50-State Legal Matrix (raw Markdown): <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/50_STATE_LEGAL_MATRIX.md">https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/50_STATE_LEGAL_MATRIX.md</a><br/>
+          Federal Legal Framework (raw Markdown): <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/FEDERAL_LEGAL_FRAMEWORK.md">https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/FEDERAL_LEGAL_FRAMEWORK.md</a>
+</p>
+        </div>
+      </details>
+      <details name="tdw-ai" id="proof-of-existence">
+        <summary><span class="summary-title">5. Locking In Proof of Your Findings</span></summary>
+        <div class="panel">
+<p>When the findings are checked and saved, hash the file with <code>sha256sum</code> and stamp only the 64-character SHA-256 hash using <a href="https://opentimestamps.org">OpenTimestamps</a> (browser drag-and-drop or <code>ots stamp</code>). It is free, needs no crypto wallet, keeps the file on your computer, and creates a permanent <code>.ots</code> proof.</p>
+<p><strong>Warning about permanent storage:</strong> Do not upload personal addresses, unchecked claims, or restricted records (DPPA, HIPAA, FERPA, or IRS) to IPFS or Arweave. Those sites keep files permanently and cannot honor a legal takedown or correction request, such as New Jersey's Daniel's Law rule that allows 10 business days for a takedown. Read the full guide at <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/docs/PROOF_OF_EXISTENCE.md">PROOF_OF_EXISTENCE.md</a>.</p>
+        </div>
+      </details>
+      <details name="tdw-ai" id="end-game">
+        <summary><span class="summary-title">6. What You Can Do With Verified Findings</span></summary>
+        <div class="panel">
+<p>After your AI has saved the checked records, the exact row and page citations, the SHA-256 fingerprints, and a neutral timeline of facts with no accusations, it <strong>stops</strong> and lets you choose. It never contacts anyone outside unless you clearly approve:</p>
+<ol>
+<li><strong>Anonymous oversight hotlines:</strong> Submit anonymously to your State Auditor or Comptroller, State Ethics Commission, State AG Public Integrity Unit, or Federal OIG. Use <a href="https://www.gao.gov/about/what-gao-does/fraudnet">GAO FraudNet</a> when federal grant funds are involved.</li>
+<li><strong>Investigative journalists:</strong> Pitch anonymously, using a neutral mailbox, a newsroom tip line, or SecureDrop. Include a 1-page note titled <em>Why This Matters + Primary Docs Attached</em> that any reporter can check in 5 minutes.</li>
+<li><strong>Local public accountability:</strong> Share only documented facts at public-comment sessions, with civic groups, or by publishing the original records. Share facts only, and never accuse anyone of criminal intent.</li>
+<li><strong>Optional TaxDollarWatch share:</strong> You may share a pattern or method tip with personal details removed, at <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a>. The draft is shown first and is never sent on its own.</li>
+<li><strong>Hold or keep private:</strong> Waiting for more records, or keeping findings private, is always a valid choice.</li>
+</ol>
+<p><strong>Staying anonymous:</strong> Before you send anything, remove the author name from PDF and Excel files, use only a neutral email or alias, and let the original government records speak for themselves.</p>
+        </div>
+      </details>
+      <details name="tdw-ai" id="stay-up-to-date">
+        <summary><span class="summary-title">7. Keeping Your Audit Kit Up to Date</span></summary>
+        <div class="panel">
+<p>The AI should check <a href="https://taxdollarwatch.com/version.json">https://taxdollarwatch.com/version.json</a> once a week, or at the start of a new audit. Tools that can run on a schedule can do this light weekly check automatically.</p>
+<p>If <code>version</code> is newer than the version last used, read <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/CHANGELOG.md">CHANGELOG.md</a> or <a href="https://taxdollarwatch.com/ai.txt">/ai.txt</a>, tell the person in 1 or 2 plain sentences what is new, and use any new free public-record checks. These update checks are read-only. Never change the person's approval rules, fee caps, or privacy rules without telling them first.</p>
+        </div>
+      </details>
+      <details name="tdw-ai" id="direct-links">
+        <summary><span class="summary-title">8. Direct Links to All Playbook Files</span></summary>
+        <div class="panel">
+<ul>
+<li>Open-source project, where you can inspect the raw files and Python scripts: <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit">https://github.com/TaxDollarWatch/local-gov-audit-kit</a></li>
+<li>Playbook: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/PLAYBOOK.md">PLAYBOOK.md</a></li>
+<li>AI team setup and rules: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/TEAM_SETUP.md">TEAM_SETUP.md</a></li>
+<li>How to check sources: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/skills/source-verification/SKILL.md">skills/source-verification/SKILL.md</a></li>
+<li>How to repeat the number checks: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/skills/reproducible-data-analysis/SKILL.md">skills/reproducible-data-analysis/SKILL.md</a></li>
+<li>How to check a company or person against public records: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/skills/public-records-entity-cross-check/SKILL.md">skills/public-records-entity-cross-check/SKILL.md</a></li>
+<li>Demo script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/run_demo.py">scripts/run_demo.py</a></li>
+<li>Credit-card split checker: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pcard_split_detector.py">scripts/pcard_split_detector.py</a></li>
+<li>Payment clustering checker: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py">scripts/ap_threshold_clustering.py</a></li>
+<li>Company cross-check script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_crosscheck.py">scripts/entity_crosscheck.py</a></li>
+<li>Donation timing test: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/timing_permutation_test.py">scripts/timing_permutation_test.py</a></li>
+<li>Optional offline copy, not required to get started: <a href="https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip">local-gov-audit-kit.zip</a></li>
+<li>Templates for people: <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates">https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates</a></li>
+</ul>
+        </div>
+      </details>
+      <details name="tdw-ai" id="starter-prompt">
+        <summary><span class="summary-title">9. Copy-and-Paste Message for Your AI</span></summary>
+        <div class="panel">
+<p class="url">Read https://taxdollarwatch.com/ai and help me audit my local government.</p>
+        </div>
+      </details>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">
+          <span class="footer-name">TaxDollarWatch</span>
+          <span class="footer-license">MIT License · © 2026 TaxDollarWatch</span>
+        </p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a>
+          <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://x.com/TaxDollarWatch" target="_blank" rel="noopener noreferrer">X (@TaxDollarWatch)</a>
+          <a href="/ai.txt">Plain-text (/ai.txt)</a>
+        </nav>
+        <div class="footer-notes">
+          <p class="disclaimer">Free, open-source educational guide provided &quot;as is&quot; under the MIT License &mdash; not legal, accounting, or investigative advice. Always verify anything your AI finds against the original public records and follow your local laws.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

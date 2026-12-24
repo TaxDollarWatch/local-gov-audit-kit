@@ -1,0 +1,13 @@
+# TaxDollarWatch
+
+> Free, open-source instructions that help anyone use an AI chat to audit local government spending from public records.
+
+TaxDollarWatch is an educational guide. Send the playbook to any AI chat, name a town, city, or county, and check every finding against the original public record. A red flag is a lead, not proof of wrongdoing.
+
+## Pages
+
+- [Home](https://taxdollarwatch.com/): start an audit with any AI chat
+- [AI audit playbook](https://taxdollarwatch.com/ai/): instructions to send to an AI
+- [Plain-text playbook](https://taxdollarwatch.com/ai.txt): the same playbook as plain text
+- [Version](https://taxdollarwatch.com/version.json): current playbook version
+- [Source kit](https://github.com/TaxDollarWatch/local-gov-audit-kit): MIT-licensed playbook, templates, and scripts
