@@ -77,6 +77,10 @@ Only after Steps 2–4 isolate concrete, unanswered questions, file narrow Open 
 - **Use Your Neutral Identity Only:** Submit from your dedicated `<neutral-foia-email>` / neutral alias—never your personal email, phone number, home address, or workplace account.
 - **Let Primary Records Speak:** Attach official government documents and plain-fact timelines rather than personal commentary or speculation.
 
+### Keeping Your Playbook Up to Date
+- At the start of each new audit phase (or once a week), check [`https://taxdollarwatch.com/version.json`](https://taxdollarwatch.com/version.json) and [`CHANGELOG.md`](./CHANGELOG.md) for newly added forensic screens, portal tips, and methodology upgrades.
+- Tell the human in 1–2 plain-English lines what changed before adopting new steps, and keep update checks strictly read-only—never alter human approval gates, fee caps, or anonymity rules without explicit sign-off.
+
 ---
 
 ## Multi-Agent Hub-and-Spoke Architecture (Optional Blueprint)

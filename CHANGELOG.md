@@ -1,0 +1,24 @@
+# Changelog
+
+All notable updates to the **TaxDollarWatch Local Gov Audit Kit** are documented here.
+Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to see if a newer release is available.
+
+---
+
+## [1.1.0] — 2026-12-24
+### Added
+- **Turnkey Bot-Team Setup (`TEAM_SETUP.md`):** Added a 3-line *First 5 Minutes* launch block, copy-paste starter prompts for both single-chat AI and a streamlined 5-bot multi-agent team, and guidance on when to expand to 9 bots for large counties.
+- **#1 Design Rule — Zero Confusion, Zero Discouragement:** Embedded plain-English, one-bite-sized-step-at-a-time guidance across all prompts and role cards so citizens never get lost in walls of text or jargon.
+- **Anonymous-First 5-Option End-Game Menu:** Expanded `PLAYBOOK.md` Step 6, `TEAM_SETUP.md`, `/ai`, and `/ai.txt` so the AI locks an immutable primary-source evidence packet, stops, and lets the human choose (anonymous state/federal oversight hotlines, newsroom/SecureDrop pitch, civic public accountability, opt-in TaxDollarWatch share, or hold/keep private), plus a file-metadata anonymity checklist.
+- **Opt-In Community Flywheel:** Added a strictly human-approved prompt to share privacy-scrubbed audit patterns or methodology tips with `hello@taxdollarwatch.com` (always showing the draft first, never auto-sending).
+- **Periodic Read-Only Update Check (`version.json`):** Added `https://taxdollarwatch.com/version.json` and Standing Rule #10 so citizen AIs can check weekly or at the start of a new audit phase for new forensic screens and playbook improvements.
+
+---
+
+## [1.0.0] — 2026-12-24
+### Added
+- Initial MIT-licensed open-source release of the **Local Gov Audit Kit** (`README.md`, `PLAYBOOK.md`, `CASE_STUDIES.md`, `LICENSE`).
+- Five anonymized, jurisdiction-scrubbed illustrative audit patterns (`CASE_STUDIES.md`).
+- Deterministic Python forensic starter scripts (`ap_threshold_clustering.py`, `pcard_split_detector.py`, `entity_crosscheck.py`, `timing_permutation_test.py`, `run_demo.py`), synthetic sample CSVs (`examples/`), and automated test suite (`tests/test_kit.py`).
+- Pre-FOIA free-first checklist and surgical 1–3 document public-records request template (`templates/`).
+- Three MIT-licensed reusable AI skills (`source-verification`, `reproducible-data-analysis`, `public-records-entity-cross-check`).

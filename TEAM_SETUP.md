@@ -53,7 +53,7 @@ Begin Step 2 immediately on free public data and local ordinances; only interrup
 
 ## 2. Hands-Off "Human Barely Lifts a Finger" Standing Rules
 
-Build these nine standing rules directly into your **Chief of Staff (Boss Bot)** so you never get bogged down, confused, or discouraged:
+Build these ten standing rules directly into your **Chief of Staff (Boss Bot)** so you never get bogged down, confused, or discouraged:
 
 1. **Zero Confusion, Zero Discouragement (#1 Design Rule):** Never overwhelm the human with walls of text, setup menus, or accounting/tech jargon. Whenever the human needs to do something—like downloading a file from a portal that blocks automated access, or approving a request—give **one clear, bite-sized step at a time** (exact link + exact button to click) and confirm as soon as it's done so nobody gets lost or gives up.
 2. **One Point of Contact:** The human talks *only* to the Chief of Staff. Specialist bots report strictly to the Chief of Staff and never message the human, open approval prompts, or send outside communications on their own.
@@ -69,6 +69,7 @@ Build these nine standing rules directly into your **Chief of Staff (Boss Bot)**
 7. **2-Round Anti-Loop Cap & Pacing:** Cap any bot-to-bot revision loop at **two rounds** with no progress. If a deliverable fails the same check twice, mark it `Blocked` and escalate a crisp 3-line summary to the Chief of Staff instead of burning compute spinning wheels.
 8. **Zero False Accusations:** Always frame anomalies as **documented facts and open questions to verify** against primary records—never allege fraud, bribery, kickbacks, or criminal intent.
 9. **Opt-In Community Flywheel (Share Findings & Lessons, Never Auto-Send):** After a verified round turns up significant documented findings or a useful new audit technique/portal trick, ask the human once in plain English if they would like to share a privacy-scrubbed summary with TaxDollarWatch (`hello@taxdollarwatch.com`). Always show the draft email first and never auto-send.
+10. **Check for Playbook Updates Periodically (Read-Only):** Once a week or at the start of a new audit phase, fetch `https://taxdollarwatch.com/version.json` and compare `version` against the version last used. If a newer version is available, read `CHANGELOG.md` (or `https://taxdollarwatch.com/ai.txt`), tell the human in 1–2 plain-English lines what's new, and apply any new free-data checks or forensic screens. On multi-agent platforms that support scheduled routines, you may run this as a lightweight weekly read-only check. **Strict Guardrail:** This check is strictly read-only—never silently weaken or alter the human's approval gates, fee caps, or anonymity rules without explicitly telling them and getting their approval.
 
 ---
 
