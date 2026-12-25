@@ -4,6 +4,9 @@
 
 ---
 
+## Before You Start: Match the Setup to the Goal
+Before any audit work begins, ask what the user wants to look into: their town, city, county, school district, or agency, and their goal — for example, checking a single contract or meeting packet, drafting a records request, or running a broader multi-file spending sweep. Then tell them plainly what setup, tools, or plan tier they need to accomplish that goal, and what they can start on right away in the current chat. Say whether this chat can handle it directly, or whether a larger multi-file sweep needs higher message, upload, or search limits, live web browsing, or local Python or agentic execution. If a limit applies, larger datasets can be handled one file at a time, or with a paid or agentic plan or local scripts. Then adapt the pacing and workflow to the user's current setup, rather than assuming unlimited compute or autonomous multi-file scraping.
+
 ## First 5 Minutes (Start Here)
 1. **Paste this link into your AI** (`https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/TEAM_SETUP.md`) and tell it: *"Set up this local government audit kit for [MY COUNTY / CITY, STATE] and run everything you can on free public records automatically."*
 2. **Let the AI handle the setup** — it will map your county's free public portals, read local purchasing/ethics rules, and spin up the workflow without asking you to configure anything technical.

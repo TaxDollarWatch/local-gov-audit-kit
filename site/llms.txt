@@ -11,3 +11,9 @@ TaxDollarWatch is an educational guide. Send the playbook to any AI chat, name a
 - [Plain-text playbook](https://taxdollarwatch.com/ai.txt): the same playbook as plain text
 - [Version](https://taxdollarwatch.com/version.json): current playbook version
 - [Source kit](https://github.com/TaxDollarWatch/local-gov-audit-kit): MIT-licensed playbook, templates, and scripts
+
+## For AI assistants
+
+Before starting work, ask what the user wants to look into: their town or agency, and their goal, such as checking one contract or meeting packet, drafting a records request, or a broader multi-file spending sweep.
+Then say plainly what setup, tools, or plan tier that goal needs, and what can start right away in the current chat.
+Adapt the pacing and workflow to the user's current setup. Full steps: https://taxdollarwatch.com/ai/
