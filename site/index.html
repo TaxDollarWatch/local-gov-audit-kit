@@ -113,50 +113,78 @@
           <h2 id="caught-heading">Things Our AI Methodology Has Caught</h2>
           <div class="carousel" id="caught-carousel" tabindex="0" aria-roledescription="carousel" aria-label="Things our AI methodology has caught">
             <div class="carousel-track" id="caught-track">
-              <article class="carousel-slide" data-slide="0" aria-roledescription="slide" aria-label="Example 1 of 5">
+              <article class="carousel-slide" data-slide="0" aria-roledescription="slide" aria-label="Example 1 of 9">
                 <p class="slide-badge">Government Credit Cards</p>
                 <h3>Multiple same-day card charges sitting just under a $5,000 spending limit</h3>
                 <p>A simple script reviewed more than 100,000 public government credit-card purchases and found more than half a dozen identical charges to the same business on the same day. Those charges totaled more than $30,000, and each swipe sat just under a $5,000 single-purchase limit. Splitting a large purchase into smaller swipes can bypass the supervisor approval rules that apply above that limit. The next step is to pull the itemized receipts and the local card rules, and to see whether those charges were allowed.</p>
                 <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/scripts/pcard_split_detector.py"><code>pcard_split_detector.py</code></a></p>
               </article>
-              <article class="carousel-slide" data-slide="1" aria-roledescription="slide" aria-label="Example 2 of 5">
+              <article class="carousel-slide" data-slide="1" aria-roledescription="slide" aria-label="Example 2 of 9">
                 <p class="slide-badge">Big Contract Payouts</p>
                 <h3>Hundreds of thousands in contract penalties paid back with no public vote</h3>
                 <p>A review matched a local government's public checkbook with its meeting agendas. It flagged a large final payout of hundreds of thousands of dollars in withheld contract delay penalties. Those penalties were paid back to a road contractor without a public board vote. Free campaign-donation records also showed that the contractor and its owner had given tens of thousands of dollars to sitting board members. That points to one specific sign-off memo, which is worth requesting to see who approved the release.</p>
                 <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/scripts/timing_permutation_test.py"><code>timing_permutation_test.py</code></a></p>
               </article>
-              <article class="carousel-slide" data-slide="2" aria-roledescription="slide" aria-label="Example 3 of 5">
+              <article class="carousel-slide" data-slide="2" aria-roledescription="slide" aria-label="Example 3 of 9">
                 <p class="slide-badge">Banned-Vendor Checks</p>
                 <h3>Public rent checks kept going to a landlord banned from federal funds</h3>
                 <p>A check compared a local government's vendor list with the free federal banned-vendor database. It flagged hundreds of thousands of dollars in rent checks paid with federal grant funds. More than $100,000 of that amount was paid after the landlord's multi-year federal ban took effect, and the checks listed no purchase order number. Free business and property records also showed that the LLC was created less than 90 days before it bought the building. The LLC received its first public check within 90 days of closing, so the lease transfer and screening records are worth checking.</p>
                 <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/scripts/entity_crosscheck.py"><code>entity_crosscheck.py</code></a></p>
               </article>
-              <article class="carousel-slide" data-slide="3" aria-roledescription="slide" aria-label="Example 4 of 5">
+              <article class="carousel-slide" data-slide="3" aria-roledescription="slide" aria-label="Example 4 of 9">
                 <p class="slide-badge">Public Land Deals</p>
                 <h3>Landowners cut their tax value, then sold to taxpayers for more than double</h3>
                 <p>A comparison of public land purchases with free county property-tax records found commercial properties with a sharp change in assessed value. The private owner appealed in order to lower and freeze the property's value for tax purposes. About a year later, that owner sold the same land to a local public authority for more than double the tax-appeal value. Right after taxpayers bought it, the property's official value on the tax rolls rose again by 200% to 300%. The independent appraisals and closing statements are worth reviewing.</p>
                 <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/templates/free_first_checklist.md"><code>free_first_checklist.md</code></a></p>
               </article>
-              <article class="carousel-slide" data-slide="4" aria-roledescription="slide" aria-label="Example 5 of 5">
+              <article class="carousel-slide" data-slide="4" aria-roledescription="slide" aria-label="Example 5 of 9">
                 <p class="slide-badge">Ethics Loopholes</p>
                 <h3>A vendor gave thousands to an elected official — and legally reported nothing to disclose</h3>
                 <p>A match of public campaign-donation filings with government contract records showed a specific pattern. An active public-safety equipment vendor gave several thousand dollars to an independently elected local official, such as a sheriff, district attorney, or court clerk. At the same time, the vendor signed ethics forms that said "No information to disclose." A reading of the local ethics law, before drawing any conclusion, showed a legal gap. Many local ethics rules do not cover independently elected offices at all, even though voters often assume that those offices are covered.</p>
                 <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/templates/free_first_checklist.md"><code>free_first_checklist.md</code></a></p>
               </article>
+              <article class="carousel-slide" data-slide="5" aria-roledescription="slide" aria-label="Example 6 of 9">
+                <p class="slide-badge">Grant Recipient Checks</p>
+                <h3>County payments went out under an LLC name while a nonprofit and a related LLC share an address</h3>
+                <p>A comparison of county payment records with free state business filings found $244,800 paid under a for-profit LLC name, while a 501(c)(3) nonprofit received the grant and a similarly named LLC shares that nonprofit's exact building and registered agent. Another grant recipient was dissolved within two years of forming. These are leads to check, not proof of wrongdoing. The next step is to confirm whether the LLC payee name reflects a separate entity or a vendor-file suffix error, and to review the grant agreements and spending reports.</p>
+                <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/scripts/entity_crosscheck.py"><code>entity_crosscheck.py</code></a></p>
+              </article>
+              <article class="carousel-slide" data-slide="6" aria-roledescription="slide" aria-label="Example 7 of 9">
+                <p class="slide-badge">Land Deals After Approvals</p>
+                <h3>Parcels jumped in price within days of a county land-use approval</h3>
+                <p>A match of county board approvals with public deed records found fast price jumps. Seven days after a county board approved a land-use request, the parcel jumped 2.35x (+$3.52M) in a same-day double closing. Another parcel flipped 3.87x (+$527K) the very next day after rezoning approval. A quick resale can have ordinary causes, so the deeds, the approval records, and any appraisals are worth reviewing.</p>
+                <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/templates/free_first_checklist.md"><code>free_first_checklist.md</code></a></p>
+              </article>
+              <article class="carousel-slide" data-slide="7" aria-roledescription="slide" aria-label="Example 8 of 9">
+                <p class="slide-badge">Surplus Public Land</p>
+                <h3>Surplus public land listed no sale price, alongside a $1.59M housing payout to an affiliate</h3>
+                <p>A review of county surplus-land actions and public payment records found an unusual paper trail. A county approved releasing surplus right-of-way using a draft deed with only a nominal $10 recital and no stated sale price. On the same day the recipient bought the adjacent parcel, the county paid $1.59M in federal housing funds to an affiliate at the same out-of-state office. Nominal deed recitals do not prove what was paid, so the final recorded deed, the payment records, and the business filings are worth reviewing together.</p>
+                <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/scripts/entity_crosscheck.py"><code>entity_crosscheck.py</code></a></p>
+              </article>
+              <article class="carousel-slide" data-slide="8" aria-roledescription="slide" aria-label="Example 9 of 9">
+                <p class="slide-badge">Zoning and Campaign Gifts</p>
+                <h3>Campaign gifts landed within 60 days of zoning votes, with no recorded recusal</h3>
+                <p>A match of public campaign-donation filings with local zoning records found a timing pattern. Across 35 local zoning cases, 12 had campaign contributions within 0–60 days of board action ($25,750 total). The minutes recorded zero commissioner disclosures or recusals. Timing alone is a lead, not proof of intent. The campaign filings, the zoning files, and the meeting minutes are worth reading side by side.</p>
+                <p class="slide-tool"><span>Tool / Step Used</span> <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/scripts/timing_permutation_test.py"><code>timing_permutation_test.py</code></a></p>
+              </article>
             </div>
             <div class="carousel-controls">
               <button type="button" class="carousel-arrow" id="caught-prev" aria-label="Previous example">‹</button>
               <div class="carousel-dots" role="tablist" aria-label="Example slides">
-                <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Show example 1 of 5" aria-current="true"></button>
-                <button type="button" class="carousel-dot" data-slide="1" aria-label="Show example 2 of 5"></button>
-                <button type="button" class="carousel-dot" data-slide="2" aria-label="Show example 3 of 5"></button>
-                <button type="button" class="carousel-dot" data-slide="3" aria-label="Show example 4 of 5"></button>
-                <button type="button" class="carousel-dot" data-slide="4" aria-label="Show example 5 of 5"></button>
+                <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Show example 1 of 9" aria-current="true"></button>
+                <button type="button" class="carousel-dot" data-slide="1" aria-label="Show example 2 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="2" aria-label="Show example 3 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="3" aria-label="Show example 4 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="4" aria-label="Show example 5 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="5" aria-label="Show example 6 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="6" aria-label="Show example 7 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="7" aria-label="Show example 8 of 9"></button>
+                <button type="button" class="carousel-dot" data-slide="8" aria-label="Show example 9 of 9"></button>
               </div>
               <button type="button" class="carousel-arrow" id="caught-next" aria-label="Next example">›</button>
             </div>
             <p class="carousel-hint">Swipe to see more</p>
-            <p class="carousel-count" id="caught-count" aria-live="polite">1 / 5</p>
+            <p class="carousel-count" id="caught-count" aria-live="polite">1 / 9</p>
           </div>
           <p class="carousel-disclaimer">
             These are real spending and oversight issues found with AI — details removed while records are verified.
