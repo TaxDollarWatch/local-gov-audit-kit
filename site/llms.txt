@@ -35,4 +35,16 @@ For any U.S. town, city, county, school district, or special district. A match o
 7. Surplus vehicle and equipment auctions: auction results and disposal lists; low sale prices, buyer concentration, and resales to related bidders.
 8. Payroll and overtime: payroll registers and termination dates; pay after termination, shared deposit accounts, and overtime outliers. Share department-level totals only.
 
+## Pro-grade free sources and forensic checks
+
+Every screen, file-metadata match, or math outlier is a lead to verify against primary public records, not proof of fraud, collusion, or wrongdoing.
+
+- **Federal Single Audits (https://www.fac.gov):** Public audits of local governments, school districts, and nonprofits above the federal Single Audit threshold — shows documented material weaknesses, significant deficiencies, and questioned costs.
+- **Civil court dockets (https://www.courtlistener.com & county clerk portals):** Partner breakups, unpaid-subcontractor suits, and sworn complaints that can reveal shell companies, hidden co-owners, or side deals.
+- **Personal Financial Disclosures (PFDs) & state trade-licensing boards:** Public ethics filings listing officials' LLCs, real estate, and side businesses, paired with contractor license checks.
+- **Public address & satellite/street-view checks:** Compare high-dollar vendor addresses against public maps and aerial/street imagery (real facility vs. UPS Store mailbox, virtual office, or home, and whether billed outdoor work visibly occurred). Strictly public imagery only — never trespass or visit private homes.
+- **Entity-graph & network clustering:** Map vendors, bidders, and nonprofits sharing a registered agent, address, CPA/tax preparer, phone, or domain.
+- **DOJ PCSF bid-collusion & PDF metadata checks (https://www.justice.gov/atr/procurement-collusion-strike-force):** Unit-price ratio spreads, bidder turn-taking, losing bidders turning into winner subcontractors, and PDF author/software/timestamp metadata on competing public-record quotes.
+- **Benford's Law & statistical outlier scoring (GAO-15-593SP, https://www.gao.gov/products/gao-15-593sp):** Leading-digit screening plus z-score/IQR outlier checks to spot subtle split-purchase bunching and fabricated invoice series.
+
 Full steps: https://taxdollarwatch.com/ai/

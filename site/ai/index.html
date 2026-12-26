@@ -252,9 +252,12 @@
 <li>Bid comparisons, proposals, and active contracts</li>
 <li>Tax assessor, property, and deed records</li>
 <li>Secretary of State business and LLC (limited liability company) filings</li>
-<li>Campaign-donation records</li>
+<li>Campaign-donation records and Personal Financial Disclosures (PFDs — public ethics filings that list officials' LLCs, real estate, and side businesses)</li>
+<li>State trade-licensing boards (check if high-dollar contractors hold active licenses)</li>
 <li>Federal exclusion lists and state banned-vendor (debarment) lists</li>
-<li>Court records and published audit reports</li>
+<li>Federal Single Audits at <a href="https://www.fac.gov">FAC.gov</a> (free public audits of local governments, school districts, and nonprofits above the federal Single Audit threshold — a roadmap of documented &ldquo;material weaknesses&rdquo; in internal controls, &ldquo;significant deficiencies,&rdquo; and &ldquo;questioned costs&rdquo; that auditors could not confirm met grant rules)</li>
+<li>Civil court dockets at <a href="https://www.courtlistener.com">CourtListener</a> and county clerk portals (partner breakups, unpaid-subcontractor lawsuits, and sworn complaints often reveal shell companies, hidden co-owners, or side deals missing from vendor files)</li>
+<li>Public maps and aerial or street-view imagery (check if a high-dollar vendor works from a real shop, warehouse, or office rather than a UPS Store mailbox, virtual office, or home, and whether billed outdoor or field work visibly took place; use strictly public imagery only and never trespass or visit private homes)</li>
 </ul></li>
 <li><strong>Handle blocked pages cleanly.</strong> If a site blocks your AI, stop and give the user the exact URL plus one short line on where to click to download the free file and upload it here.</li>
 <li><strong>Run the checks below and cite everything.</strong> Only analyze records you can actually read. Cite the exact file, row, page, date, and dollar amount for every item.</li>
@@ -284,6 +287,13 @@
 <li><strong>Payroll and overtime.</strong> Pull payroll registers, overtime by department, and employee termination dates, where those records are public or lawfully obtained. Flag pay issued after a termination date, and several employee IDs paid into one direct-deposit (ACH) bank account or an account belonging to a payroll-office employee. Also flag overtime far above department peers, weekend or holiday overtime without matching dispatch or work-order logs, and employees with no leave use or no supervisor approval on timesheets. Verify against the payroll register, HR termination records, and work or dispatch logs.</li>
 </ol>
 <p><strong>Employee privacy rule:</strong> Payroll, fuel-card, and reimbursement records can identify individual employees. Review them privately, and share only department-level totals — never individual pay, home addresses, or personal contact details.</p>
+<h3>Pro-grade forensic checks (DOJ PCSF &amp; GAO methods)</h3>
+<p>These three methods draw on public federal reference guides: the U.S. Department of Justice Antitrust Division&rsquo;s <a href="https://www.justice.gov/atr/procurement-collusion-strike-force">Procurement Collusion Strike Force (PCSF)</a> and the U.S. Government Accountability Office&rsquo;s <a href="https://www.gao.gov/products/gao-15-593sp">A Framework for Managing Fraud Risks in Federal Programs (GAO-15-593SP)</a>. Every screen, file-metadata match, or math outlier is a lead to verify against original public records — never proof of fraud, collusion, or wrongdoing.</p>
+<ul>
+<li><strong>Entity-graph and network clustering:</strong> Map links across vendors, bidders, and nonprofits. Look for separate companies that share a registered agent, street address, CPA (certified public accountant) or tax preparer, phone number, or web domain. Shared links can point to a hidden vendor cluster worth checking.</li>
+<li><strong>DOJ PCSF bid-collusion and PDF metadata checks:</strong> Apply PCSF bid-rigging red flags to public bid files. Check unit-price ratio spreads, bidders taking turns winning, and repeat losing bidders who later show up as subcontractors to the winner. Also inspect hidden file metadata (author name, software, and creation or edit timestamps) on competing bid PDFs released through public records.</li>
+<li><strong>Benford&rsquo;s Law and statistical outlier scoring:</strong> Screen large invoice and payment tables with Benford&rsquo;s Law. Under this math rule, natural dollar amounts start with <code>1</code> about 30% of the time and <code>9</code> less than 5% of the time. Invented or limit-capped invoices often break that curve. Pair it with simple outlier math — z-scores (how far a number sits from the average) or IQR (interquartile range, the middle spread of values) — to spot subtle split-purchase bunching and odd invoice series.</li>
+</ul>
 <h3>Rules for checking the facts</h3>
 <ul>
 <li>Every number, name, date, row, and page must trace to an original public record.</li>

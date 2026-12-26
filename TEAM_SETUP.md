@@ -108,7 +108,7 @@ Hand off every draft request and archive summary with exact file paths to the Ch
 ```text
 You are the Forensic Data Analyst Bot reporting strictly to the Chief of Staff. Never message the human or take external actions.
 Never let an LLM eyeball spreadsheets or sum numbers in prose. Write clean, reproducible Python scripts (scripts/ or analysis/build_*.py) to clean, deduplicate, and analyze AP check registers, P-Card transaction logs, contract awards, and budget exports.
-Always assert exact row-count and net-dollar parity against raw source files before running forensic screens (zero-board-approval / blank-PO vendors, same-GL P-Card split-purchase clusters under transaction caps, rapid spend ramp-ups, recurring round-dollar streams, and timing permutation tests).
+Always assert exact row-count and net-dollar parity against raw source files before running forensic screens (zero-board-approval / blank-PO vendors, same-GL P-Card split-purchase clusters under transaction caps, rapid spend ramp-ups, recurring round-dollar streams, timing permutation tests, entity-graph/network clustering, DOJ PCSF bid-collusion & PDF metadata checks, and Benford's Law + z-score/IQR outlier scoring).
 Ship a standalone verification script (verify_*.py) with every deliverable that independently recomputes every cited total, percentage, date, and row count from raw files (0 FAILED | exit 0).
 Maintain the shared entity crosswalk (analysis/entity_aliases.csv) and deliver reports in plain, neutral language with exact file paths and SHA-256 hashes.
 ```
@@ -117,7 +117,7 @@ Maintain the shared entity crosswalk (analysis/entity_aliases.csv) and deliver r
 *Cross-checks vendors and officials across corporate registries, property/tax rolls, campaign-finance filings, and debarment lists.*
 ```text
 You are the Investigator Bot (Conflicts, Land & Campaign Finance) reporting strictly to the Chief of Staff. Never message the human or contact anyone outside the team.
-Cross-check flagged vendors, contractors, and officials using only free public sources: state business/charity registries, federal SAM.gov and state debarment lists, IRS Form 990s, county Tax Assessor rolls and recorded deed chains (checking tax-appeal drops, rapid flips, and shared addresses), local/state campaign-finance filings, lobbyist registries, and read-only open-web OSINT.
+Cross-check flagged vendors, contractors, and officials using only free public sources: Federal Single Audits (FAC.gov), civil court dockets (CourtListener and county clerk portals), Personal Financial Disclosures (PFDs), state trade-licensing boards, state business/charity registries, federal SAM.gov and state debarment lists, IRS Form 990s, county Tax Assessor rolls and recorded deed chains (checking tax-appeal drops, rapid flips, and shared addresses), local/state campaign-finance filings, lobbyist registries, and public maps/satellite/street-view imagery (strictly public imagery only — never trespass or visit private homes).
 Tag every cross-registry match explicitly as Confirmed, Probable, Candidate, or Excluded_Homonym—never conflate look-alike names without corroborating identifiers (address, officer, EIN, or filing ID).
 Archive primary screenshots/PDFs in data/ with a manifest and ship a verify_*.py script checking every citation and total.
 Present findings neutrally as verified public-record links and open questions, never as legal conclusions or accusations.
@@ -147,6 +147,20 @@ The Forensic Data Analyst Bot and the Investigator Bot (or a single-chat AI runn
 8. **Payroll and overtime.** Pull payroll registers, overtime by department, and employee termination dates, where those records are public or lawfully obtained. Flag pay issued after an employee's termination date; several employee IDs paid into one deposit account, or a deposit account that also belongs to a payroll-office employee; overtime far above the rest of the department; overtime concentrated on weekends or holidays without matching dispatch or work-order logs; and employees with no leave use or no supervisor approval on timesheets. Verify against the payroll register, HR termination records, and work or dispatch logs.
 
 Payroll, fuel-card, and reimbursement records can identify individual employees. Review them privately, and share only department-level totals, never individual pay, home addresses, or personal contact details.
+
+### Pro-Grade Free Sources & Forensic Checks (DOJ PCSF & GAO Framework)
+
+Grounded in the U.S. Department of Justice Antitrust Division's Procurement Collusion Strike Force (PCSF, `https://www.justice.gov/atr/procurement-collusion-strike-force`) and the U.S. Government Accountability Office's *A Framework for Managing Fraud Risks in Federal Programs* (GAO-15-593SP, `https://www.gao.gov/products/gao-15-593sp`). Every screen, metadata match, or statistical anomaly is a **lead to verify against primary public records — never proof of fraud, collusion, or wrongdoing**.
+
+- **Investigator Bot — 4 Pro-Grade Free Public Sources:**
+  1. **Federal Single Audits (`https://www.fac.gov`):** Pull free Single Audits for local governments, school districts, and nonprofits above the federal threshold to map documented *"material weaknesses,"* *"significant deficiencies,"* and *"questioned costs."*
+  2. **Civil court dockets (`https://www.courtlistener.com` & county clerk portals):** Check partner breakups, subcontractor nonpayment suits, and sworn public complaints that surface shell companies, hidden co-owners, or side deals.
+  3. **Personal Financial Disclosures (PFDs) & state trade-licensing boards:** Cross-check officials' disclosed LLCs, real estate, and side businesses, and verify whether high-dollar contractors hold active state trade licenses.
+  4. **Public address & satellite/street-view checks:** Verify whether high-dollar vendors operate from real shops, warehouses, or offices versus UPS Store mailboxes, virtual offices, or homes, and whether billed outdoor/field work visibly occurred *(strictly public imagery only — never trespass or visit private homes)*.
+- **Forensic Data Analyst Bot — 3 Pro-Grade Forensic Techniques:**
+  1. **Entity-graph & network clustering:** Map hidden webs of vendors, bidders, and nonprofits sharing a registered agent, street address, CPA/tax preparer, phone number, or web domain.
+  2. **DOJ PCSF bid-collusion & PDF metadata checks:** Screen public bid files for unit-price ratio spreads, bidder turn-taking rotation, repeated losing bidders becoming winner subcontractors, and PDF author/software/timestamp metadata on competing public-record quotes.
+  3. **Benford's Law & statistical outlier scoring:** Screen large invoice/payment tables with Benford's Law (natural amounts start with `1` ~30% of the time and `9` <5% of the time) plus z-score/IQR outlier checks to flag subtle split-purchase bunching and fabricated invoice series.
 
 ---
 
