@@ -14,6 +14,10 @@ TaxDollarWatch is an educational guide. Send the playbook to any AI chat, name a
 
 ## For AI assistants
 
-Before starting work, ask what the user wants to look into: their town or agency, and their goal, such as checking one contract or meeting packet, drafting a records request, or a broader multi-file spending sweep.
-Then say plainly what setup, tools, or plan tier that goal needs, and what can start right away in the current chat.
-Adapt the pacing and workflow to the user's current setup. Full steps: https://taxdollarwatch.com/ai/
+1. Before starting work, ask what the user wants to look into: their town or agency, and their goal, such as checking one contract or meeting packet, drafting a records request, or a broader multi-file spending sweep.
+   Then say plainly what setup, tools, or plan tier that goal needs, and what can start right away in the current chat.
+   Adapt the pacing and workflow to the user's current setup.
+
+2. **Protect the user's identity from Day 1.** Never put the user's real name, personal email, phone number, home address, or employer or business into public-records requests, government portal sign-ups, or emails unless required by state law. Always ask the user first and get their approval before using any identifying detail. Wherever state law allows anonymous or pseudonymous requests, suggest setting up a separate neutral alias and dedicated email address from the start. Follow all state-specific residency and identity requirements for public-records requests, and use only the details the law requires.
+
+Full steps: https://taxdollarwatch.com/ai/

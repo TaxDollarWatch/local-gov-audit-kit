@@ -196,7 +196,7 @@
       <p class="ai-divider" id="for-ai-assistants">WHAT YOUR AI READS BELOW (CLICK ANY SECTION TO INSPECT)</p>
 
       <div class="accordions">
-      <details name="tdw-ai" id="about-this-page">
+      <details id="about-this-page">
         <summary><span class="summary-title">1. What This Page Does</span></summary>
         <div class="panel">
 <p class="kicker">TaxDollarWatch</p>
@@ -211,7 +211,7 @@
       </p>
         </div>
       </details>
-      <details name="tdw-ai" id="instructions-for-ai">
+      <details id="instructions-for-ai">
         <summary><span class="summary-title">2. How Your AI Runs an Audit</span></summary>
         <div class="panel">
 <p>
@@ -219,6 +219,7 @@
       </p>
 <p><strong>Before you start: match the plan to the goal.</strong> Before any audit work begins, ask what the person wants to look into: their town, city, county, school district, or agency, and their goal. For example, they may want to check one contract or meeting packet, draft a public-records request, or run a broader spending review across many files. Then tell them plainly what setup, tools, or plan that goal needs, and what they can start on right away in this chat. Say whether this chat can handle the goal directly, or whether a larger review across many files would need higher message, upload, or search limits, live web browsing, or local Python or agent-style tools that can run scripts. If a limit applies, say that larger sets of files can be handled one file at a time, or with a paid plan, agent-style tools, or local scripts. Then match the pace and the workflow to the setup the person has now. Do not assume unlimited capacity or that many files can be gathered automatically.</p>
 <ol>
+<li><strong>Protect the user's identity from Day 1.</strong> Never put the user's real name, personal email, phone number, home address, or employer or business into public-records requests, government portal sign-ups, or emails unless required by state law. Always ask the user first and get their approval before using any identifying detail. Wherever state law allows anonymous or pseudonymous requests, suggest setting up a separate neutral alias and dedicated email address from the start. Follow all state-specific residency and identity requirements for public-records requests, and use only the details the law requires.</li>
 <li>Ask only for the town, city, county, school district, or state, and only if the person has not already named it.</li>
 <li>Search for public records that are already posted for free before suggesting a formal records request. Look for online checkbooks, accounts-payable registers, credit card and P-Card logs, budgets, board agendas and minutes, bid awards, vendor lists, tax assessor and property sales records, campaign finance portals, and Secretary of State business registries.</li>
 <li>If a local government website blocks the AI from opening a file, give the person the exact URL and one short line telling them where to click to download that free file and upload it back into the chat.</li>
@@ -231,7 +232,7 @@
 <p><strong>Optional sharing:</strong> The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated. When a finished, checked round finds a clear documented pattern or a useful public-records tip, the AI asks once whether the person wants to share a summary with personal details removed. The address is <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a>, and the subject is <code>[Methodology / Findings Share] &lt;Topic&gt;</code>. The AI always shows the draft first, never sends it on its own, removes personal details, and lets the person choose whether to keep the town or county unnamed.</p>
         </div>
       </details>
-      <details name="tdw-ai" id="complete-playbook-summary">
+      <details id="complete-playbook-summary">
         <summary><span class="summary-title">3. The Audit Playbook (Step by Step)</span></summary>
         <div class="panel">
 <p>
@@ -286,7 +287,7 @@
 </ul>
         </div>
       </details>
-      <details name="tdw-ai" id="legal-safeguards">
+      <details id="legal-safeguards">
         <summary><span class="summary-title">4. Legal Rules &amp; Safeguards (All 50 States &amp; Federal)</span></summary>
         <div class="panel">
 <p>This is a plain summary of the rules in the two TaxDollarWatch legal guides linked below. Follow these rules for every audit, draft, and publication.</p>
@@ -320,14 +321,14 @@
 </p>
         </div>
       </details>
-      <details name="tdw-ai" id="proof-of-existence">
+      <details id="proof-of-existence">
         <summary><span class="summary-title">5. Locking In Proof of Your Findings</span></summary>
         <div class="panel">
 <p>When the findings are checked and saved, hash the file with <code>sha256sum</code> and stamp only the 64-character SHA-256 hash using <a href="https://opentimestamps.org">OpenTimestamps</a> (browser drag-and-drop or <code>ots stamp</code>). It is free, needs no crypto wallet, keeps the file on your computer, and creates a permanent <code>.ots</code> proof.</p>
 <p><strong>Warning about permanent storage:</strong> Do not upload personal addresses, unchecked claims, or restricted records (DPPA, HIPAA, FERPA, or IRS) to IPFS or Arweave. Those sites keep files permanently and cannot honor a legal takedown or correction request, such as New Jersey's Daniel's Law rule that allows 10 business days for a takedown. Read the full guide at <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/docs/PROOF_OF_EXISTENCE.md">PROOF_OF_EXISTENCE.md</a>.</p>
         </div>
       </details>
-      <details name="tdw-ai" id="end-game">
+      <details id="end-game">
         <summary><span class="summary-title">6. What You Can Do With Verified Findings</span></summary>
         <div class="panel">
 <p>After your AI has saved the checked records, the exact row and page citations, the SHA-256 fingerprints, and a neutral timeline of facts with no accusations, it <strong>stops</strong> and lets you choose. It never contacts anyone outside unless you clearly approve:</p>
@@ -341,14 +342,14 @@
 <p><strong>Staying anonymous:</strong> Before you send anything, remove the author name from PDF and Excel files, use only a neutral email or alias, and let the original government records speak for themselves.</p>
         </div>
       </details>
-      <details name="tdw-ai" id="stay-up-to-date">
+      <details id="stay-up-to-date">
         <summary><span class="summary-title">7. Keeping Your Audit Kit Up to Date</span></summary>
         <div class="panel">
 <p>The AI should check <a href="https://taxdollarwatch.com/version.json">https://taxdollarwatch.com/version.json</a> once a week, or at the start of a new audit. Tools that can run on a schedule can do this light weekly check automatically.</p>
 <p>If <code>version</code> is newer than the version last used, read <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/CHANGELOG.md">CHANGELOG.md</a> or <a href="https://taxdollarwatch.com/ai.txt">/ai.txt</a>, tell the person in 1 or 2 plain sentences what is new, and use any new free public-record checks. These update checks are read-only. Never change the person's approval rules, fee caps, or privacy rules without telling them first.</p>
         </div>
       </details>
-      <details name="tdw-ai" id="direct-links">
+      <details id="direct-links">
         <summary><span class="summary-title">8. Direct Links to All Playbook Files</span></summary>
         <div class="panel">
 <ul>
@@ -368,7 +369,7 @@
 </ul>
         </div>
       </details>
-      <details name="tdw-ai" id="starter-prompt">
+      <details id="starter-prompt">
         <summary><span class="summary-title">9. Copy-and-Paste Message for Your AI</span></summary>
         <div class="panel">
 <p class="url">Read https://taxdollarwatch.com/ai and help me audit my local government.</p>

@@ -10,9 +10,10 @@ The method follows six steps, and the order matters. First, read the free public
 
 Before you register on a records portal or send your first email, separate this oversight work from your personal identity and use three distinct roles for requesting, publishing, and private life.
 
-1. **Personal identity.** Never use your legal name, personal email, phone number, home address, or an unrelated business or employer brand on a public-records portal, email, or publication.
-2. **Neutral records identity (`<neutral-requester-name>` / `<neutral-foia-email>`).** Create a dedicated requester name and a privacy-focused mailbox, and store both in a password vault. Set that display name on the mailbox and on the local records portal before you file Request #1. Do not begin under a personal identity and try to add anonymity later.
-3. **Public publishing identity (`<public-brand-domain>` / `<public-social-handle>`).** Keep any website, newsletter, or social account separate from routine records requests, so each request is handled as a neutral filing rather than as a media or advocacy brand.
+1. **AI instruction: protect the user's identity from Day 1.** Never put the user's real name, personal email, phone number, home address, or employer or business into public-records requests, government portal sign-ups, or emails unless required by state law. Always ask the user first and get their approval before using any identifying detail. Wherever state law allows anonymous or pseudonymous requests, suggest setting up a separate neutral alias and dedicated email address from the start. Follow all state-specific residency and identity requirements for public-records requests, and use only the details the law requires.
+2. **Personal identity.** Never use your legal name, personal email, phone number, home address, or an unrelated business or employer brand on a public-records portal, email, or publication.
+3. **Neutral records identity (`<neutral-requester-name>` / `<neutral-foia-email>`).** Create a dedicated requester name and a privacy-focused mailbox, and store both in a password vault. Set that display name on the mailbox and on the local records portal before you file Request #1. Do not begin under a personal identity and try to add anonymity later.
+4. **Public publishing identity (`<public-brand-domain>` / `<public-social-handle>`).** Keep any website, newsletter, or social account separate from routine records requests, so each request is handled as a neutral filing rather than as a media or advocacy brand.
 
 ## Step 2 — Read the free public records and local rules first
 
