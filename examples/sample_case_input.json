@@ -1,0 +1,140 @@
+{
+  "case_id": "SAMPLE-001",
+  "title": "Oakridge County: Sample Surplus Parcel Release and Same-Week Grant Payment",
+  "subtitle": "Synthetic demonstration case for the public audit kit (all names, dates, and figures are fictional)",
+  "jurisdiction": "Oakridge County (fictional)",
+  "prepared": "Sample file for demonstration only",
+  "headline_amount": "$250,000",
+  "headline_amount_label": "Public Dollars at Issue",
+  "headline_amount_caption": "Fictional grant payment to Example Housing Partners, LLC on 2025-01-15 (sample_payment_register.csv row 412); the parcel release states no sale price.",
+  "summary": "Fictional minutes show that on 2025-03-11 the Oakridge County Board approved releasing a 0.42-acre surplus parcel, PIN 0123 456, to Maple Ridge Housing, LP, with no sale price stated; the draft deed recites a nominal $10.00, which does not establish the actual cash received. On 2025-01-15, 55 days earlier, county records show a separate $250,000 grant payment to Example Housing Partners, LLC. When a public land release states no price, residents cannot tell from the agenda what the public received.",
+  "why_it_matters": "",
+  "kpis": [
+    {
+      "label": "Surplus parcel area",
+      "value": "0.42 acres"
+    },
+    {
+      "label": "Stated sale price",
+      "value": "Not stated"
+    },
+    {
+      "label": "Separate grant payment",
+      "value": "$250,000"
+    },
+    {
+      "label": "Days between payment and approval",
+      "value": "55 days"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-01-15",
+      "title": "Grant payment recorded. County payment register lists $250,000 to Example Housing Partners, LLC, described as an affordable-housing grant payment."
+    },
+    {
+      "date": "2025-03-11",
+      "title": "Board approves surplus release. Board approves release of 0.42 acres of surplus parcel PIN 0123 456 to Maple Ridge Housing, LP, vote 5-0. No sale price is stated."
+    },
+    {
+      "date": "2025-04-02",
+      "title": "Deed recorded. Tax roll records a transfer from Oakridge County to Maple Ridge Housing, LP, with amount $0."
+    }
+  ],
+  "receipts": [
+    {
+      "date": "2025-03-11",
+      "item": "Board approval of surplus release, PIN 0123 456, 0.42 acres, to Maple Ridge Housing, LP, vote 5-0",
+      "amount": "Not stated",
+      "citation": "sample_board_minutes_2025-03-11.pdf page 3",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000001",
+      "source_link": "",
+      "status": "Verified public record"
+    },
+    {
+      "date": "2025-03-11",
+      "item": "Draft quitclaim deed recites nominal $10.00 and other valuable considerations",
+      "amount": "$10.00 (nominal recital)",
+      "citation": "sample_agenda_packet_2025-03-11.pdf page 8",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000002",
+      "source_link": "",
+      "status": "Verified public record"
+    },
+    {
+      "date": "2025-01-15",
+      "item": "Grant payment to Example Housing Partners, LLC",
+      "amount": "$250,000",
+      "citation": "sample_payment_register.csv row 412",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000003",
+      "source_link": "",
+      "status": "Verified public record"
+    },
+    {
+      "date": "2025-04-02",
+      "item": "Tax roll transfer of PIN 0123 456 from Oakridge County to Maple Ridge Housing, LP",
+      "amount": "$0",
+      "citation": "sample_tax_roll.csv row 88; Deed Book 100 / Page 20",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000004",
+      "source_link": "",
+      "status": "Context"
+    },
+    {
+      "date": "",
+      "item": "Shared mailing address for Maple Ridge Housing, LP and Example Housing Partners, LLC in a secondary directory",
+      "amount": "",
+      "citation": "sample_directory_listing.txt",
+      "sha256": "",
+      "source_link": "",
+      "status": "Unverified name/address lead"
+    }
+  ],
+  "open_questions": [
+    "What consideration, if any, did the County receive for the release of PIN 0123 456, and where is it recorded?",
+    "Was an appraisal or other valuation of the surplus parcel prepared before the release?",
+    "What was the purpose of the $250,000 grant payment to Example Housing Partners, LLC, and which agreement governs it?",
+    "Is there any documented relationship between Maple Ridge Housing, LP and Example Housing Partners, LLC?"
+  ],
+  "context_notes": [
+    "A nominal $10.00 recital in a draft deed does not establish the actual cash received.",
+    "The grant payment is described as an affordable-housing payment; no sample record identifies it as payment for the parcel.",
+    "The shared mailing address comes from a secondary directory and does not establish common ownership."
+  ],
+  "speaking_notes": {
+    "opening": "Good evening. I am here to ask about public records on the release of surplus parcel 0123 456. These are questions for verification, not accusations.",
+    "records": "The March 11, 2025 minutes show the Board approved releasing 0.42 acres to Maple Ridge Housing, LP, with no sale price stated. The draft deed recites a nominal ten dollars. On January 15, 2025, the payment register shows a separate 250,000 dollar grant payment to Example Housing Partners, LLC.",
+    "questions": "I ask what consideration the County received, whether a valuation was prepared, and what agreement governs the grant payment.",
+    "closing": "I respectfully request answers drawn from the primary records. Thank you."
+  },
+  "audience": {
+    "verification_checklist": [
+      "Download the March 11, 2025 board minutes and agenda packet from the County website.",
+      "Find the surplus release item on page 3 of the minutes and the draft deed on page 8 of the packet.",
+      "Find row 412 of the payment register and confirm the date, payee, and amount.",
+      "Compare SHA-256 hashes of your copies with the receipts table.",
+      "Send the open questions to the County and keep the written answers."
+    ],
+    "reporter_hook": "A fictional county released a surplus parcel with no stated sale price; a separate grant payment to a similarly addressed organization came 55 days earlier.",
+    "verified_points": [
+      "2025-03-11: Board approved release of PIN 0123 456, no sale price stated (minutes page 3).",
+      "2025-01-15: $250,000 grant payment to Example Housing Partners, LLC (payment register row 412)."
+    ],
+    "ask_officials": [
+      "What consideration did the County receive for the parcel?",
+      "Was a valuation prepared before the release?",
+      "What agreement governs the grant payment?"
+    ],
+    "document_pull_checklist": [
+      "Board minutes, 2025-03-11, page 3",
+      "Agenda packet draft deed, page 8",
+      "Payment register row 412",
+      "Recorded deed, Book 100 / Page 20"
+    ],
+    "audit_scope": "Determine whether the surplus release of PIN 0123 456 and the related grant payment were documented and approved under applicable County procedures.",
+    "review_touchpoints": [
+      "Surplus property disposal procedures and valuation requirements.",
+      "Grant agreement terms for the affordable-housing payment.",
+      "Record retention for deeds and payment support."
+    ]
+  },
+  "hook": "A fictional county released a surplus parcel with no stated sale price, 55 days after a separate $250,000 grant payment to another housing organization."
+}

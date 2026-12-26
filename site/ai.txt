@@ -169,6 +169,8 @@ Once verified records, exact row and page citations, SHA-256 fingerprints, and a
 4. **Optional TaxDollarWatch share:** The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated. When a finished, checked round turns up a clear documented pattern or a useful public-records tip, ask once if the user wants to share a privacy-scrubbed summary with TaxDollarWatch at hello@taxdollarwatch.com (Subject: [Methodology / Findings Share] <Topic>). Always show the draft first, never send it on your own, strip personal details, and let the user choose whether to keep their town or county unnamed.
 5. **Hold or keep private:** Waiting for more records, or keeping findings private, is always a valid choice.
 
+**Build a 2-page case brief per verified finding:** Before sharing anything, run `scripts/build_case_brief.py` on a JSON summary of checked facts (see `examples/sample_case_input.json`). Pick an audience mode — `general`, `reporter`, `auditor`, or `public_comment` (a 3-minute speaking script). It creates a clean, printable 2-page HTML or PDF brief with the headline dollar amount, a bold factual hook, a 3-sentence summary, a timeline, a compact receipts table with 8-character hash previews, neutral questions, and zero hidden author metadata.
+
 **Staying anonymous:** Before sending any file, strip hidden author metadata (like your name) from PDF and Excel files, use only a neutral email or alias, and let the original government records speak for themselves.
 
 ## 6. Keeping Your Audit Kit Up to Date
@@ -203,6 +205,8 @@ https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/script
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json
 
 Optional offline ZIP copy (not required to start):
 https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip

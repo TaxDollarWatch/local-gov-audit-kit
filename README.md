@@ -36,7 +36,7 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
 6. **Initialize Your Local Workspace:** Create an isolated working directory for your county (`data/`, `analysis/`, `scripts/`, `notes/`, `board.md`, `decisions.md`, `submissions_log.md`) and start at **Step 1** of `PLAYBOOK.md`.
 - **Timestamp Your Evidence (`docs/PROOF_OF_EXISTENCE.md`):** Learn how to create free, tamper-proof Bitcoin-anchored SHA-256 timestamps with [OpenTimestamps](https://opentimestamps.org) (zero wallet, zero personal data on-chain) and why permanent storage (IPFS/Arweave) carries strict takedown and privacy risks.
 
-## Repository Structure (27 Files)
+## Repository Structure (29 Files)
 ```text
 local-gov-audit-kit/
 ├── README.md                                        # Overview, quickstart, and kit structure
@@ -53,11 +53,13 @@ local-gov-audit-kit/
 ├── examples/
 │   ├── sample_ap.csv                                # Synthetic accounts-payable check register sample
 │   ├── sample_awards.csv                            # Synthetic contract-awards sample
+│   ├── sample_case_input.json                       # Synthetic case JSON input for build_case_brief.py
 │   ├── sample_donations.csv                         # Synthetic campaign-finance contributions sample
 │   └── sample_pcard.csv                             # Synthetic purchasing-card transaction log sample
 ├── scripts/
 │   ├── ap_threshold_clustering.py                   # Detects AP clustering just below approval thresholds
 │   ├── benford_threshold_audit.py                   # Benford's Law, round-number & threshold-bunching audit
+│   ├── build_case_brief.py                          # 2-page printable HTML/PDF case brief builder (4 audience modes)
 │   ├── entity_crosscheck.py                         # Cross-matches vendors, donors, and principals
 │   ├── entity_graph_clusters.py                     # Entity-graph clustering with transparent hub pruning
 │   ├── pcard_split_detector.py                      # Flags same-day/window P-Card split-purchase clusters
@@ -75,7 +77,7 @@ local-gov-audit-kit/
     └── test_kit.py                                  # Automated verification test suite for the kit
 ```
 
-Website mirror files (not part of the 27-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
+Website mirror files (not part of the 29-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
 
 ## Defamation & Legal Hygiene
 This kit is strictly for **documenting verifiable public facts** from official government records. Always separate what primary records show from legal conclusions, never allege criminal intent or guilt, and verify every figure against original files before sharing or publishing.

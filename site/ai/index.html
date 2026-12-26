@@ -377,6 +377,7 @@
 <li><strong>Optional TaxDollarWatch share:</strong> The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated. When a finished, checked round turns up a clear documented pattern or a useful public-records tip, your AI asks once if you want to share a summary with personal details removed. Send to <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a> with the subject <code>[Methodology / Findings Share] &lt;Topic&gt;</code>. Your AI always shows the draft first, never sends it on its own, strips personal details, and lets you choose whether to keep your town or county unnamed.</li>
 <li><strong>Hold or keep private:</strong> Waiting for more records, or keeping your findings private, is always a valid choice.</li>
 </ol>
+<p><strong>Build a 2-page case brief per verified finding:</strong> Before you share anything, have your AI run <code>scripts/build_case_brief.py</code> on a JSON summary of checked facts (see <code>examples/sample_case_input.json</code>). Pick an audience mode — <code>general</code>, <code>reporter</code>, <code>auditor</code>, or <code>public_comment</code> (a 3-minute speaking script). It creates a clean, printable 2-page HTML or PDF brief with the headline dollar amount, a bold factual hook, a 3-sentence summary, a timeline, a compact receipts table with 8-character hash previews, neutral questions, and zero hidden author metadata.</p>
 <p><strong>Staying anonymous:</strong> Before sending any file, strip hidden author metadata (like your name) from PDF and Excel files, use only a neutral email or alias, and let the original government records speak for themselves.</p>
         </div>
       </details>
@@ -405,6 +406,7 @@
 <li>Entity-graph clustering script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py">scripts/entity_graph_clusters.py</a></li>
 <li>Benford&rsquo;s Law &amp; threshold-bunching script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py">scripts/benford_threshold_audit.py</a></li>
 <li>Public bid PDF metadata forensics script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py">scripts/pdf_metadata_forensics.py</a></li>
+<li>2-page printable case brief builder: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py">scripts/build_case_brief.py</a> (sample input: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json">examples/sample_case_input.json</a>)</li>
 <li>Optional offline ZIP copy (not required to start): <a href="https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip">local-gov-audit-kit.zip</a></li>
 <li>Templates for people: <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates">https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates</a></li>
 </ul>

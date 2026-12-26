@@ -40,7 +40,7 @@ Never ask an LLM to eyeball a 500,000-row spreadsheet or sum numbers in prose. W
   - **DOJ PCSF Bid-Collusion & PDF Metadata Checks (`pdf_metadata_forensics.py`):** Screen public bid files for unit-price ratio spreads, bidder turn-taking, and repeated losing bidders who later appear as winner subcontractors; inspect file metadata (author name, software, and creation/edit timestamps) on competing public-record bid PDFs.
   - **Benford's Law & Statistical Outlier Scoring (`benford_threshold_audit.py`):** Screen large invoice and payment tables with Benford's Law (natural amounts start with `1` ~30% of the time and `9` <5%) paired with z-score or interquartile range (IQR) outlier checks to spot split-purchase bunching and fabricated invoice series.
 
-**Bundled Python forensic scripts (8 stdlib-only CLI tools in `scripts/`):**
+**Bundled Python forensic scripts (9 stdlib-only CLI tools in `scripts/`):**
 - [`run_demo.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/run_demo.py) — end-to-end demo on synthetic sample CSVs
 - [`pcard_split_detector.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pcard_split_detector.py) — same-day/window P-Card split-purchase clusters
 - [`ap_threshold_clustering.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py) — AP payments clustering just below approval limits
@@ -49,6 +49,7 @@ Never ask an LLM to eyeball a 500,000-row spreadsheet or sum numbers in prose. W
 - [`entity_graph_clusters.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py) — entity-graph and network clustering with transparent hub pruning
 - [`benford_threshold_audit.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py) — Benford's Law, round-number, and approval-threshold bunching audit
 - [`pdf_metadata_forensics.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py) — public bid PDF shared-author, timestamp-cluster, and modification-gap forensics
+- [`build_case_brief.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py) — 2-page printable HTML/PDF case brief builder (`general`, `reporter`, `auditor`, or 3-minute `public_comment` script; zero Author metadata; sample: [`examples/sample_case_input.json`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json))
 
 ### Top 8 nationwide fraud screens
 
@@ -103,6 +104,11 @@ Only after Steps 2–4 isolate concrete, unanswered questions, file narrow Open 
 
 5. **Option 5 — Hold or Keep Private:**
    - Doing nothing yet, archiving the packet privately, or waiting for additional public-records responses is always a valid choice. Never feel pressured to publish or escalate before you are ready.
+
+#### Build a 2-Page Printable Case Brief Per Verified Finding (`scripts/build_case_brief.py`)
+- Run `python3 scripts/build_case_brief.py --input <case.json> --output-html <brief.html> --audience <mode>` (see `examples/sample_case_input.json` for the exact schema) to generate a clean, printable 2-page HTML/PDF brief per verified finding.
+- Choose one of four audience modes: `general` (plain-English overview + verification checklist), `reporter` (newsroom pitch hook + document-pull list), `auditor` (audit scope + review touchpoints), or `public_comment` (timed 3-minute speaking script).
+- Every brief includes the headline dollar amount, bold factual hook, 3-sentence summary, chronological timeline, compact primary-source receipts table with 8-character SHA-256 previews, neutral open questions, mandatory evidentiary caveat, and zero hidden `Author` metadata.
 
 #### Quick Anonymity Hygiene Reminder Before Submitting Anywhere
 - **Strip File Metadata:** Remove `Author`, `Creator`, and local username/path metadata from any PDF, Word, or Excel files you attach (share clean exported PDFs/CSVs).

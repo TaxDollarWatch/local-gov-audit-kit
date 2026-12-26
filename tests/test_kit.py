@@ -36,6 +36,9 @@ FORENSIC_SCRIPTS = [
     "benford_threshold_audit.py",
     "pdf_metadata_forensics.py",
 ]
+BRIEF_SCRIPTS = [
+    "build_case_brief.py",
+]
 CAVEAT = "never proof of wrongdoing"
 
 
@@ -78,7 +81,7 @@ class KitTest(unittest.TestCase):
 
     def test_stdlib_only_imports(self):
         stdlib = set(sys.stdlib_module_names)
-        for s in ALL_SCRIPTS + FORENSIC_SCRIPTS:
+        for s in ALL_SCRIPTS + FORENSIC_SCRIPTS + BRIEF_SCRIPTS:
             tree = ast.parse((SCRIPTS / s).read_text(encoding="utf-8"))
             mods = set()
             for node in ast.walk(tree):
@@ -410,6 +413,59 @@ class KitTest(unittest.TestCase):
             self.assertGreaterEqual(len(ts_clusters), 1)
             self.assertGreaterEqual(len(mod_gaps), 1)
             self.assertTrue((outdir / "pdf_summary.json").exists())
+
+
+    # ---------- 2-Page Case Brief Builder (stdlib-only) ----------
+    def test_help_case_brief_builder(self):
+        proc = run("build_case_brief.py", "--help")
+        self.assertClean(proc, "build_case_brief.py --help")
+        self.assertIn("usage:", proc.stdout)
+        self.assertIn("--audience", proc.stdout)
+        self.assertIn("public_comment", proc.stdout)
+
+    def test_build_case_brief_all_audiences(self):
+        sample_json = EXAMPLES / "sample_case_input.json"
+        self.assertTrue(sample_json.exists(), "examples/sample_case_input.json missing")
+
+        with tempfile.TemporaryDirectory(prefix="audit_kit_brief_") as td:
+            d = Path(td)
+            for mode in ("general", "reporter", "auditor", "public_comment"):
+                with self.subTest(audience=mode):
+                    out_html = d / f"brief_{mode}.html"
+                    out_md = d / f"brief_{mode}.md"
+                    proc = run(
+                        "build_case_brief.py",
+                        "--input", sample_json,
+                        "--output-html", out_html,
+                        "--output-md", out_md,
+                        "--audience", mode,
+                        "--fail-on-safety-warning",
+                    )
+                    self.assertClean(proc, f"build_case_brief ({mode})")
+                    html_text = out_html.read_text(encoding="utf-8")
+                    self.assertGreater(len(html_text), 5000)
+                    self.assertIn("Oakridge County", html_text)
+                    self.assertIn("$250,000", html_text)
+                    self.assertIn('class="top-hook"', html_text)
+                    self.assertIn('class="summary-card"', html_text)
+                    self.assertIn('id="timeline"', html_text)
+                    self.assertIn('id="receipts"', html_text)
+                    self.assertIn("00000000\u2026", html_text)
+                    self.assertIn('id="questions"', html_text)
+                    self.assertIn(CAVEAT, html_text)
+                    self.assertNotIn('<meta name="author"', html_text.lower())
+                    if mode == "public_comment":
+                        self.assertIn("[0:00\u20130:30]", html_text)
+                        self.assertIn("[2:45\u20133:00]", html_text)
+                    self.assertGreater(len(out_md.read_text(encoding="utf-8")), 1000)
+
+            # Determinism check on general mode
+            out_det = d / "brief_general_2.html"
+            self.assertClean(
+                run("build_case_brief.py", "--input", sample_json, "--output-html", out_det, "--audience", "general"),
+                "build_case_brief determinism",
+            )
+            self.assertEqual(sha(d / "brief_general.html"), sha(out_det))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2, testRunner=unittest.TextTestRunner(stream=sys.stdout, verbosity=2))
