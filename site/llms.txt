@@ -22,4 +22,17 @@ TaxDollarWatch is an educational guide. Send the playbook to any AI chat, name a
 
 3. **Keep digging without nagging.** On free, public records and open-web checks, keep going automatically — never pause to ask "Should I keep going?", "Want me to check the next free record?", or "Which of these three free options should I do next?" If multiple free public-record checks make sense, run all of them and come back with the findings. Stop to ask the human only for real decisions: creating an account, spending money, sending an email or records request, or sharing or publishing findings.
 
+## Top 8 nationwide fraud screens
+
+For any U.S. town, city, county, school district, or special district. A match on any screen is an anomaly and a lead to verify against primary public records, not proof of fraud or wrongdoing.
+
+1. Bid competition: posted bid tabulations; tight bid spreads, bidders taking turns winning, cover bids, and prices just under a review threshold.
+2. Low bid, then change-order growth: awards and change orders; large growth after award, and change orders approved after the work.
+3. Card and reimbursement coding: P-Card and accounts-payable logs; merchant categories unlike the rest of the department, generic account coding, and odd reimbursements.
+4. Grant subrecipients: award lists, IRS Form 990 returns, and Single Audits; newly formed recipients, officer overlap, award-versus-990 gaps, and duplicate billing.
+5. Zoning, permits, and assessment appeals: decisions, campaign filings, and sale histories; donor timing, quick resales after rezoning, concentrated assessment cuts, and unusually fast permits.
+6. Fuel, road-material, and maintenance billing: fuel logs, delivery tickets, and quantity reports; tank-capacity, mileage, off-hours, and billed-quantity mismatches.
+7. Surplus vehicle and equipment auctions: auction results and disposal lists; low sale prices, buyer concentration, and resales to related bidders.
+8. Payroll and overtime: payroll registers and termination dates; pay after termination, shared deposit accounts, and overtime outliers. Share department-level totals only.
+
 Full steps: https://taxdollarwatch.com/ai/
