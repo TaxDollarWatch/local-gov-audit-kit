@@ -15,6 +15,17 @@ department and PO columns. Computes:
 
 All flagged rows are statistical anomalies / leads requiring primary-record
 verification, never proof of wrongdoing.
+
+NOTE ON SUITABLE INPUTS: the Benford first-digit (D1) and second-digit (D2)
+screens are designed for AP (accounts payable) and P-Card payment transaction
+ledgers, i.e. amounts that were actually paid. Do NOT run them on round-number
+not-to-exceed (NTE) contract ceilings or other administratively set limits:
+those values naturally cluster on round numbers (e.g. 10,000 / 25,000 /
+50,000 / 100,000) and will trigger false Benford nonconformity. For NTE
+ceilings, use the approval-threshold bunching screen instead, or screen the
+payments made under each contract.
+
+--band-pct is a decimal fraction strictly between 0 and 1 (0.1 means 10%).
 """
 from __future__ import annotations
 
@@ -192,8 +203,36 @@ def money(v):
     return "%.2f" % v
 
 
+# ---------------------------------------------------------------- validation
+BAND_PCT_HELP = ("Just-below/just-above band width as a decimal fraction strictly between 0 and 1 "
+                 "(default 0.10 = 10%%; pass 0.1 for 10%%, not 10)")
+
+
+def band_pct_error(value):
+    """Return an error message if band_pct is not a finite decimal strictly inside (0, 1), else ""."""
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        v = float("nan")
+    if not math.isfinite(v) or not (0.0 < v < 1.0):
+        return ("error: --band-pct must be a decimal strictly between 0 and 1 "
+                "(for example 0.1 for 10%, not 10); got " + repr(value))
+    return ""
+
+
+def parse_band_pct(value):
+    msg = band_pct_error(value)
+    if msg:
+        raise argparse.ArgumentTypeError(msg[len("error: "):])
+    return float(value)
+
+
 # ---------------------------------------------------------------- main
 def run(args):
+    band_error = band_pct_error(args.band_pct)
+    if band_error:
+        print(band_error, file=sys.stderr)
+        return 2
     outdir = Path(args.outdir)
     outdir.mkdir(parents=True, exist_ok=True)
     prefix = args.prefix
@@ -454,7 +493,15 @@ def run(args):
 def build_parser():
     p = argparse.ArgumentParser(
         description="County-agnostic Benford / round-number / approval-threshold bunching audit. "
-                    "Outputs are statistical anomalies/leads requiring primary-record verification.")
+                    "Outputs are statistical anomalies/leads requiring primary-record verification. "
+                    "NOTE: Benford first-digit (D1) and second-digit (D2) screens are designed for AP and "
+                    "P-Card payment transaction ledgers, not round-number not-to-exceed (NTE) contract ceilings.",
+        epilog="Suitable inputs: Benford D1/D2 screens are designed for AP and P-Card payment transaction "
+               "ledgers (amounts actually paid), NOT round-number not-to-exceed (NTE) contract ceilings, "
+               "which naturally cluster on round numbers and trigger false nonconformity. "
+               "--band-pct must be a decimal strictly between 0 and 1 (0.1 = 10%). "
+               "All flags are anomalies/leads requiring primary-record verification, never proof of wrongdoing.",
+        formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--input", required=True, help="Transaction CSV")
     p.add_argument("--outdir", required=True)
     p.add_argument("--prefix", default="audit", help="Output filename prefix")
@@ -466,7 +513,7 @@ def build_parser():
     p.add_argument("--min-n", type=int, default=50, help="Minimum Benford-tested transactions per entity/department")
     p.add_argument("--benford-min-amount", type=float, default=10.0)
     p.add_argument("--thresholds", default="10000,50000,100000")
-    p.add_argument("--band-pct", type=float, default=0.10)
+    p.add_argument("--band-pct", type=parse_band_pct, default=0.10, help=BAND_PCT_HELP)
     p.add_argument("--min-band-n", type=int, default=5, help="Minimum combined band count for entity/department bunching rows and flags")
     p.add_argument("--alpha", type=float, default=0.05)
     p.add_argument("--round-multiples", default="100,500,1000,5000")

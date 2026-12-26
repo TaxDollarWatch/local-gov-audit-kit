@@ -40,7 +40,7 @@ Never ask an LLM to eyeball a 500,000-row spreadsheet or sum numbers in prose. W
   - **DOJ PCSF Bid-Collusion & PDF Metadata Checks (`pdf_metadata_forensics.py`):** Screen public bid files for unit-price ratio spreads, bidder turn-taking, and repeated losing bidders who later appear as winner subcontractors; inspect file metadata (author name, software, and creation/edit timestamps) on competing public-record bid PDFs.
   - **Benford's Law & Statistical Outlier Scoring (`benford_threshold_audit.py`):** Screen large invoice and payment tables with Benford's Law (natural amounts start with `1` ~30% of the time and `9` <5%) paired with z-score or interquartile range (IQR) outlier checks to spot split-purchase bunching and fabricated invoice series.
 
-**Bundled Python forensic scripts (9 stdlib-only CLI tools in `scripts/`):**
+**Bundled Python forensic scripts (10 stdlib-only CLI tools in `scripts/`):**
 - [`run_demo.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/run_demo.py) — end-to-end demo on synthetic sample CSVs
 - [`pcard_split_detector.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pcard_split_detector.py) — same-day/window P-Card split-purchase clusters
 - [`ap_threshold_clustering.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py) — AP payments clustering just below approval limits
@@ -49,7 +49,27 @@ Never ask an LLM to eyeball a 500,000-row spreadsheet or sum numbers in prose. W
 - [`entity_graph_clusters.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py) — entity-graph and network clustering with transparent hub pruning
 - [`benford_threshold_audit.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py) — Benford's Law, round-number, and approval-threshold bunching audit
 - [`pdf_metadata_forensics.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py) — public bid PDF shared-author, timestamp-cluster, and modification-gap forensics
+- [`pdf_ocr_triage.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_ocr_triage.py) — sorts large scanned PDF dumps into text-ready, needs-OCR, and error files, with optional bounded-CPU OCR
 - [`build_case_brief.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py) — 2-page printable HTML/PDF case brief builder (`general`, `reporter`, `auditor`, or 3-minute `public_comment` script; zero Author metadata; sample: [`examples/sample_case_input.json`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json))
+
+### Real-estate and land-deal mini-workflow
+
+County accounts-payable (AP) payment files rarely tag land purchases with an object code, so land deals are easy to miss in a payment sweep. Use this 3-step check instead:
+
+1. **Board and executive-session records.** Read board or council minutes, public executive-session disclosures/notices, and votes about buying, selling, or leasing land.
+2. **Multi-year parcel owner changes.** Compare GIS (mapping) parcel owner names across several years, and list parcels whose owner changed to or from the government.
+3. **Live tax assessor or deed portal.** Check the live tax assessor or deed site, such as qPublic or the county assessor portal, for the current owner, sale price, and value.
+
+**Warning:** Always check static GIS appraisal values against the live tax roll. GIS snapshots go stale and can create false alarms.
+
+### Field friction and messy portal fallbacks
+
+- **SAM.gov exclusions without a key:** The public `fileextractservices` V2 exclusions extract works without an API key. Always confirm a name match with a UEI, EIN, NPI, or street address before flagging it. A name-only match can hit a different person or company with the same name.
+- **Benford scope:** Run Benford first-digit and second-digit checks (D1 and D2) on AP and P-Card payment ledgers, not on round-number not-to-exceed (NTE) contract ceilings. `--band-pct` takes a decimal: use `0.1` for 10%.
+- **Sparse vendor files:** When a county vendor file leaves out street address, tax ID (TIN), or phone, join Secretary of State registered-agent and officer filings with `entity_graph_clusters.py --sos-csv`.
+- **Local campaign-finance search gaps:** Always compare the number of itemized search results with the total number of filed PDFs. Some portals leave more than half of filings unindexed. For large scanned PDF dumps, use `scripts/pdf_ocr_triage.py`, which keeps OCR workers bounded (`OMP_THREAD_LIMIT=1`).
+- **Public-records / FOIA form privacy fallback:** If an agency web form demands a street address or phone number that state law does not require, send the request by direct email from the neutral address instead, only where state law and agency rules allow email requests.
+- **Portal and API quirks:** Some neutral-email providers reject another privacy-mail or custom domain during sign-up checks, so try a different neutral provider. Slow down requests to `CourtListener` and other public APIs to stay within public rate limits. Expect PDF-only separate authorities, and bot-protected meeting portals (such as Simbli or Incapsula), to need targeted PDF parsing or a records request.
 
 ### Top 8 nationwide fraud screens
 

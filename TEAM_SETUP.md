@@ -162,7 +162,7 @@ Grounded in the U.S. Department of Justice Antitrust Division's Procurement Coll
   2. **DOJ PCSF bid-collusion & PDF metadata checks (`pdf_metadata_forensics.py`):** Screen public bid files for unit-price ratio spreads, bidder turn-taking, repeated losing bidders becoming winner subcontractors, and PDF author/software/timestamp metadata on competing public-record quotes.
   3. **Benford's Law & statistical outlier scoring (`benford_threshold_audit.py`):** Screen large invoice/payment tables with Benford's Law (natural amounts start with `1` ~30% of the time and `9` <5%) plus z-score/IQR outlier checks to flag subtle split-purchase bunching and fabricated invoice series.
 
-**Bundled Python forensic scripts (9 stdlib-only CLI tools in `scripts/`):**
+**Bundled Python forensic scripts (10 stdlib-only CLI tools in `scripts/`):**
 - [`run_demo.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/run_demo.py) — end-to-end demo on synthetic sample CSVs
 - [`pcard_split_detector.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pcard_split_detector.py) — same-day/window P-Card split-purchase clusters
 - [`ap_threshold_clustering.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py) — AP payments clustering just below approval limits
@@ -170,8 +170,9 @@ Grounded in the U.S. Department of Justice Antitrust Division's Procurement Coll
 - [`timing_permutation_test.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/timing_permutation_test.py) — donation-to-award timing permutation test
 - [`entity_graph_clusters.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py) — entity-graph and network clustering with transparent hub pruning
 - [`benford_threshold_audit.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py) — Benford's Law, round-number, and approval-threshold bunching audit
-- [`pdf_metadata_forensics.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py)
-- [`build_case_brief.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py) (sample input: [`examples/sample_case_input.json`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json)) — public bid PDF shared-author, timestamp-cluster, and modification-gap forensics
+- [`pdf_metadata_forensics.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py) — public bid PDF shared-author, timestamp-cluster, and modification-gap forensics
+- [`pdf_ocr_triage.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_ocr_triage.py) — sorts large scanned PDF dumps into text-ready, needs-OCR, and error files, with optional bounded-CPU OCR
+- [`build_case_brief.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py) (sample input: [`examples/sample_case_input.json`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json)) — 2-page printable HTML/PDF case brief builder (`general`, `reporter`, `auditor`, or 3-minute `public_comment` script; zero Author metadata)
 
 ---
 

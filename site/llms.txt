@@ -1,5 +1,7 @@
 # TaxDollarWatch
 
+Version: 1.4.0 (Updated 2026-12-26)
+
 > Free, open-source instructions that help anyone use an AI chat to audit local government spending from public records.
 
 TaxDollarWatch is an educational guide. Send the playbook to any AI chat, name a town, city, or county, and check every finding against the original public record. A red flag is a lead, not proof of wrongdoing.
@@ -57,6 +59,7 @@ Every screen, file-metadata match, or math outlier is a lead to verify against p
 - [entity_graph_clusters.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py): entity-graph and network clustering with hub pruning
 - [benford_threshold_audit.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py): Benford's Law, round-number, and threshold-bunching audit
 - [pdf_metadata_forensics.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py): public bid PDF author, timestamp, and modification-gap forensics
+- [pdf_ocr_triage.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_ocr_triage.py): sorts large PDF dumps into text-ready, needs-OCR, and error files, with optional bounded-CPU OCR
 - [build_case_brief.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py): 2-page printable HTML/PDF case brief builder (general, reporter, auditor, or 3-minute public_comment mode; zero Author metadata; sample: [sample_case_input.json](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json))
 
 Full steps: https://taxdollarwatch.com/ai/

@@ -295,6 +295,23 @@
 <li><strong>DOJ PCSF bid-collusion and PDF metadata checks (<code>pdf_metadata_forensics.py</code>):</strong> Check public bid files for unit-price ratio spreads, bidder turn-taking, and losing bidders who later appear as winner subcontractors, plus file metadata (author name, software, and creation or edit timestamps) on competing public-record bid PDFs.</li>
 <li><strong>Benford&rsquo;s Law and statistical outlier scoring (<code>benford_threshold_audit.py</code>):</strong> Screen large invoice and payment tables with Benford&rsquo;s Law (natural amounts start with <code>1</code> about 30% of the time and <code>9</code> under 5%) plus z-scores (distance from average) or IQR (interquartile range, the middle spread) to spot split-purchase bunching and odd invoice series.</li>
 </ul>
+<h3>Real-estate and land-deal mini-workflow</h3>
+<p>County accounts-payable (AP) payment files rarely tag land purchases with an object code, so land deals are easy to miss in a payment sweep. Use this 3-step check instead:</p>
+<ol>
+<li><strong>Board and executive-session records.</strong> Read board or council minutes, public executive-session disclosures/notices, and votes about buying, selling, or leasing land.</li>
+<li><strong>Multi-year parcel owner changes.</strong> Compare GIS (mapping) parcel owner names across several years, and list parcels whose owner changed to or from the government.</li>
+<li><strong>Live tax assessor or deed portal.</strong> Check the live tax assessor or deed site, such as qPublic or the county assessor portal, for the current owner, sale price, and value.</li>
+</ol>
+<p><strong>Warning:</strong> Always check static GIS appraisal values against the live tax roll. GIS snapshots go stale and can create false alarms.</p>
+<h3>Field friction and messy portal fallbacks</h3>
+<ul>
+<li><strong>SAM.gov exclusions without a key:</strong> The public <code>fileextractservices</code> V2 exclusions extract works without an API key. Always confirm a name match with a UEI, EIN, NPI, or street address before flagging it. A name-only match can hit a different person or company with the same name.</li>
+<li><strong>Benford scope:</strong> Run Benford first-digit and second-digit checks (D1 and D2) on AP and P-Card payment ledgers, not on round-number not-to-exceed (NTE) contract ceilings. <code>--band-pct</code> takes a decimal: use <code>0.1</code> for 10%.</li>
+<li><strong>Sparse vendor files:</strong> When a county vendor file leaves out street address, tax ID (TIN), or phone, join Secretary of State registered-agent and officer filings with <code>entity_graph_clusters.py --sos-csv</code>.</li>
+<li><strong>Local campaign-finance search gaps:</strong> Always compare the number of itemized search results with the total number of filed PDFs. Some portals leave more than half of filings unindexed. For large scanned PDF dumps, use <code>scripts/pdf_ocr_triage.py</code>, which keeps OCR workers bounded (<code>OMP_THREAD_LIMIT=1</code>).</li>
+<li><strong>Public-records / FOIA form privacy fallback:</strong> If an agency web form demands a street address or phone number that state law does not require, send the request by direct email from the neutral address instead, only where state law and agency rules allow email requests.</li>
+<li><strong>Portal and API quirks:</strong> Some neutral-email providers reject another privacy-mail or custom domain during sign-up checks, so try a different neutral provider. Slow down requests to <code>CourtListener</code> and other public APIs to stay within public rate limits. Expect PDF-only separate authorities, and bot-protected meeting portals (such as Simbli or Incapsula), to need targeted PDF parsing or a records request.</li>
+</ul>
 <h3>Rules for checking the facts</h3>
 <ul>
 <li>Every number, name, date, row, and page must trace to an original public record.</li>
@@ -406,6 +423,7 @@
 <li>Entity-graph clustering script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py">scripts/entity_graph_clusters.py</a></li>
 <li>Benford&rsquo;s Law &amp; threshold-bunching script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py">scripts/benford_threshold_audit.py</a></li>
 <li>Public bid PDF metadata forensics script: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py">scripts/pdf_metadata_forensics.py</a></li>
+<li>Scanned PDF triage and OCR helper: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_ocr_triage.py">scripts/pdf_ocr_triage.py</a></li>
 <li>2-page printable case brief builder: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py">scripts/build_case_brief.py</a> (sample input: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json">examples/sample_case_input.json</a>)</li>
 <li>Optional offline ZIP copy (not required to start): <a href="https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip">local-gov-audit-kit.zip</a></li>
 <li>Templates for people: <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates">https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates</a></li>
@@ -424,7 +442,7 @@
       <div class="footer-inner">
         <p class="footer-brand">
           <span class="footer-name">TaxDollarWatch</span>
-          <span class="footer-license">MIT License · © 2026 TaxDollarWatch</span>
+          <span class="footer-license">v1.4.0 · MIT License · © 2026 TaxDollarWatch</span>
         </p>
         <nav class="footer-links" aria-label="Footer">
           <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a>

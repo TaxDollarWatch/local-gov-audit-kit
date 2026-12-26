@@ -1,5 +1,7 @@
 # TaxDollarWatch Free-First Citizen Audit Playbook
 
+Version: 1.4.0 (Updated 2026-12-26)
+
 Plain-text instructions for AI assistants — and for anyone who wants the same playbook without a web browser. Every check uses lawful public records. A red flag is always a lead to verify against the original record, never proof of wrongdoing.
 
 Home page: https://taxdollarwatch.com/
@@ -88,6 +90,25 @@ These three methods draw on the U.S. Department of Justice Antitrust Division's 
 - **Entity-graph and network clustering (entity_graph_clusters.py):** Map links across vendors, bidders, and nonprofits sharing a registered agent, street address, CPA (certified public accountant) or tax preparer, phone number, or web domain to surface hidden vendor clusters.
 - **DOJ PCSF bid-collusion and PDF metadata checks (pdf_metadata_forensics.py):** Check public bid files for unit-price ratio spreads, bidder turn-taking, and losing bidders who later appear as winner subcontractors, plus file metadata (author name, software, and creation or edit timestamps) on competing public-record bid PDFs.
 - **Benford's Law and statistical outlier scoring (benford_threshold_audit.py):** Screen large invoice and payment tables with Benford's Law (natural amounts start with `1` about 30% of the time and `9` under 5%) plus z-scores (distance from average) or IQR (interquartile range, the middle spread) to spot split-purchase bunching and odd invoice series.
+
+### Real-estate and land-deal mini-workflow
+
+County accounts-payable (AP) payment files rarely tag land purchases with an object code, so land deals are easy to miss in a payment sweep. Use this 3-step check instead:
+
+1. **Board and executive-session records.** Read board or council minutes, public executive-session disclosures/notices, and votes about buying, selling, or leasing land.
+2. **Multi-year parcel owner changes.** Compare GIS (mapping) parcel owner names across several years, and list parcels whose owner changed to or from the government.
+3. **Live tax assessor or deed portal.** Check the live tax assessor or deed site, such as qPublic or the county assessor portal, for the current owner, sale price, and value.
+
+**Warning:** Always check static GIS appraisal values against the live tax roll. GIS snapshots go stale and can create false alarms.
+
+### Field friction and messy portal fallbacks
+
+- **SAM.gov exclusions without a key:** The public `fileextractservices` V2 exclusions extract works without an API key. Always confirm a name match with a UEI, EIN, NPI, or street address before flagging it. A name-only match can hit a different person or company with the same name.
+- **Benford scope:** Run Benford first-digit and second-digit checks (D1 and D2) on AP and P-Card payment ledgers, not on round-number not-to-exceed (NTE) contract ceilings. `--band-pct` takes a decimal: use `0.1` for 10%.
+- **Sparse vendor files:** When a county vendor file leaves out street address, tax ID (TIN), or phone, join Secretary of State registered-agent and officer filings with `entity_graph_clusters.py --sos-csv`.
+- **Local campaign-finance search gaps:** Always compare the number of itemized search results with the total number of filed PDFs. Some portals leave more than half of filings unindexed. For large scanned PDF dumps, use `scripts/pdf_ocr_triage.py`, which keeps OCR workers bounded (`OMP_THREAD_LIMIT=1`).
+- **Public-records / FOIA form privacy fallback:** If an agency web form demands a street address or phone number that state law does not require, send the request by direct email from the neutral address instead, only where state law and agency rules allow email requests.
+- **Portal and API quirks:** Some neutral-email providers reject another privacy-mail or custom domain during sign-up checks, so try a different neutral provider. Slow down requests to `CourtListener` and other public APIs to stay within public rate limits. Expect PDF-only separate authorities, and bot-protected meeting portals (such as Simbli or Incapsula), to need targeted PDF parsing or a records request.
 
 ### Rules for checking the facts
 
@@ -205,6 +226,7 @@ https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/script
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_ocr_triage.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/build_case_brief.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/examples/sample_case_input.json
 
