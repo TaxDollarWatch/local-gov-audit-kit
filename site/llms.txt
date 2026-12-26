@@ -47,4 +47,15 @@ Every screen, file-metadata match, or math outlier is a lead to verify against p
 - **DOJ PCSF bid-collusion & PDF metadata checks (https://www.justice.gov/atr/procurement-collusion-strike-force):** Unit-price ratio spreads, bidder turn-taking, losing bidders turning into winner subcontractors, and PDF author/software/timestamp metadata on competing public-record quotes.
 - **Benford's Law & statistical outlier scoring (GAO-15-593SP, https://www.gao.gov/products/gao-15-593sp):** Leading-digit screening plus z-score/IQR outlier checks to spot subtle split-purchase bunching and fabricated invoice series.
 
+## Python forensic scripts (stdlib-only)
+
+- [run_demo.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/run_demo.py): end-to-end synthetic demo
+- [pcard_split_detector.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pcard_split_detector.py): same-day/window P-Card split-purchase clusters
+- [ap_threshold_clustering.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py): AP payments clustering below approval limits
+- [entity_crosscheck.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_crosscheck.py): cross-match vendors, donors, and principals
+- [timing_permutation_test.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/timing_permutation_test.py): donation-to-award timing permutation test
+- [entity_graph_clusters.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py): entity-graph and network clustering with hub pruning
+- [benford_threshold_audit.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py): Benford's Law, round-number, and threshold-bunching audit
+- [pdf_metadata_forensics.py](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py): public bid PDF author, timestamp, and modification-gap forensics
+
 Full steps: https://taxdollarwatch.com/ai/

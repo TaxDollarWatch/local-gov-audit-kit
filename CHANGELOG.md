@@ -5,8 +5,10 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
-## [1.3.0] — 2026-12-24
+## [1.3.0] — 2026-12-24 (Updated 2026-12-26)
 ### Added
+- **Three Stdlib-Only Forensic Python CLI Scripts (`scripts/`):** Bundled `entity_graph_clusters.py` (entity-graph clustering with transparent hub pruning), `benford_threshold_audit.py` (Benford's Law, round-number, and approval-threshold bunching audit), and `pdf_metadata_forensics.py` (public bid PDF shared-author, timestamp-cluster, and modification-gap forensics), plus deterministic unit/smoke tests in `tests/test_kit.py` (17 tests passing).
+- **Pro-Grade Free Public Sources & DOJ PCSF / GAO Forensic Checks:** Integrated Federal Single Audits (`FAC.gov`), civil court dockets (`CourtListener` & county clerk portals), Personal Financial Disclosures & state trade-licensing checks, public satellite/street-view checks, and DOJ PCSF / GAO-15-593SP forensic methods across `/ai/`, `/ai.txt`, `/llms.txt`, `PLAYBOOK.md`, `TEAM_SETUP.md`, `methodology/playbook.md`, and `README.md`, and consolidated overlapping methodology bullets.
 - **Proof-of-Existence Timestamps (`docs/PROOF_OF_EXISTENCE.md`):** Added an 11th-grade plain-English guide to creating free, Bitcoin-anchored SHA-256 timestamps with OpenTimestamps (zero wallet, zero personal data on-chain) so citizen auditors can prove downloaded public records existed untouched on a given date—plus a mandatory privacy/takedown warning for optional self-directed IPFS/Arweave archiving.
 
 ## [1.2.0] — 2026-12-24

@@ -56,13 +56,15 @@ This method works for any U.S. town, city, county, school district, or local aut
 
 ### Core spending and vendor checks
 
+Start every payment ledger sweep with these seven baseline checks (see Section 7 for ready-to-run Python scripts):
+
 - **Duplicate payments:** The same vendor, dollar amount, and invoice or date appearing more than once.
-- **Split purchases:** Multiple same-day charges or payments to one vendor sitting just under an approval limit, such as $5,000.
+- **Split purchases:** Repeat charges or payments to one vendor sitting just under an approval limit, such as $5,000 (pcard_split_detector.py, ap_threshold_clustering.py).
 - **Rapid or concentrated payouts:** A new vendor jumping from little or no spending to large or frequent payments.
-- **Business entity red flags:** A newly formed LLC, a shared street address, or an incomplete business registration, checked against the official state business registry.
-- **Public land flips:** A government land purchase priced far above a recent tax-appeal or assessed value, or a quick resale around a public lease or purchase.
-- **Donor-to-vendor timing:** Campaign donations from a vendor or its owners close to a contract award, change order, or payment. Timing is a question to check, not proof of a favor.
-- **Banned-vendor cross-checks:** Active vendors compared against federal exclusion lists and state banned-vendor (debarment) lists.
+- **Business registry checks:** Newly formed LLCs, shared street addresses, or incomplete filings verified in the state business registry (entity_crosscheck.py).
+- **Public land flips:** A government purchase priced far above a recent tax-appeal or assessed value, or a quick resale around a public lease or purchase.
+- **Donor-to-vendor timing:** Campaign donations from a vendor or its owners near an award, change order, or payment — a question to check, not proof of a favor (timing_permutation_test.py).
+- **Banned-vendor cross-checks:** Active vendors matched against federal SAM.gov exclusions and state debarment lists.
 
 ### Top 8 nationwide fraud screens
 
@@ -81,11 +83,11 @@ These eight screens work for any U.S. town, city, county, school district, or sp
 
 ### Pro-grade forensic checks (DOJ PCSF & GAO methods)
 
-These three methods draw on public federal reference guides: the U.S. Department of Justice Antitrust Division's Procurement Collusion Strike Force (PCSF, https://www.justice.gov/atr/procurement-collusion-strike-force) and the U.S. Government Accountability Office's A Framework for Managing Fraud Risks in Federal Programs (GAO-15-593SP, https://www.gao.gov/products/gao-15-593sp). Every screen, file-metadata match, or math outlier is a lead to verify against original public records — never proof of fraud, collusion, or wrongdoing.
+These three methods draw on the U.S. Department of Justice Antitrust Division's Procurement Collusion Strike Force (PCSF, https://www.justice.gov/atr/procurement-collusion-strike-force) and the U.S. Government Accountability Office's A Framework for Managing Fraud Risks in Federal Programs (GAO-15-593SP, https://www.gao.gov/products/gao-15-593sp). Every screen, file-metadata match, or math outlier is a lead to verify against original public records — never proof of fraud, collusion, or wrongdoing.
 
-- **Entity-graph and network clustering:** Map links across vendors, bidders, and nonprofits. Look for separate companies that share a registered agent, street address, CPA (certified public accountant) or tax preparer, phone number, or web domain. Shared links can point to a hidden vendor cluster worth checking.
-- **DOJ PCSF bid-collusion and PDF metadata checks:** Apply PCSF bid-rigging red flags to public bid files. Check unit-price ratio spreads, bidders taking turns winning, and repeat losing bidders who later show up as subcontractors to the winner. Also inspect hidden file metadata (author name, software, and creation or edit timestamps) on competing bid PDFs released through public records.
-- **Benford's Law and statistical outlier scoring:** Screen large invoice and payment tables with Benford's Law. Under this math rule, natural dollar amounts start with `1` about 30% of the time and `9` less than 5% of the time. Invented or limit-capped invoices often break that curve. Pair it with simple outlier math — z-scores (how far a number sits from the average) or IQR (interquartile range, the middle spread of values) — to spot subtle split-purchase bunching and odd invoice series.
+- **Entity-graph and network clustering (entity_graph_clusters.py):** Map links across vendors, bidders, and nonprofits sharing a registered agent, street address, CPA (certified public accountant) or tax preparer, phone number, or web domain to surface hidden vendor clusters.
+- **DOJ PCSF bid-collusion and PDF metadata checks (pdf_metadata_forensics.py):** Check public bid files for unit-price ratio spreads, bidder turn-taking, and losing bidders who later appear as winner subcontractors, plus file metadata (author name, software, and creation or edit timestamps) on competing public-record bid PDFs.
+- **Benford's Law and statistical outlier scoring (benford_threshold_audit.py):** Screen large invoice and payment tables with Benford's Law (natural amounts start with `1` about 30% of the time and `9` under 5%) plus z-scores (distance from average) or IQR (interquartile range, the middle spread) to spot split-purchase bunching and odd invoice series.
 
 ### Rules for checking the facts
 
@@ -198,6 +200,9 @@ https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/script
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_crosscheck.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/timing_permutation_test.py
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py
 
 Optional offline ZIP copy (not required to start):
 https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip

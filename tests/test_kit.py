@@ -31,6 +31,11 @@ ALL_SCRIPTS = [
     "timing_permutation_test.py",
     "run_demo.py",
 ]
+FORENSIC_SCRIPTS = [
+    "entity_graph_clusters.py",
+    "benford_threshold_audit.py",
+    "pdf_metadata_forensics.py",
+]
 CAVEAT = "never proof of wrongdoing"
 
 
@@ -73,7 +78,7 @@ class KitTest(unittest.TestCase):
 
     def test_stdlib_only_imports(self):
         stdlib = set(sys.stdlib_module_names)
-        for s in ALL_SCRIPTS:
+        for s in ALL_SCRIPTS + FORENSIC_SCRIPTS:
             tree = ast.parse((SCRIPTS / s).read_text(encoding="utf-8"))
             mods = set()
             for node in ast.walk(tree):
@@ -302,6 +307,109 @@ class KitTest(unittest.TestCase):
         self.assertEqual(list(KIT.rglob("__pycache__")), [])
         self.assertEqual(list(KIT.rglob("*.pyc")), [])
 
+
+
+    # ---------- Forensic Level-Up Scripts (stdlib-only) ----------
+    def test_help_forensic_scripts(self):
+        for s in FORENSIC_SCRIPTS:
+            with self.subTest(script=s):
+                proc = run(s, "--help")
+                self.assertClean(proc, f"{s} --help")
+                self.assertIn("usage:", proc.stdout)
+                self.assertIn("primary-record verification", " ".join(proc.stdout.split()))
+
+    def test_entity_graph_clusters(self):
+        with tempfile.TemporaryDirectory(prefix="audit_kit_graph_") as td:
+            d = Path(td)
+            edges_csv = d / "edges.csv"
+            rows = [
+                ["source_type", "source_id", "source_label", "edge_type", "target_type", "target_id", "target_label", "dataset", "citation"],
+                ["vendor", "V1", "Apex Civil LLC", "SHARES_ADDRESS", "address", "A1", "100 Main St Ste 200", "ap_payments", "ap.csv:1"],
+                ["vendor", "V2", "Summit Paving LLC", "SHARES_ADDRESS", "address", "A1", "100 Main St Ste 200", "bid_tabs", "bids.csv:4"],
+                ["vendor", "V2", "Summit Paving LLC", "HAS_AGENT", "agent", "AG1", "Registered Agent Co", "sos_filings", "sos.csv:9"],
+                ["vendor", "V3", "Crestline Supply LLC", "HAS_AGENT", "agent", "AG1", "Registered Agent Co", "sos_filings", "sos.csv:12"],
+                # High-degree commercial hub (degree 6 > max_hub_degree 3) should be pruned
+                ["vendor", "V1", "Apex Civil LLC", "HAS_AGENT", "agent", "HUB1", "CT Corporation System", "sos_filings", "sos.csv:20"],
+                ["vendor", "V4", "Unrelated One LLC", "HAS_AGENT", "agent", "HUB1", "CT Corporation System", "sos_filings", "sos.csv:21"],
+                ["vendor", "V5", "Unrelated Two LLC", "HAS_AGENT", "agent", "HUB1", "CT Corporation System", "sos_filings", "sos.csv:22"],
+                ["vendor", "V6", "Unrelated Three LLC", "HAS_AGENT", "agent", "HUB1", "CT Corporation System", "sos_filings", "sos.csv:23"],
+            ]
+            with open(edges_csv, "w", newline="", encoding="utf-8") as fh:
+                csv.writer(fh).writerows(rows)
+            out1 = d / "out1"
+            out2 = d / "out2"
+            proc1 = run("entity_graph_clusters.py", "--edges", edges_csv, "--outdir", out1, "--max-hub-degree", "3")
+            proc2 = run("entity_graph_clusters.py", "--edges", edges_csv, "--outdir", out2, "--max-hub-degree", "3")
+            self.assertClean(proc1, "entity_graph_clusters run 1")
+            self.assertClean(proc2, "entity_graph_clusters run 2")
+            clusters = read_csv(out1 / "clusters.csv")
+            pruned = read_csv(out1 / "edges_pruned_hubs.csv")
+            self.assertGreaterEqual(len(clusters), 1)
+            self.assertGreaterEqual(len(pruned), 1)
+            self.assertTrue((out1 / "graph_summary.json").exists())
+            self.assertEqual(sha(out1 / "clusters.csv"), sha(out2 / "clusters.csv"))
+
+    def test_benford_threshold_audit(self):
+        with tempfile.TemporaryDirectory(prefix="audit_kit_benford_") as td:
+            d = Path(td)
+            txn_csv = d / "txns.csv"
+            rows = [["vendor", "department", "po_number", "amount", "citation"]]
+            # Plant 25 transactions for Bunching Vendor mostly just under $50,000 (leading digit 4)
+            for i in range(20):
+                rows.append(["Bunching Vendor LLC", "Public Works", f"PO-{i:03d}", f"{48500 + i * 50:.2f}", f"ap.csv:{i+1}"])
+            for i in range(5):
+                rows.append(["Bunching Vendor LLC", "Public Works", f"PO-9{i:02d}", f"{9500 + i * 50:.2f}", f"ap.csv:{i+30}"])
+            # Add benign control vendor with broader amounts
+            for i, amt in enumerate([125.40, 234.10, 319.80, 488.20, 512.00, 675.90, 789.30, 812.50, 945.10, 1450.25,
+                                     1820.60, 2190.00, 2750.45, 3310.80, 4120.15, 5890.00, 6420.30, 7110.90, 8540.00, 9125.75]):
+                rows.append(["Control Supply Co", "Parks", f"PO-C{i:02d}", f"{amt:.2f}", f"ap.csv:{i+60}"])
+            with open(txn_csv, "w", newline="", encoding="utf-8") as fh:
+                csv.writer(fh).writerows(rows)
+            outdir = d / "out"
+            proc = run("benford_threshold_audit.py", "--input", txn_csv, "--outdir", outdir,
+                       "--prefix", "synth", "--entity-col", "vendor", "--dept-col", "department",
+                       "--po-col", "po_number", "--citation-col", "citation",
+                       "--min-n", "20", "--thresholds", "10000,50000", "--min-band-n", "5")
+            self.assertClean(proc, "benford_threshold_audit")
+            benford_rows = read_csv(outdir / "synth_benford.csv")
+            bunch_rows = read_csv(outdir / "synth_threshold_bunching.csv")
+            self.assertGreaterEqual(len(benford_rows), 1)
+            self.assertGreaterEqual(len(bunch_rows), 1)
+            self.assertTrue(any("Bunching Vendor LLC" in " ".join(r.values()) for r in bunch_rows))
+            self.assertTrue((outdir / "synth_summary.json").exists())
+
+    def test_pdf_metadata_forensics(self):
+        with tempfile.TemporaryDirectory(prefix="audit_kit_pdf_") as td:
+            d = Path(td)
+            pdf_dir = d / "pdfs"
+            (pdf_dir / "vendor_a").mkdir(parents=True)
+            (pdf_dir / "vendor_b").mkdir(parents=True)
+            def write_min_pdf(path, author, creator, cdate, mdate):
+                body = (
+                    "%PDF-1.4\n"
+                    "1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj\n"
+                    "2 0 obj << /Type /Pages /Kids [] /Count 0 >> endobj\n"
+                    f"3 0 obj << /Author ({author}) /Creator ({creator}) "
+                    f"/CreationDate ({cdate}) /ModDate ({mdate}) >> endobj\n"
+                    "trailer << /Root 1 0 R /Info 3 0 R >>\n%%EOF\n"
+                )
+                path.write_bytes(body.encode("latin-1"))
+            write_min_pdf(pdf_dir / "vendor_a" / "quote_a.pdf", "Shared Bid Author", "WriterPro", "D:20250410101500Z", "D:20250410101500Z")
+            write_min_pdf(pdf_dir / "vendor_b" / "quote_b.pdf", "Shared Bid Author", "WriterPro", "D:20250410102000Z", "D:20250410102000Z")
+            write_min_pdf(pdf_dir / "vendor_b" / "edited_b.pdf", "Independent Author", "WriterPro", "D:20250401080000Z", "D:20250405120000Z")
+            outdir = d / "out"
+            proc = run("pdf_metadata_forensics.py", "--pdf-dir", pdf_dir, "--outdir", outdir,
+                       "--window-minutes", "15", "--mod-gap-hours", "24", "--no-pdfinfo")
+            self.assertClean(proc, "pdf_metadata_forensics")
+            meta = read_csv(outdir / "pdf_metadata.csv")
+            shared = read_csv(outdir / "shared_author_clusters.csv")
+            ts_clusters = read_csv(outdir / "timestamp_clusters.csv")
+            mod_gaps = read_csv(outdir / "modification_gaps.csv")
+            self.assertEqual(len(meta), 3)
+            self.assertGreaterEqual(len(shared), 1)
+            self.assertGreaterEqual(len(ts_clusters), 1)
+            self.assertGreaterEqual(len(mod_gaps), 1)
+            self.assertTrue((outdir / "pdf_summary.json").exists())
 
 if __name__ == "__main__":
     unittest.main(verbosity=2, testRunner=unittest.TextTestRunner(stream=sys.stdout, verbosity=2))

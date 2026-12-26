@@ -158,9 +158,19 @@ Grounded in the U.S. Department of Justice Antitrust Division's Procurement Coll
   3. **Personal Financial Disclosures (PFDs) & state trade-licensing boards:** Cross-check officials' disclosed LLCs, real estate, and side businesses, and verify whether high-dollar contractors hold active state trade licenses.
   4. **Public address & satellite/street-view checks:** Verify whether high-dollar vendors operate from real shops, warehouses, or offices versus UPS Store mailboxes, virtual offices, or homes, and whether billed outdoor/field work visibly occurred *(strictly public imagery only — never trespass or visit private homes)*.
 - **Forensic Data Analyst Bot — 3 Pro-Grade Forensic Techniques:**
-  1. **Entity-graph & network clustering:** Map hidden webs of vendors, bidders, and nonprofits sharing a registered agent, street address, CPA/tax preparer, phone number, or web domain.
-  2. **DOJ PCSF bid-collusion & PDF metadata checks:** Screen public bid files for unit-price ratio spreads, bidder turn-taking rotation, repeated losing bidders becoming winner subcontractors, and PDF author/software/timestamp metadata on competing public-record quotes.
-  3. **Benford's Law & statistical outlier scoring:** Screen large invoice/payment tables with Benford's Law (natural amounts start with `1` ~30% of the time and `9` <5% of the time) plus z-score/IQR outlier checks to flag subtle split-purchase bunching and fabricated invoice series.
+  1. **Entity-graph & network clustering (`entity_graph_clusters.py`):** Map hidden webs of vendors, bidders, and nonprofits sharing a registered agent, street address, CPA/tax preparer, phone number, or web domain.
+  2. **DOJ PCSF bid-collusion & PDF metadata checks (`pdf_metadata_forensics.py`):** Screen public bid files for unit-price ratio spreads, bidder turn-taking, repeated losing bidders becoming winner subcontractors, and PDF author/software/timestamp metadata on competing public-record quotes.
+  3. **Benford's Law & statistical outlier scoring (`benford_threshold_audit.py`):** Screen large invoice/payment tables with Benford's Law (natural amounts start with `1` ~30% of the time and `9` <5%) plus z-score/IQR outlier checks to flag subtle split-purchase bunching and fabricated invoice series.
+
+**Bundled Python forensic scripts (8 stdlib-only CLI tools in `scripts/`):**
+- [`run_demo.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/run_demo.py) — end-to-end demo on synthetic sample CSVs
+- [`pcard_split_detector.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pcard_split_detector.py) — same-day/window P-Card split-purchase clusters
+- [`ap_threshold_clustering.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/ap_threshold_clustering.py) — AP payments clustering just below approval limits
+- [`entity_crosscheck.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_crosscheck.py) — cross-match vendors, donors, and principals
+- [`timing_permutation_test.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/timing_permutation_test.py) — donation-to-award timing permutation test
+- [`entity_graph_clusters.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_graph_clusters.py) — entity-graph and network clustering with transparent hub pruning
+- [`benford_threshold_audit.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/benford_threshold_audit.py) — Benford's Law, round-number, and approval-threshold bunching audit
+- [`pdf_metadata_forensics.py`](https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/pdf_metadata_forensics.py) — public bid PDF shared-author, timestamp-cluster, and modification-gap forensics
 
 ---
 
