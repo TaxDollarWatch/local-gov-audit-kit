@@ -394,5 +394,22 @@
         </div>
       </div>
     </footer>
+    <script>
+      (function () {
+        var items = Array.prototype.slice.call(document.querySelectorAll(".accordions details"));
+        var header = document.querySelector("header.site-header");
+        items.forEach(function (el) {
+          el.addEventListener("toggle", function () {
+            if (!el.open) return;
+            items.forEach(function (other) { if (other !== el && other.open) other.open = false; });
+            requestAnimationFrame(function () {
+              var headerHeight = header ? header.offsetHeight : 0;
+              var top = Math.max(0, el.getBoundingClientRect().top + window.scrollY - headerHeight - 8);
+              window.scrollTo({ top: top, behavior: "smooth" });
+            });
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
