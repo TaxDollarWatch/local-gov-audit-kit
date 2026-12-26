@@ -64,7 +64,7 @@ Only after Steps 2–4 isolate concrete, unanswered questions, file narrow Open 
    - Bring strictly documented facts to public-comment sessions, local taxpayer associations, or civic newsletters, or publish the primary records transparently so taxpayers can inspect the source files themselves.
    - **Strict Defamation Hygiene:** State *only* what official records show (dates, amounts, contract numbers, ordinance text, missing filings). Never allege fraud, bribery, kickbacks, or criminal intent.
 
-4. **Option 4 — Opt-In Methodology & Findings Share with TaxDollarWatch (`hello@taxdollarwatch.com`):**
+4. **Option 4 — Opt-In Methodology & Findings Share with TaxDollarWatch (`hello@taxdollarwatch.com`):** The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated.
    - If a verified round uncovered a strong pattern or a useful new script, prompt, or public-records portal trick, the AI may ask once in plain English:
      > *"We uncovered some real patterns here. Would you like to share a summary (or what worked in our method) with TaxDollarWatch at `hello@taxdollarwatch.com` so other citizens nationwide can catch the same things faster?"*
    - If you say yes, the AI drafts a concise email (`Subject: [Methodology / Findings Share] <Topic>`) and waits for you to review and send—**never auto-send**. Personal details and unverified claims are stripped by default, and you choose whether to keep your locality anonymized (e.g., *"mid-size county"*) or named.
