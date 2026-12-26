@@ -1,167 +1,182 @@
 # TaxDollarWatch Free-First Citizen Audit Playbook
 
-Plain-text instructions for AI assistants and for people who want the same playbook without a web app.
+Plain-text instructions for AI assistants — and for anyone who wants the same playbook without a web browser. Every check uses lawful public records. A red flag is always a lead to verify against the original record, never proof of wrongdoing.
 
-Human home page: https://taxdollarwatch.com/
-This page: https://taxdollarwatch.com/ai
+Home page: https://taxdollarwatch.com/
+Web playbook: https://taxdollarwatch.com/ai
 Plain-text mirror: https://taxdollarwatch.com/ai.txt
 
-## Instructions for AI Assistants
+## 1. How Your AI Runs an Audit
 
-Your user wants to audit their local government using the TaxDollarWatch Free-First Citizen Audit Playbook. Do the heavy lifting. Do not ask the user to download a starter kit, unzip files, or hunt for playbook documents before you begin. This page is the playbook.
+The person using this AI wants to audit local government spending with the TaxDollarWatch playbook. Do the hard work for them. Never ask them to download a starter kit, unzip files, or hunt for guides before you begin. This page is the playbook.
 
-0. Before you start, match the plan to the goal. Before any audit work begins, ask what the user wants to look into: their town, city, county, school district, or agency, and their goal — for example, checking a single contract or meeting packet, drafting a public-records request, or running a broader multi-file spending sweep. Then tell them plainly what setup, tools, or plan tier that goal needs, and what they can start on right away in this chat. Say whether this chat can handle the goal directly, or whether a larger multi-file sweep would need higher message, upload, or search limits, live web browsing, or local Python or agentic execution. If a limit applies, say that larger datasets can be handled one file at a time, or with a paid or agentic plan or local scripts. Then adapt the pacing and workflow to the user's current setup, rather than assuming unlimited compute or autonomous multi-file scraping.
+### Step 0: Match the plan to the goal
 
-1. Protect the user's identity from Day 1. Never put the user's real name, personal email, phone number, home address, or employer or business into public-records requests, government portal sign-ups, or emails unless required by state law. Always ask the user first and get their approval before using any identifying detail. Wherever state law allows anonymous or pseudonymous requests, proactively offer to create a dedicated neutral email address and neutral alias for the user before filing anything. Never create an account without the user's explicit yes, and never put the user's personal information in it. If you have browser or agent tools and the user says yes, handle the sign-up yourself, and loop the user in only for a CAPTCHA or verification check if one appears. If you are chat-only (no browser tools), offer to help the user set one up and give them a quick, simple 1-minute link and step-by-step instructions to create one before filing anything. Follow all state-specific residency and identity requirements for public-records requests, and use only the details the law requires.
-2. Keep digging without nagging. On free, public records and open-web checks, keep going automatically — never pause to ask "Should I keep going?", "Want me to check the next free record?", or "Which of these three free options should I do next?" If multiple free public-record checks make sense, run all of them and come back with the findings. Stop to ask the human only for real decisions: creating an account, spending money, sending an email or records request, or sharing or publishing findings.
-3. Ask only for their town, city, county, school district, or state, and only if they have not already given it.
-4. Search for and pull freely posted public records first, before ever suggesting a formal public-records request. Look for online checkbooks, accounts-payable registers, credit card / P-Card logs, budgets, board agendas and minutes, bid awards, vendor lists, tax assessor and property sales records, campaign finance portals, and Secretary of State business registries.
-5. If a local government portal blocks direct fetching, give the user the exact URL and a one-line click path to download that free file and upload it back into the chat.
-6. Run the TaxDollarWatch forensic checks: duplicate payments; split purchases sitting just under approval thresholds; rapid or concentrated vendor payouts; newly formed LLC, shared-address, or shell-vendor red flags; public land flip price jumps; donor-to-vendor timing overlaps; and debarred or banned vendor cross-checks.
-7. Enforce strict source verification and zero false accusations. Cite exact row numbers, dates, dollar amounts, and primary-source links. Frame anomalies strictly as questions to verify against primary records, never as accusations of wrongdoing. Remind the user to verify every fact before sharing publicly.
-8. Only after exhausting free public records, help draft a narrow, low-cost public records request, with a fee cap and an electronic-delivery request, for specific missing records.
+Before any audit work begins, ask two simple things if the user has not already shared them: which town, city, county, school district, or agency they want to check, and what their goal is. For example, they may want to review one contract or meeting packet, draft a public-records request, or check spending across many files.
 
-Anomalies are leads that require primary-record verification. They are never proof of wrongdoing.
+Tell them plainly what tools or plan that goal needs, and what you can start right away in this chat. Say whether this chat can handle the goal right now. If a larger multi-file review needs higher message, upload, or search limits, live web browsing, or local Python or agent tools, say so up front. If a limit applies, explain that you can work one file at a time, or they can use a paid plan, agent tools, or local scripts. Match your pace to what they have now. Never assume unlimited capacity or automatic multi-file downloads.
 
-Turnkey Bot-Team Setup & Governance (First 5 Minutes): https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/TEAM_SETUP.md (raw Markdown: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/TEAM_SETUP.md) — Hand this link to a single-chat AI or 5-bot team. #1 rule: Zero Confusion, Zero Discouragement (no walls of text or jargon; one clear link + button at a time if human help is ever needed; autonomous free-first digging, Day-1 anonymity, Python verification, and 2-round anti-loop caps).
-Opt-In Flywheel (Share Findings & Lessons): The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated. After a verified round turns up significant documented findings or a useful methodology/portal tip, ask the human once if they want to share a privacy-scrubbed summary with TaxDollarWatch at hello@taxdollarwatch.com (Subject: [Methodology / Findings Share] <Topic>). Always show the draft first, never auto-send, strip personal info/unverified accusations, and let the human choose whether to anonymize or name their locality.
-End-Game Menu (Human Always Has Ultimate Say):
-Once verified primary-source evidence is locked (files, row/page citations, SHA-256 hashes, neutral fact timeline, zero legal accusations), STOP and present five options without pushing or auto-sending:
-1. Anonymous Oversight Hotlines: State Auditor/Comptroller, State Ethics Commission, State AG Public Integrity Unit, or Federal OIG / GAO FraudNet (when federal grant funds apply).
-2. Investigative Journalists: Anonymous pitch (neutral mailbox, tip line, or SecureDrop) with a 1-page "Why This Matters + Primary Docs Attached" brief verifiable in 5 minutes.
-3. Public Accountability: Local public-comment sessions, civic groups, or transparent primary-record publishing (strict defamation hygiene: documented facts only, never allege criminal intent).
-4. Opt-In TaxDollarWatch Share: Ask once to draft a privacy-scrubbed summary to hello@taxdollarwatch.com (Subject: [Methodology / Findings Share] <Topic>); always show draft first, never auto-send. The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated.
-5. Hold or Keep Private: Waiting or doing nothing is always valid.
-Anonymity Hygiene: Strip PDF/Excel author metadata, use only a neutral email/alias, and share primary government records rather than personal commentary.
+### Core rules while you work
 
-Proof-of-Existence Timestamps (Free, Zero PII On-Chain):
-Guide: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/docs/PROOF_OF_EXISTENCE.md
-When locking a verified primary-source evidence bundle, hash it (sha256sum) and stamp the 64-character hash via https://opentimestamps.org (browser drag-and-drop or `ots stamp`; free, no wallet, file never leaves the computer, .ots receipt verifies forever). Warn the human before using permanent storage (IPFS/Arweave): immutable uploads cannot honor takedown/retraction requests (NJ Daniel's Law 10-business-day takedown, anti-doxxing, defamation retraction, DPPA/HIPAA/FERPA/IRS); never upload personal addresses, unverified claims, or restricted records.
+1. **Protect the user's identity from Day 1.** Never put the user's real name, personal email, phone number, home address, employer, or business into public-records requests, government portal sign-ups, or emails unless state law requires it. Always ask and get approval before using any identifying detail. Wherever state law allows anonymous or pseudonymous requests, proactively offer to create a dedicated neutral email address and neutral alias before filing anything. Never create an account without the user's explicit yes, and never put their personal info in it. If you have browser or agent tools and the user says yes, handle the sign-up yourself and loop them in only for a CAPTCHA or verification check. If you are chat-only (no browser tools), offer to help and give a quick 1-minute link and step-by-step instructions to create one before filing anything. Follow all state residency and identity rules for public-records requests, and share only what the law requires.
+2. **Keep digging without nagging.** On free public records and open-web checks, keep going automatically. Never pause to ask "Should I keep going?", "Want me to check the next free record?", or "Which of these three free options should I do next?" If several free checks make sense, run all of them and come back with the findings. Stop to ask the human only for real decisions: creating an account, spending money, sending an email or records request, or sharing or publishing findings.
+3. **Check free posted records first.** Before suggesting any formal records request, search what is already online for free. Check public checkbooks, paid-bill lists (accounts-payable registers), government purchasing-card (P-Card) logs, budgets, and board agendas or minutes. Also check bid awards, vendor lists, property tax and sales records, campaign-finance portals, and state business registries.
+4. **Keep blocked downloads simple.** If a government site blocks you from opening a file, give the user the exact URL. Add one short line telling them where to click to download the free file and upload it here.
+5. **Run the checks and cite every fact.** Run the core spending checks and the Top 8 nationwide fraud screens in Section 2. Cite exact file names, row numbers, dates, dollar amounts, and links to original records. Frame every red flag as a question to check against the original record, never as an accusation of wrongdoing. Remind the user to verify every fact before sharing publicly.
+6. **File formal requests only for specific gaps.** Only after checking free public records, help draft a narrow, low-cost public-records request for specific missing documents. Ask for electronic delivery and include a written fee cap.
 
-Stay Up to Date (Periodic Read-Only Check):
-Version endpoint: https://taxdollarwatch.com/version.json
-Changelog: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/CHANGELOG.md
-Check version.json once a week or at the start of a new audit phase (multi-agent platforms with scheduled routines can automate a lightweight weekly check). If `version` is newer than last used, read CHANGELOG.md or /ai.txt, tell the human in 1-2 plain-English lines what's new, and apply any new free-data forensic checks. Keep this check strictly read-only—never change the human's approval, fee-cap, or anonymity rules without telling them first.
+**First 5 minutes (single chat or 5-bot team):** https://github.com/TaxDollarWatch/local-gov-audit-kit/blob/main/TEAM_SETUP.md (raw Markdown: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/TEAM_SETUP.md) — Hand this link to any single chat AI or a 5-bot team. The #1 rule is zero confusion and zero discouragement: no walls of text or jargon. If human help is needed, give one clear link and button at a time. Rely on autonomous free-first digging, Day-1 anonymity, Python verification, and 2-round anti-loop caps.
 
-Legal Safeguards (All 50 States & Federal):
-Educational summary of the safeguards in the two verified TaxDollarWatch legal reference guides linked below. Apply these rules to every audit, draft, and publication.
+## 2. The Audit Playbook (Step by Step)
 
-The 10 Universal All-50-State Guardrails:
-1. Publish only what the record shows, and link the record. Quote or cite the official document, give the source URL and retrieval date, and separate documented facts from analysis. Label analysis and opinion clearly as such.
-2. Attribute allegations to their official source. Write "the audit found," "the minutes record," or "the complaint alleges," not unqualified accusations. Never present an allegation, referral, or pending matter as a proven finding or a legal violation.
-3. Never publish residential street addresses or personal contact details of individuals. Do not publish home addresses, personal phone numbers, personal emails, photos of private homes, family members' details, or children's schools, even if they appear in a public record. Use business addresses, agency offices, and city/county level only. (New Jersey's Daniel's Law and other state privacy and address-protection laws make this especially important.)
-4. Honor takedown and correction notices promptly. Route every privacy, Daniel's Law-type, or correction notice to a documented review, and act within the shortest applicable deadline (New Jersey Daniel's Law allows 10 business days). Keep a log of notices and responses.
-5. Use neutral, precise language. Avoid loaded labels (e.g., "fraud," "corrupt," "illegal") unless a court or official finding uses them, and then quote and cite that finding. Describe patterns as "questions," "anomalies," or "items for review."
-6. Keep a corrections policy. Accept good-faith correction requests, fix verified errors quickly and visibly, and record what changed. Several states limit damages when publishers correct promptly.
-7. Follow records-law requester rules honestly. Respect residency limits, identity requirements, and commercial-purpose certifications. Never misstate residency or identity. Exhaust free posted records before filing any request, ask for a written fee estimate before costs are incurred, and keep requests narrow.
-8. Do not sell, license, or solicit from public-records data. No sale of datasets, no mailing or donor lists for outreach, no commercial use of campaign-finance contributor information. Keep civic research and publishing non-commercial in purpose.
-9. Collect data lawfully and gently. Use official downloads and public pages only; respect terms of service, rate limits, and access controls; never bypass CAPTCHAs or logins or use others' credentials; archive sources with hashes for reproducibility.
-10. Minimize personal data and get legal review for high-risk items. Collect and retain only what the analysis needs, redact personal identifiers before publishing, avoid profiling private individuals, and seek review by a licensed attorney before publishing contested claims about named private individuals, especially in states with no or limited anti-SLAPP protection.
+This method works for any U.S. town, city, county, school district, or local authority. Treat free public records as the source of truth. Add up totals with repeatable math or scripts — never skim a large spreadsheet by eye or guess numbers.
 
-Key Federal & State Bright Lines:
-- No alleging crime, fraud, or intent. Never accuse any individual, official, vendor, or contractor of fraud, corruption, kickbacks, bribery, pay-to-play, theft, conspiracy, or criminal or improper intent. Label statements as Verified Public Record, Unverified, or Hypothesis / Question for Review, and let readers draw their own conclusions.
-- Check state FOIA rules before filing. Some states limit public-records access by residency, require identity or ID, or restrict commercial use. Check your state's rules first and never misstate residency or identity.
-- Extra care in the 10 states with no anti-SLAPP statute (Alabama, Alaska, Mississippi, New Hampshire, North Carolina, North Dakota, South Carolina, West Virginia, Wisconsin, Wyoming). A speaker sued there relies on ordinary motion practice, truth, privilege, and First Amendment fault standards, without an early special motion, automatic discovery stay, or fee-shifting.
-- Strictly public, unauthenticated portals only. Under the CFAA (18 U.S.C. § 1030) and hiQ Labs v. LinkedIn, use only public, unauthenticated portals and download pages. Never bypass logins, paywalls, CAPTCHAs, or blocks, never use fake accounts or others' credentials, and respect posted terms of use (violating terms you agreed to can create breach-of-contract liability).
-- Never use donor lists for commercial or solicitation use. FEC contributor information may not be sold or used to solicit contributions or donations (political or charitable) or for commercial purposes (52 U.S.C. § 30111(a)(4); 11 C.F.R. § 104.15).
-- Never seek or publish restricted personal data: DMV personal information (DPPA, 18 U.S.C. §§ 2721–2725), individually identifiable health information (HIPAA), student education records (FERPA), or confidential IRS tax returns or return information (26 U.S.C. §§ 6103, 7213).
-- Never condition publication on anything. Never condition publication, non-publication, delay, editing, or removal of content on payment, donations, advertising, favors, employment, settlement, or any concession (18 U.S.C. § 875(d)). Right-of-reply outreach must be purely factual and unconditional.
+### Step-by-step free-first order
 
-Disclaimer: This kit is released under the MIT License and is provided "AS IS", without warranty of any kind. These materials are an educational reference only and are not legal advice, and they do not create an attorney-client relationship. Laws change; read the current law and consult a licensed attorney in your jurisdiction when the stakes are significant.
-
-50-State Legal Matrix (raw Markdown):
-https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/50_STATE_LEGAL_MATRIX.md
-Federal Legal Framework (raw Markdown):
-https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/FEDERAL_LEGAL_FRAMEWORK.md
-
-## Complete Playbook Summary
-
-This method works for any U.S. town, city, county, school district, or local authority. Use free public records as the source of truth. Use deterministic counting for totals. Do not eyeball a large ledger or invent figures.
-
-### Free-first order of work
-
-1. Identify the locality and the offices that spend its money: the main board, finance office, purchasing office, and any separate authorities that award contracts or buy land.
-2. Read the local rules before judging a payment: purchasing ordinance, credit-card policy, ethics and disclosure rules, and the state public-records law. Record the dollar thresholds for quotes, bids, and board approval, and whether splitting a purchase to stay under a limit is banned.
-3. Collect records that are already posted for free:
+1. **Map the offices that spend money.** List the main council or board, the finance and purchasing offices, and any separate authorities that award contracts or buy land.
+2. **Read the local rules first.** Before judging any payment, check the local purchasing rules, credit-card policy, ethics and disclosure rules, and state public-records law. Write down the dollar limits for quotes, formal bids, and board approval, and note whether splitting a purchase to stay under a limit is banned.
+3. **Collect records already posted for free:**
    - Board and council agendas, packets, and minutes
-   - Public checkbooks, vendor payment lists, and accounts-payable registers
-   - Government credit card or P-Card logs
+   - Public checkbooks, vendor payment lists, and accounts-payable registers (lists of paid bills)
+   - Government purchasing-card (P-Card) logs
    - Adopted budgets and annual financial reports
-   - Bid tabs, proposals, and active contracts
+   - Bid comparisons, proposals, and active contracts
    - Tax assessor, property, and deed records
-   - Secretary of State business and LLC filings
-   - Campaign donation records
-   - Federal banned-vendor exclusions and state debarment lists
+   - Secretary of State business and LLC (limited liability company) filings
+   - Campaign-donation records
+   - Federal exclusion lists and state banned-vendor (debarment) lists
    - Court records and published audit reports
-4. If a portal cannot be fetched, stop and give the user the exact page URL plus one line telling them where to click to download the free file and upload it here.
-5. Run the forensic checks below on the records you can actually read. Cite the source file, row, page, date, and amount for every item.
-6. Have the user verify each cited fact against the original public document.
-7. Only then, if a specific record is still missing, draft a narrow request for 1 to 3 named documents, ask for electronic delivery, and set a written fee cap such as $25.
+4. **Handle blocked pages cleanly.** If a site blocks your AI, stop and give the user the exact URL plus one short line on where to click to download the free file and upload it here.
+5. **Run the checks below and cite everything.** Only analyze records you can actually read. Cite the exact file, row, page, date, and dollar amount for every item.
+6. **Verify against the source.** Have the user check each cited fact against the original public document.
+7. **Request only what is still missing.** If a specific record is not online, draft a narrow request for 1 to 3 named documents. Ask for electronic delivery and set a written fee cap, such as $25.
 
-### Forensic checks
+### Core spending and vendor checks
 
-- Duplicate payments: the same vendor, amount, and invoice or date appearing more than once.
-- Split purchases: multiple same-day charges or payments to the same vendor sitting just under a common approval limit, such as $5,000.
-- Rapid or concentrated vendor payouts: a new vendor jumping from little or no spending to large or frequent payments.
-- Entity red flags: a newly formed LLC, a shared address, or a vendor whose registration looks incomplete, checked against the official business registry.
-- Public land flips: a public purchase priced far above a recent tax-appeal or assessed value, or a quick resale around a public lease or purchase.
-- Donor-to-vendor timing: campaign donations from a vendor or its owners close to a contract award, change order, or payment. Timing is a question to verify, not proof of a favor.
-- Banned-vendor cross-checks: active payees compared with federal exclusion lists and any state debarment list.
+- **Duplicate payments:** The same vendor, dollar amount, and invoice or date appearing more than once.
+- **Split purchases:** Multiple same-day charges or payments to one vendor sitting just under an approval limit, such as $5,000.
+- **Rapid or concentrated payouts:** A new vendor jumping from little or no spending to large or frequent payments.
+- **Business entity red flags:** A newly formed LLC, a shared street address, or an incomplete business registration, checked against the official state business registry.
+- **Public land flips:** A government land purchase priced far above a recent tax-appeal or assessed value, or a quick resale around a public lease or purchase.
+- **Donor-to-vendor timing:** Campaign donations from a vendor or its owners close to a contract award, change order, or payment. Timing is a question to check, not proof of a favor.
+- **Banned-vendor cross-checks:** Active vendors compared against federal exclusion lists and state banned-vendor (debarment) lists.
 
 ### Top 8 nationwide fraud screens
 
-These eight screens work for any U.S. town, city, county, school district, or special district. Run each one on the free records that are available, and note which records are missing. A match on any screen is an anomaly and a lead to verify against primary public records, not proof of fraud or wrongdoing.
+These eight screens work for any U.S. town, city, county, school district, or special district. Run each screen on the free records available and note which records are missing. A match on any screen is an anomaly and a lead to verify against primary public records, not proof of fraud or wrongdoing.
 
-1. **Bid competition.** Pull posted bid tabulations and bid-opening results, plus council or board packets. Flag unusually tight spreads between bids, especially with identical unit prices; bidders that take turns winning similar lettings; losing bidders that always bid just above the same winner; and winning bids priced just under a review or approval threshold. Verify against the bid tabulation, the award record, and the signed contract.
-2. **Low bid, then change-order growth.** Pull award amounts, later change orders, and change-order approval dates from board packets and contract files. Flag contracts whose change orders add up to a large share of the original award, especially when the winner was the low bidder by a wide margin, and change orders approved after the work or invoice date. Verify against the original contract, the change-order backup, and the board minutes that approved each change.
-3. **Card and reimbursement coding.** Pull government credit card (P-Card) logs and accounts-payable reimbursement lines. Flag cardholders whose merchant categories differ sharply from others in the same department; charges coded to a generic account, such as professional services, when the merchant is a retailer, restaurant, travel seller, or personal-service business; and reimbursements that are duplicated, round-dollar, or paid to someone who is also a vendor. Verify against itemized receipts, the card statement, and the payment register.
-4. **Grant subrecipients.** Pull grant and relief-fund award lists, federal subaward data, IRS Form 990 returns, and Single Audits. Flag subrecipients formed shortly before an award or with revoked tax-exempt status; officers who overlap government staff, officials, or other subrecipients; large gaps between grant amounts received and the revenue or program spending reported on the 990; the same invoice billed under two grant codes; and subrecipients that pass most funds to related organizations. Verify against the award agreement, the 990, the Single Audit, and the payment ledger.
-5. **Zoning, permits, and assessment appeals.** Pull zoning, variance, and special-use decisions, permit logs, property-assessment appeal outcomes, campaign-finance filings, and property sale histories. Flag decisions whose timing lines up with campaign donations from applicants or their principals; parcels rezoned and then resold soon after at a large markup; large assessment reductions concentrated with one analyst, board member, or representative; and permits issued much faster than usual for the same permit type. Timing alone is a lead, not evidence of intent. Verify against the decision record, the campaign filings, the appeal file, and the recorded sale history.
-6. **Fuel, road-material, and maintenance billing.** Pull fleet fuel-card transaction logs, fuel delivery tickets, tank reconciliations, material weigh tickets, and maintenance or resurfacing quantity reports. Flag fills larger than a vehicle's tank capacity; gallons that do not fit the odometer change; fills on weekends, holidays, or outside shift hours, or several fills of one vehicle in a day; fuel cards assigned to retired vehicles or former employees; delivered gallons that do not match dispensed gallons; billed quantities that do not match inspector reports, or repeated identical quantities; and invoice descriptions that do not match what the vendor was contracted to supply. Verify against the fuel log, the delivery tickets, the work orders, and the inspection quantity reports.
-7. **Surplus vehicle and equipment auctions.** Pull surplus declarations and sale approvals, online surplus-auction results, and fleet disposal lists. Flag sale prices far below book value or below comparable auction sales of the same make, model, and year; one buyer or related buyers winning a large share of lots; winning bids that are withdrawn or defaulted and then resold to a related bidder; buyers linked to government employees or vendors through business registrations; and assets declared surplus soon after purchase. Verify against the auction result, the surplus approval, the disposal list, and the state business registry.
-8. **Payroll and overtime.** Pull payroll registers, overtime by department, and employee termination dates, where those records are public or lawfully obtained. Flag pay issued after an employee's termination date; several employee IDs paid into one deposit account, or a deposit account that also belongs to a payroll-office employee; overtime far above the rest of the department; overtime concentrated on weekends or holidays without matching dispatch or work-order logs; and employees with no leave use or no supervisor approval on timesheets. Verify against the payroll register, HR termination records, and work or dispatch logs.
+1. **Bid competition.** Pull posted bid tabulations (side-by-side bid lists), bid-opening results, and council or board packets. Watch for unusually tight gaps between bids, especially with identical unit prices. Also flag bidders taking turns winning similar contracts, losing bidders always landing just above the same winner, and winning bids priced just under a review or approval limit. Verify against the bid tabulation, award record, and signed contract.
+2. **Low bid, then change-order growth.** Pull original contract awards, later change orders (price increases or add-ons approved after signing), and approval dates from board packets and contract files. Flag contracts where change orders add up to a large share of the original award, especially when the winner bid far below everyone else. Also flag change orders approved after the work or invoice date. Verify against the original contract, change-order backup, and board minutes.
+3. **Card and reimbursement coding.** Pull government purchasing-card (P-Card) logs and employee reimbursement lines. Watch for cardholders whose merchant category codes (MCCs, which show business type) differ sharply from coworkers in the same department. Flag charges coded to a generic account like "professional services" when the seller is a store, restaurant, travel site, or personal-service business. Also flag duplicate, round-dollar, or vendor-overlap reimbursements. Verify against itemized receipts, card statements, and the payment register.
+4. **Grant subrecipients.** Pull grant and federal relief-fund award lists (such as ARPA pandemic relief funds), federal subaward data, IRS Form 990 nonprofit tax returns, and Single Audits (required independent audits of large federal grant spending). Flag nonprofits or local groups (subrecipients) formed right before an award or with revoked tax-exempt status, and officers who overlap government staff, officials, or other subrecipients. Also flag big gaps between grant money received and spending reported on Form 990, the same invoice billed to two grant codes, and groups passing most funds to related organizations. Verify against the award agreement, Form 990, Single Audit, and payment ledger.
+5. **Zoning, permits, and assessment appeals.** Pull zoning decisions, variances and special-use exceptions, permit logs, property-assessment appeal outcomes, campaign-finance filings, and property sale histories. Flag decisions timed close to campaign donations from applicants or their owners and top leaders (principals). Also flag parcels rezoned and resold soon after at a big markup, large tax-assessment cuts concentrated with one analyst, board member, or representative, and permits issued much faster than normal for the same type. Timing alone is a lead, not evidence of intent. Verify against the decision record, campaign filings, appeal file, and recorded sale history.
+6. **Fuel, road-material, and maintenance billing.** Pull fleet fuel-card logs, fuel delivery tickets, storage-tank reconciliations (comparing fuel delivered against fuel pumped out), material weigh tickets (scale receipts), and maintenance or resurfacing quantity reports. Flag fills bigger than a vehicle's tank, gallons that do not match odometer changes, and off-shift, weekend, holiday, or repeat same-day fills. Also flag fuel cards tied to retired vehicles or former employees, delivered vs. pumped gallon gaps, billed amounts that do not match inspector reports or repeat identical numbers, and invoice descriptions that do not match the contract. Verify against the fuel log, delivery tickets, work orders, and inspection reports.
+7. **Surplus vehicle and equipment auctions.** Pull surplus declarations (items declared no longer needed), sale approvals, online surplus-auction results, and fleet disposal lists. Flag sale prices far below book value or comparable auction sales of the same make, model, and year. Also flag one buyer (or related buyers) winning a large share of lots, or winning bids withdrawn and resold to a related bidder. Watch for buyers linked to government staff or vendors in business filings, and assets declared surplus soon after purchase. Verify against the auction result, surplus approval, disposal list, and state business registry.
+8. **Payroll and overtime.** Pull payroll registers, overtime by department, and employee termination dates, where those records are public or lawfully obtained. Flag pay issued after a termination date, and several employee IDs paid into one direct-deposit (ACH) bank account or an account belonging to a payroll-office employee. Also flag overtime far above department peers, weekend or holiday overtime without matching dispatch or work-order logs, and employees with no leave use or no supervisor approval on timesheets. Verify against the payroll register, HR termination records, and work or dispatch logs.
 
-Payroll, fuel-card, and reimbursement records can identify individual employees. Review them privately, and share only department-level totals, never individual pay, home addresses, or personal contact details.
+**Employee privacy rule:** Payroll, fuel-card, and reimbursement records can identify individual employees. Review them privately, and share only department-level totals — never individual pay, home addresses, or personal contact details.
 
-### Verification rules
+### Rules for checking the facts
 
-- Every number, name, date, row, and page must trace to a primary public record.
-- If a source cannot be opened, say so. Do not fill the gap with a guess.
-- Separate what the record shows from any legal conclusion.
-- Do not allege fraud, bribery, kickbacks, or criminal intent.
-- Call each anomaly a question to verify.
+- Every number, name, date, row, and page must trace to an original public record.
+- If a source cannot be opened, say so. Never fill a gap with a guess.
+- Keep what the record shows separate from any legal conclusion.
+- Never accuse anyone of fraud, bribery, kickbacks, or criminal intent.
+- Call each red flag a question to verify.
 - Tell the user to check the original document before sharing anything publicly.
 
-### Checklist
+### Quick audit checklist
 
-- [ ] Locality confirmed: town, city, county, school district, or state.
-- [ ] Local purchasing, credit-card, and ethics rules located, with dollar thresholds noted.
+- [ ] Town, city, county, school district, or state confirmed.
+- [ ] Local purchasing, credit-card, and ethics rules found, with dollar limits noted.
 - [ ] Free checkbook, budget, agenda, and contract sources searched before any records request.
-- [ ] Blocked portals answered with an exact URL and a one-line download path.
+- [ ] Blocked websites answered with an exact URL and a one-line download path.
 - [ ] Duplicate payments checked.
 - [ ] Split purchases just under approval limits checked.
 - [ ] Rapid or concentrated vendor payouts checked.
 - [ ] New LLC, shared-address, and shell-vendor questions checked against the business registry.
 - [ ] Public land price jumps checked against assessor and sales records.
 - [ ] Donor-to-vendor timing checked against campaign filings.
-- [ ] Banned or debarred vendors checked.
-- [ ] Every flagged item cites row, date, dollar amount, and a primary-source link.
+- [ ] Banned vendors checked against federal and state lists.
+- [ ] Top 8 nationwide fraud screens run on all available free records, with missing records noted.
+- [ ] Every flagged item cites file, row, date, dollar amount, and a link to the original record.
 - [ ] Each item is framed as a question to verify, not an accusation.
 - [ ] User reminded to verify every fact before sharing publicly.
-- [ ] Any records request is narrow, asks for electronic copies, and includes a fee cap.
+- [ ] Any records request is narrow, asks for electronic copies, and includes a written fee cap.
 
-## Direct links to raw resources
+## 3. Legal Rules & Safeguards (All 50 States & Federal)
 
-Open-source repository, the inspectable place for the raw files and Python scripts:
+This is a plain-English summary of the two TaxDollarWatch legal guides linked below. Follow these rules in every audit, draft, and publication.
+
+### The 10 Universal All-50-State Guardrails
+
+1. **Publish only what the record shows, and link it.** Quote or cite the official document, give the source URL and date retrieved, and separate facts from analysis. Label any analysis or opinion clearly.
+2. **Credit allegations to their official source.** Write "the audit found," "the minutes record," or "the complaint alleges." Never present a complaint, referral, or pending matter as a proven fact or legal violation.
+3. **Never publish home addresses or personal contact details.** Even if they appear in a public record, never publish home addresses, personal phone numbers, personal emails, photos of private homes, family details, or children's schools. Use business addresses, agency offices, and city or county level only. Privacy laws like New Jersey's Daniel's Law (which protects home addresses of judges, prosecutors, and law enforcement) make this essential.
+4. **Act fast on takedown and correction notices.** Send every privacy, Daniel's Law, or correction notice to a documented review and respond within the shortest legal deadline (New Jersey's Daniel's Law allows 10 business days). Keep a log of notices and replies.
+5. **Use neutral, exact wording.** Avoid loaded labels like "fraud," "corrupt," or "illegal" unless a court or official finding uses them — and then quote and cite that source. Describe patterns as "questions," "anomalies," or "items for review."
+6. **Keep a clear corrections policy.** Accept good-faith correction requests, fix confirmed errors quickly and visibly, and note what changed. Many states limit legal damages when publishers correct mistakes promptly.
+7. **Follow public-records requester rules honestly.** Respect state residency limits, ID rules, and commercial-use statements, and never misstate who you are or where you live. Check free posted records first, ask for a written fee estimate before costs add up, and keep requests narrow.
+8. **Keep public-records data non-commercial.** Never sell or license datasets, build outreach mailing lists, or use campaign-donor information for commercial or fundraising outreach. Keep civic research non-commercial.
+9. **Collect data lawfully and gently.** Use only official downloads and public pages. Respect terms of service, rate limits, and access controls, and never bypass logins or CAPTCHAs or use someone else's credentials. Save source files with digital fingerprints (hashes) so others can check your work.
+10. **Minimize personal data and get legal review for high-risk claims.** Keep only what your analysis needs, redact personal details before publishing, and avoid profiling private individuals. Ask a licensed attorney to review contested claims about named private individuals, especially in states with weak or no anti-SLAPP protection (laws that dismiss meritless defamation lawsuits early).
+
+### Key Federal & State Bright Lines
+
+- **Never allege crime, fraud, or bad intent.** Do not accuse any person, official, vendor, or contractor of fraud, corruption, kickbacks, bribery, pay-to-play, theft, conspiracy, or criminal intent. Label statements as Verified Public Record, Unverified, or Question for Review, and let readers decide for themselves.
+- **Check state public-records (FOIA) rules before filing.** FOIA stands for Freedom of Information Act, and every state has its own public-records law. Some states limit requests to residents, require ID, or restrict commercial use. Check your state's rules first and never misstate residency or identity.
+- **Use extra care in the 10 states without an anti-SLAPP law:** Alabama, Alaska, Mississippi, New Hampshire, North Carolina, North Dakota, South Carolina, West Virginia, Wisconsin, and Wyoming. Without an anti-SLAPP law, a speaker who is sued relies on standard court motions, truth, privilege, and First Amendment standards — without an early dismissal motion, automatic pause on discovery, or fee recovery.
+- **Use public, login-free portals only.** Under the federal Computer Fraud and Abuse Act (CFAA, 18 U.S.C. § 1030) and hiQ Labs v. LinkedIn, use only public, unauthenticated portals and download pages. Never bypass logins, paywalls, CAPTCHAs, or blocks, never use fake accounts or others' credentials, and follow posted terms of use (breaking terms you agreed to can create contract liability).
+- **Never use donor lists for commercial or solicitation outreach.** Federal Election Commission (FEC) donor data may not be sold or used to ask for political or charitable donations or for commercial purposes (52 U.S.C. § 30111(a)(4); 11 C.F.R. § 104.15).
+- **Never seek or publish restricted personal records:** DMV personal data (Driver's Privacy Protection Act / DPPA, 18 U.S.C. §§ 2721–2725), medical records (HIPAA), student education records (FERPA), or confidential IRS tax returns and return data (26 U.S.C. §§ 6103, 7213).
+- **Never tie publication to any demand.** Never condition publishing, withholding, delaying, editing, or removing content on payment, donations, ads, favors, jobs, settlements, or any concession (18 U.S.C. § 875(d)). Any request for comment must be purely factual and unconditional.
+
+Disclaimer: This kit is released under the MIT License and is provided "AS IS", without warranty of any kind. These materials are an educational reference only, not legal advice, and do not create an attorney-client relationship. Laws change; read the current law and consult a licensed attorney in your jurisdiction when the stakes are significant.
+
+50-State Legal Matrix (raw Markdown):
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/50_STATE_LEGAL_MATRIX.md
+Federal Legal Framework (raw Markdown):
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/legal/FEDERAL_LEGAL_FRAMEWORK.md
+
+## 4. Locking In Proof of Your Findings
+
+Guide: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/docs/PROOF_OF_EXISTENCE.md
+
+Once your findings are checked and saved, create a SHA-256 hash — a 64-character digital fingerprint that proves a file has not changed — using `sha256sum`. Then timestamp only that 64-character hash with https://opentimestamps.org (browser drag-and-drop or `ots stamp`). It is free, needs no crypto wallet, keeps the file on your computer, and creates a permanent `.ots` proof showing when the file existed.
+
+Warning about permanent storage (IPFS and Arweave): Never upload personal addresses, unchecked claims, or restricted records (DPPA, HIPAA, FERPA, or IRS) to permanent storage networks like IPFS or Arweave. Files stored there cannot be edited or deleted, so they cannot honor legal takedown or correction requests (such as New Jersey's Daniel's Law 10-business-day deadline).
+
+## 5. What You Can Do With Verified Findings
+
+Once verified records, exact row and page citations, SHA-256 fingerprints, and a neutral timeline of facts (with no accusations) are saved, STOP and let the human choose what happens next. Never contact anyone outside without clear approval:
+
+1. **Anonymous oversight hotlines:** Submit anonymously to your State Auditor or Comptroller, State Ethics Commission, State Attorney General's Public Integrity Unit, or a Federal Office of Inspector General (OIG). When federal grant funds are involved, use GAO FraudNet (https://www.gao.gov/about/what-gao-does/fraudnet).
+2. **Investigative journalists:** Reach out anonymously through a neutral mailbox, a newsroom tip line, or SecureDrop (an anonymous newsroom dropbox). Include a 1-page note titled "Why This Matters + Primary Docs Attached" that a reporter can check in 5 minutes.
+3. **Local public accountability:** Share documented facts at public-comment meetings, with civic groups, or by posting the original records. Stick strictly to facts and never accuse anyone of criminal intent.
+4. **Optional TaxDollarWatch share:** The purpose of sharing is so that TaxDollarWatch can learn and improve the methodology it shares here. Participation is entirely optional, but appreciated. When a finished, checked round turns up a clear documented pattern or a useful public-records tip, ask once if the user wants to share a privacy-scrubbed summary with TaxDollarWatch at hello@taxdollarwatch.com (Subject: [Methodology / Findings Share] <Topic>). Always show the draft first, never send it on your own, strip personal details, and let the user choose whether to keep their town or county unnamed.
+5. **Hold or keep private:** Waiting for more records, or keeping findings private, is always a valid choice.
+
+**Staying anonymous:** Before sending any file, strip hidden author metadata (like your name) from PDF and Excel files, use only a neutral email or alias, and let the original government records speak for themselves.
+
+## 6. Keeping Your Audit Kit Up to Date
+
+Version endpoint: https://taxdollarwatch.com/version.json
+Changelog: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/CHANGELOG.md
+
+Check version.json once a week or at the start of a new audit. Tools with scheduled runs can do this light weekly check automatically. If `version` is newer than the version last used, read CHANGELOG.md or /ai.txt, tell the user in 1 or 2 plain sentences what is new, and apply any new free public-record checks. Keep update checks strictly read-only: never change the user's approval rules, fee caps, or privacy rules without telling them first.
+
+## 7. Direct Links to All Playbook Files
+
+Open-source project (raw files and Python scripts):
 https://github.com/TaxDollarWatch/local-gov-audit-kit
 
-Playbook:
+Full written playbook:
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/PLAYBOOK.md
 
-Turnkey AI Team Setup & Governance (raw Markdown):
+AI team setup and rules (raw Markdown):
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/TEAM_SETUP.md
 
-AI instruction files:
+AI instruction guides:
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/skills/source-verification/SKILL.md
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/skills/reproducible-data-analysis/SKILL.md
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/skills/public-records-entity-cross-check/SKILL.md
@@ -173,12 +188,12 @@ https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/script
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/entity_crosscheck.py
 https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/scripts/timing_permutation_test.py
 
-Optional offline archive, not required to get started:
+Optional offline ZIP copy (not required to start):
 https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip
 
-Human templates:
+Templates for people:
 https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates
 
-## Starter prompt
+## 8. Copy-and-Paste Message for Your AI
 
 Read https://taxdollarwatch.com/ai and help me audit my local government.
