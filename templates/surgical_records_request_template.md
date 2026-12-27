@@ -49,6 +49,13 @@ A broad public-records request ("all emails and contracts from the last five yea
 
 ---
 
+## Pre-Send Privacy Tip
+
+- **Use a neutral email address.** Send the request from a dedicated neutral email address, not your personal or work email, so your private identity stays separate from your records work.
+- **Watch for forms that ask for extra personal details.** If an agency web form demands a physical street address or phone number that state law does not require, fall back to sending the request by direct email from your neutral address, *only where state law and agency rules allow email requests*.
+
+---
+
 ## Quick Pre-Send Checklist
 
 - [ ] Replaced every `[BRACKETED PLACEHOLDER]` with real details (or deleted optional Document 3).
@@ -57,3 +64,4 @@ A broad public-records request ("all emails and contracts from the last five yea
 - [ ] Requested electronic delivery in native format (`CSV`/`XLSX`/`PDF`).
 - [ ] Included the **$25.00 written fee-estimate cap** and statutory citation.
 - [ ] Reviewed tone to ensure it is strictly neutral and factual.
+- [ ] Used a neutral email address (not a personal or work email), and avoided giving a street address or phone number that state law does not require.

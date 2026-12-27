@@ -1,7 +1,7 @@
 # Illustrative Local Government Audit Patterns (Anonymized)
 
 > **Why Names, Exact Figures, and Jurisdictions Are Redacted:**  
-> The five patterns below are distilled from real-world local government public-records audits, but **all jurisdictions, agency names, vendor names, official names, dates, parcel IDs, and exact dollar figures have been scrubbed and heavily rounded**. Active citizen-oversight investigations follow a strict rule: **nothing is named publicly until primary-source records verify every fact and any remaining official explanations or exemptions have been checked.** These case studies exist solely to show citizens and journalists *what structural patterns look like in public data* and *how to verify them responsibly*.
+> The nine patterns below are distilled from real-world local government public-records audits, but **all jurisdictions, agency names, vendor names, official names, dates, parcel IDs, and exact dollar figures have been scrubbed, anonymized, and rounded**. Active citizen-oversight investigations follow a strict rule: **nothing is named publicly until primary-source records verify every fact and any remaining official explanations or exemptions have been checked.** These case studies exist solely to show citizens and journalists *what structural patterns look like in public data* and *how to verify them responsibly*.
 
 ---
 
@@ -68,3 +68,55 @@
   2. Document the finding accurately as a **structural statutory/policy gap** (verified vendor donations to an elected official outside local ethics-affidavit scope) rather than falsely accusing the vendor of lying on a form.
 - **Why This Pattern Matters:**  
   Reading local ordinances in **Step 2** before publishing prevents embarrassing factual errors and often uncovers the real civic story: legal loopholes that allow taxpayer-funded agencies to operate outside the transparency rules voters assume apply to everyone.
+
+---
+
+## Pattern 6 — Grant Payments Under an LLC Name While a Nonprofit and a Similarly Named LLC Share an Address
+
+- **What Appeared in the Data:**  
+  A comparison of public payment records with free state business filings found **$244,800 paid under a for-profit LLC name**, while a **501(c)(3) nonprofit** received the grant and a similarly named LLC shares that nonprofit's **exact building and registered agent**. Separately, another grant recipient was **dissolved within two years of forming**. These are leads to check, not proof of wrongdoing.
+- **How to Verify Before Drawing Conclusions:**  
+  1. Confirm whether the LLC payee name reflects a **separate legal entity** or a **vendor-file suffix error** (for example, an "LLC" ending added to a nonprofit's name in the payment system).
+  2. Look up each entity in the state business registry: formation date, status, registered agent, principal office address, and officers or managers. A shared address or registered agent can be ordinary (a shared accountant, office suite, or related organization), so treat it as a lead.
+  3. Pull the nonprofit's free **IRS Form 990** and any public grant award list to see who received the grant and whether related organizations are disclosed.
+- **Surgical Follow-Up:**  
+  Request only the grant agreement(s), the grant spending or progress reports, and the vendor-onboarding record that shows the payee name and tax ID on file (1–3 documents).
+
+---
+
+## Pattern 7 — Fast Land Flips Within Days of a Public Land-Use or Rezoning Approval
+
+- **What Appeared in the Data:**  
+  A match of governing-board land-use approvals with public deed records found fast price jumps. **Seven days after a board approved a land-use request, the parcel jumped 2.35x (+$3.52M)** in a **same-day double closing**. Another parcel **flipped 3.87x (+$527K) the very next day** after rezoning approval. A quick resale can have ordinary causes, such as a contract signed long before the vote.
+- **How to Verify Before Drawing Conclusions:**  
+  1. Pull the full **recorded deed chain** for each parcel, including both deeds in any same-day double closing, and note the recording dates, consideration, and parties.
+  2. Read the board agenda, minutes, and vote on the land-use or rezoning request, and check when the application was filed versus when the resale closed.
+  3. Always check static GIS appraisal values against the **live tax roll**, because GIS snapshots go stale and can create false alarms. Cross-check buyer and seller principals against officials and campaign-finance disclosures.
+- **Surgical Follow-Up:**  
+  Request the rezoning or land-use application file, any staff report, and any appraisal relied on for the approval (1–3 documents).
+
+---
+
+## Pattern 8 — Surplus Public Land Released With a Nominal $10 Draft Deed, Alongside a $1.59M Housing Payout to an Affiliate
+
+- **What Appeared in the Data:**  
+  A review of surplus-land actions and public payment records found an unusual paper trail. A local government approved releasing **surplus right-of-way using a draft deed with only a nominal $10 recital and no stated sale price**. On the same day the recipient bought the adjacent parcel, **$1.59M in federal housing funds** was paid to an **affiliate at the same out-of-state office**. Nominal deed recitals do not prove what was paid.
+- **How to Verify Before Drawing Conclusions:**  
+  1. Pull the **final recorded deed** and compare it with the draft deed attached to the board action; check whether the recorded deed or closing statement states the actual price.
+  2. Read the board agenda and minutes for the surplus-land approval to see whether a sale price, appraisal, or public-benefit purpose was stated.
+  3. Trace the $1.59M housing payment in the public payment records, and use state business filings to confirm whether the deed recipient and the payment recipient are affiliates.
+- **Surgical Follow-Up:**  
+  Request the final executed deed, the closing or settlement statement, and the housing-payment approval or invoice (1–3 documents).
+
+---
+
+## Pattern 9 — Campaign Contributions Within 60 Days of Zoning Votes, With No Recorded Disclosure or Recusal
+
+- **What Appeared in the Data:**  
+  A match of public campaign-donation filings with local zoning records found a timing pattern. **Across 35 local zoning cases, 12 had campaign contributions within 0–60 days of board action ($25,750 total).** The minutes recorded **zero commissioner disclosures or recusals**. Timing alone is a lead, not proof of intent.
+- **How to Verify Before Drawing Conclusions:**  
+  1. Read the local ethics ordinance and any zoning disclosure rule to see whether contributions near a zoning vote must be disclosed, and by whom.
+  2. Check the campaign filings for the exact contribution dates, amounts, and donors, and confirm each donor's tie to the zoning applicant or property owner through business filings.
+  3. Compare itemized campaign-finance search results against the total number of filed PDFs, because some local portals leave more than half of filings unindexed. Read the meeting minutes and video, if posted, for any disclosure or recusal.
+- **Surgical Follow-Up:**  
+  Request the zoning case files for the 12 matched cases and any disclosure or recusal forms on file (1–2 targeted requests).
