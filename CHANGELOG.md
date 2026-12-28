@@ -5,6 +5,14 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.5.2] — 2026-12-28
+### Changed
+- **One Baseline for All Four Formats:** The Journalist / Press Packet now sets the exact content and order for every Master Findings Roll-Up: (1) a calm **"About this packet"** intro, (2) **Records Reviewed**, (3) **Flagged for Closer Review**, showing the exact flagged dollar total with each dollar counted once and 2 or 3 verified standout facts, (4) the **"Leads, not accusations"** disclaimer, (5) a **clickable case list** sorted highest to lowest by dollar amount, with no arbitrary limit on cases, and (6) **straight into Cases 1…N**, with one airy page per case, a **"How to Verify"** box, and **"↑ Back to Contents"**.
+- **Reader-Specific Emphasis:** Only the emphasis inside each case card changes. The Master Index gives residents plain-English takeaways and next public-record steps; the Journalist / Press Packet gives sharp on-the-record questions for officials; the Attorney / Oversight Referral Packet puts exhibit file paths, SHA-256 fingerprints, and exact law, contract, and parcel references in **"How to Verify"**, with no legal conclusions; and the Public Meeting Packet gives 2 to 3 minute public-comment talking points and concrete questions for the public record.
+- **No Redundant Pages:** The AI skips separate Summary Table, Charts/Timelines, Key Dates, and 5-Minute Fact-Check pages unless the user explicitly asks for them.
+- **Clickable Exports:** Every format delivers linked HTML with smooth scrolling, a printable PDF with working internal links and no author information, and a sortable CSV whose headline dollars add up to the exact Page 1 total. All rules about original public records, avoiding accusations, and protecting privacy remain in place.
+- **Version Stamp:** Bumped the site footer, /ai.txt, /llms.txt, and version.json to 1.5.2 (2026-12-28).
+
 ## [1.5.1] — 2026-12-28
 ### Changed
 - **11th-Grade Reading Level:** The Master Findings Roll-Up template, all four output formats, and the Playbook and AI instructions now tell the AI to target an 11th-grade reading level. Use short, active sentences and everyday words, and translate technical, statistical, legal, and accounting jargon into plain English right inside the story.
