@@ -5,6 +5,12 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.5.1] — 2026-12-28
+### Changed
+- **11th-Grade Reading Level:** The Master Findings Roll-Up template, all four output formats, and the Playbook and AI instructions now tell the AI to target an 11th-grade reading level. Use short, active sentences and everyday words, and translate technical, statistical, legal, and accounting jargon into plain English right inside the story.
+- **"How to Verify" Citation Blocks:** Each case now has a dedicated "How to Verify" block for exact parcel, contract, invoice, and filing IDs, dates, pages, and links, keeping the story clear. All rules about using original public records, avoiding accusations, and protecting privacy remain in place.
+- **Version Stamp:** Bumped the site footer, /ai.txt, /llms.txt, and version.json to 1.5.1 (2026-12-28).
+
 ## [1.5.0] — 2026-12-28
 ### Added
 - **On-Demand Master Findings Roll-Up Document (`templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md`):** Added a reusable template for one easy-to-navigate document that sums up all suspicious cases found so far, built whenever the user asks for a summary, master list, or index of everything found to date. It is different from the single-case 2-page Case Brief Builder (`scripts/build_case_brief.py`). It includes a header and scope block, a quick-jump table of contents, an at-a-glance summary table, plain-English case sections with exact primary-source citations, confirmed facts vs. open questions, lawful next steps, a source index, and a legal, accuracy, and privacy guardrails checklist.

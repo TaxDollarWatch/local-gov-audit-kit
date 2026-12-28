@@ -1,7 +1,8 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "updated_at": "2026-12-28",
   "highlights": [
+    "v1.5.1 — Easier-to-Read Roll-Up: all four formats target an 11th-grade reading level with short, active sentences and everyday words, explain technical, statistical, legal, and accounting terms in plain English, and put exact record IDs in a separate \"How to Verify\" citation block",
     "On-Demand Master Findings Roll-Up Document: templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md builds one easy-to-navigate document summing up all suspicious cases found so far whenever the user asks, with a quick-jump table of contents, an at-a-glance summary table, plain-English case sections with exact primary-source citations, confirmed facts vs. open questions, and lawful next steps; different from the single-case 2-page Case Brief Builder",
     "Four Roll-Up Formats for Quick Handoff: built to give the user a quick way to hand off everything found so far to someone else; the AI asks or infers how the user plans to use the document and lays out the same checked findings as a Master Index for personal review (default), a Journalist / Press Packet, an Attorney / Oversight Referral Packet, or a Public Meeting Packet for city council, county commission, or school board meetings",
     "Tables, Charts & File Types Matched to the Recipient: the AI adapts not just wording and layout, but also tables, clear charts or timelines where helpful, and the export file type, such as navigable Markdown/HTML or PDF, a printable 1 to 2 page handout, CSV spreadsheets of cases or raw numbers, and an exhibit index with file paths and SHA-256 fingerprints",
