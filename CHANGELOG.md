@@ -5,6 +5,15 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.5.0] — 2026-12-28
+### Added
+- **On-Demand Master Findings Roll-Up Document (`templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md`):** Added a reusable template for one easy-to-navigate document that sums up all suspicious cases found so far, built whenever the user asks for a summary, master list, or index of everything found to date. It is different from the single-case 2-page Case Brief Builder (`scripts/build_case_brief.py`). It includes a header and scope block, a quick-jump table of contents, an at-a-glance summary table, plain-English case sections with exact primary-source citations, confirmed facts vs. open questions, lawful next steps, a source index, and a legal, accuracy, and privacy guardrails checklist.
+- **Four Output Formats:** The same checked findings can be laid out as (1) a Master Index for personal review (default), (2) a Journalist / Press Packet, (3) an Attorney / Oversight Referral Packet, or (4) a Public Meeting Packet for city council, county commission, or school board meetings. The AI asks or infers how the user plans to use the document.
+- **Handoff-Ready Tables, Charts & File Types:** The roll-up is built to give the user a quick way to hand off everything found so far to someone else. The AI adapts not just wording and layout, but also the tables, clear charts or timelines where helpful, and the export file type (navigable Markdown/HTML or PDF, printable handouts, CSV spreadsheets, and exhibit folders) to fit the recipient.
+- **Readability First:** The template and instructions put human readability first: plain everyday English, a clean easy-to-scan layout, short paragraphs of 2 or 3 sentences, no walls of text, and no jargon, so a busy reporter, council member, attorney, or neighbor can grasp every case and check the sources in minutes.
+- **Playbook & AI Instructions:** Wired the roll-up instructions into `PLAYBOOK.md`, `methodology/playbook.md`, `/ai/`, `/ai.txt`, `/llms.txt`, and `README.md`, and linked the template from the direct-links sections of `/ai/` and `/ai.txt`.
+- **Version Stamp:** Bumped the site footer, `/ai.txt`, `/llms.txt`, and `version.json` to 1.5.0 (2026-12-28). The kit download now holds 31 files.
+
 ## [1.4.0] — 2026-12-26
 ### Added
 - **Top 8 Nationwide Local-Government Fraud Screens:** Added eight plain-English screening checks that work for any town, city, county, school district, or state, across `/ai/`, `/ai.txt`, `/llms.txt`, `PLAYBOOK.md`, `TEAM_SETUP.md`, `methodology/playbook.md`, and `README.md`.

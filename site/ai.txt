@@ -1,6 +1,6 @@
 # TaxDollarWatch Free-First Citizen Audit Playbook
 
-Version: 1.4.0 (Updated 2026-12-26)
+Version: 1.5.0 (Updated 2026-12-28)
 
 Plain-text instructions for AI assistants — and for anyone who wants the same playbook without a web browser. Every check uses lawful public records. A red flag is always a lead to verify against the original record, never proof of wrongdoing.
 
@@ -192,6 +192,22 @@ Once verified records, exact row and page citations, SHA-256 fingerprints, and a
 
 **Build a 2-page case brief per verified finding:** Before sharing anything, run `scripts/build_case_brief.py` on a JSON summary of checked facts (see `examples/sample_case_input.json`). Pick an audience mode — `general`, `reporter`, `auditor`, or `public_comment` (a 3-minute speaking script). It creates a clean, printable 2-page HTML or PDF brief with the headline dollar amount, a bold factual hook, a 3-sentence summary, a timeline, a compact receipts table with 8-character hash previews, neutral questions, and zero hidden author metadata.
 
+**On-demand Master Findings Roll-Up of all cases found so far:** When the user asks to see everything found so far, such as "sum up all our cases" or "give me a master list of everything suspicious we found," build one easy-to-navigate document that covers all suspicious cases found to date. This is different from the 2-page case brief above, which covers one finished case.
+Template: https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md
+Site copy: https://taxdollarwatch.com/kit/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md
+Ask, or work out from what the user said, how they plan to use the document, and lay out the same checked findings in one of four formats. If they do not say, use the first:
+1. Master Index (default, personal review): a quick-jump table of contents, a ranked summary table, and plain-English case sections with exact sources, confirmed facts set apart from open questions, and lawful next steps.
+2. Journalist / Press Packet: leads with the strongest public-interest findings and dollar amounts, a short timeline, a 5-minute fact-check list of sources, and neutral questions for officials. Strictly factual, with no accusations.
+3. Attorney / Oversight Referral Packet: evidence first, with records listed in date order, exact contract, parcel, invoice, and rule references, a list of saved files with their SHA-256 fingerprints, and confirmed items kept apart from unverified ones. No legal conclusions.
+4. Public Meeting Packet (city council, county commission, or school board): short spoken talking points for a 2 to 3 minute public-comment slot, 3 to 5 clear questions for the public record, and a printable handout with easy-to-scan sources for board members and residents.
+The main purpose is to give the user a quick way to hand off everything found so far to someone else, such as a journalist, an attorney, an auditor, or the people at a public meeting. Adapt not just the wording and layout, but also the tables, any clear charts or timelines that help, and the export file type to fit the recipient:
+- Master Index (personal review): a navigable Markdown or HTML page, or a PDF, with the quick-jump table of contents and ranked summary table, plus an optional CSV spreadsheet of all cases.
+- Journalist / Press Packet: an easy-to-scan PDF or Markdown brief, plus a clean CSV spreadsheet of the raw numbers and dates, plus a simple comparison chart or timeline picture for 5-minute fact-checking.
+- Attorney / Oversight Referral Packet: a structured PDF or Markdown document, plus record tables in date order, plus an exhibit index as a CSV spreadsheet or folder with file paths and SHA-256 fingerprints, with no legal conclusions.
+- Public Meeting / City Council & County Commission Packet: a clean, printable 1 to 2 page PDF or HTML handout with an easy-to-scan table or one simple visual chart, plus 2 to 3 minutes of spoken talking points and 3 to 5 concrete questions for the public record.
+Put human readability first: write in plain everyday English with a clean, easy-to-scan layout, keep paragraphs to 2 or 3 sentences at most, avoid walls of text, and use no government, legal, or accounting jargon. Design it so a busy reader, whether a reporter, council member, attorney, or neighbor, can grasp every case and check the original sources in minutes.
+In every format, use only public records, cite the date, ID, and page for every number, never accuse anyone of a crime or fraud, and leave out personal contact details. The user decides whether and with whom to share it.
+
 **Staying anonymous:** Before sending any file, strip hidden author metadata (like your name) from PDF and Excel files, use only a neutral email or alias, and let the original government records speak for themselves.
 
 ## 6. Keeping Your Audit Kit Up to Date
@@ -235,6 +251,10 @@ https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip
 
 Templates for people:
 https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates
+
+On-demand Master Findings Roll-Up template (all cases, 4 formats):
+https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md
+https://taxdollarwatch.com/kit/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md
 
 ## 8. Copy-and-Paste Message for Your AI
 

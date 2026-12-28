@@ -28,7 +28,7 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
    ```
 2. **Read [`PLAYBOOK.md`](./PLAYBOOK.md)** for the full six-step order of operations, multi-agent roster blueprint, workspace layout, and county launch checklist.
 3. **Review [`CASE_STUDIES.md`](./CASE_STUDIES.md)** for five anonymized, jurisdiction-scrubbed audit patterns that show what local-government anomalies look like in real records and how to verify them safely.
-4. **Use the Templates (`templates/`)** to run your free-first sweep (`free_first_checklist.md`) and draft narrow, fee-capped public-records requests (`surgical_records_request_template.md`).
+4. **Use the Templates (`templates/`)** to run your free-first sweep (`free_first_checklist.md`) and draft narrow, fee-capped public-records requests (`surgical_records_request_template.md`). When the user asks to see everything found so far, use `MASTER_FINDINGS_ROLLUP_TEMPLATE.md` to build one easy-to-navigate roll-up of all suspicious cases, in one of four formats (Master Index, Journalist / Press Packet, Attorney / Oversight Referral Packet, or Public Meeting Packet). Its main purpose is a quick handoff of everything found so far to someone else, so the AI also picks the tables, simple charts or timelines, and export file type (Markdown, HTML, PDF, or CSV) that fit the recipient. Keep it easy for a busy person to digest: plain everyday English, a clean easy-to-scan layout, short paragraphs of 2 or 3 sentences, no walls of text, and no jargon.
 5. **Load the Reusable Skills (`skills/`)** into your AI agent environment (each is MIT-licensed and tool-agnostic):
    - [`skills/source-verification/SKILL.md`](./skills/source-verification/SKILL.md) — Verify primary documents, dates, URLs, and provenance before citing any claim.
    - [`skills/reproducible-data-analysis/SKILL.md`](./skills/reproducible-data-analysis/SKILL.md) — Acquire, clean, join, and assert public datasets with deterministic scripts.
@@ -36,7 +36,7 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
 6. **Initialize Your Local Workspace:** Create an isolated working directory for your county (`data/`, `analysis/`, `scripts/`, `notes/`, `board.md`, `decisions.md`, `submissions_log.md`) and start at **Step 1** of `PLAYBOOK.md`.
 - **Timestamp Your Evidence (`docs/PROOF_OF_EXISTENCE.md`):** Learn how to create free, tamper-proof Bitcoin-anchored SHA-256 timestamps with [OpenTimestamps](https://opentimestamps.org) (zero wallet, zero personal data on-chain) and why permanent storage (IPFS/Arweave) carries strict takedown and privacy risks.
 
-## Repository Structure (30 Files)
+## Repository Structure (31 Files)
 ```text
 local-gov-audit-kit/
 ├── README.md                                        # Overview, quickstart, and kit structure
@@ -73,12 +73,13 @@ local-gov-audit-kit/
 │   └── source-verification/SKILL.md                 # Primary-source verification protocol
 ├── templates/
 │   ├── free_first_checklist.md                      # Pre-FOIA free public-data & ordinance checklist
-│   └── surgical_records_request_template.md         # Narrow 1–3 document fee-capped request template
+│   ├── surgical_records_request_template.md         # Narrow 1–3 document fee-capped request template
+│   └── MASTER_FINDINGS_ROLLUP_TEMPLATE.md           # On-demand roll-up of all cases found so far (4 formats)
 └── tests/
     └── test_kit.py                                  # Automated verification test suite for the kit
 ```
 
-Website mirror files (not part of the 30-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
+Website mirror files (not part of the 31-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
 
 ## Defamation & Legal Hygiene
 This kit is strictly for **documenting verifiable public facts** from official government records. Always separate what primary records show from legal conclusions, never allege criminal intent or guilt, and verify every figure against original files before sharing or publishing.

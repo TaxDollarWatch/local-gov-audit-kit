@@ -27,7 +27,7 @@ This creates a `mirror-dist/` folder containing the complete website:
 | `ai/index.html`, `ai.txt`, `llms.txt` | Plain, AI-friendly versions of the playbook |
 | `human-templates/`, `methodology/`, `version.json` | Templates, methodology, and version info |
 | `robots.txt`, `sitemap.xml`, `_redirects` | Search-engine and hosting helper files |
-| `kit/` + `kit/manifest.json` | Plain copies of the 30 kit files, plus a manifest with the SHA-256 hash and size of every kit file and of the `.zip` |
+| `kit/` + `kit/manifest.json` | Plain copies of the 31 kit files, plus a manifest with the SHA-256 hash and size of every kit file and of the `.zip` |
 | `downloads/local-gov-audit-kit.zip` | A freshly built, deterministic download of the kit |
 | `.nojekyll` | Tells GitHub Pages to serve every file as-is |
 
