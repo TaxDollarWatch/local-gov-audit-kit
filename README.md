@@ -36,7 +36,7 @@ Built by **TaxDollarWatch** to make public-records oversight repeatable in any U
 6. **Initialize Your Local Workspace:** Create an isolated working directory for your county (`data/`, `analysis/`, `scripts/`, `notes/`, `board.md`, `decisions.md`, `submissions_log.md`) and start at **Step 1** of `PLAYBOOK.md`.
 - **Timestamp Your Evidence (`docs/PROOF_OF_EXISTENCE.md`):** Learn how to create free, tamper-proof Bitcoin-anchored SHA-256 timestamps with [OpenTimestamps](https://opentimestamps.org) (zero wallet, zero personal data on-chain) and why permanent storage (IPFS/Arweave) carries strict takedown and privacy risks.
 
-## Repository Structure (31 Files)
+## Repository Structure (33 Files)
 ```text
 local-gov-audit-kit/
 ├── README.md                                        # Overview, quickstart, and kit structure
@@ -74,12 +74,14 @@ local-gov-audit-kit/
 ├── templates/
 │   ├── free_first_checklist.md                      # Pre-FOIA free public-data & ordinance checklist
 │   ├── surgical_records_request_template.md         # Narrow 1–3 document fee-capped request template
-│   └── MASTER_FINDINGS_ROLLUP_TEMPLATE.md           # On-demand roll-up of all cases found so far (4 formats)
+│   ├── MASTER_FINDINGS_ROLLUP_TEMPLATE.md           # On-demand roll-up of all cases found so far (4 formats)
+│   ├── records_request_tracker.md                   # Records-request tracker, deadline math, and follow-up letters
+│   └── county_starter_map.md                        # What is usually online vs. needs a request, and separate authorities
 └── tests/
     └── test_kit.py                                  # Automated verification test suite for the kit
 ```
 
-Website mirror files (not part of the 31-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
+Website mirror files (not part of the 33-file kit download): [`site/`](./site) holds the static website, [`scripts/build_site_mirror.py`](./scripts/build_site_mirror.py) builds a deployable copy, and [`MIRRORING.md`](./MIRRORING.md) explains how to host it.
 
 ## Defamation & Legal Hygiene
 This kit is strictly for **documenting verifiable public facts** from official government records. Always separate what primary records show from legal conclusions, never allege criminal intent or guilt, and verify every figure against original files before sharing or publishing.

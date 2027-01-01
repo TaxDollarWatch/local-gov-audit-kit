@@ -21,7 +21,7 @@
 ## Pattern 2 — $8.38M for a Parking Lot Valued at $1.60M, While 7 Public Properties ($3.12M) Went to the Same Developer
 
 - **What Appeared in the Data:**  
-  After a closed-door vote whose public meeting notes listed no purchase price, a county paid **$8.38M (5.24× its $1.60M county tax value)** for a less-than-1-acre asphalt parking lot. Live property deed records verified same-day **$0** transfers on **2 of 7** checked public properties to companies tied to the same developer, while annual county property records show the other **5** properties (**$3.12M** combined tax value across all 7) also moved to that developer's companies between 2024 and 2025.
+  A county paid $8.38M for a less-than-1-acre asphalt parking lot. That is 5.24 times its $1.60M county tax value. The vote was behind closed doors, and the public meeting notes listed no purchase price. Of 7 public properties, we checked the deed records for 2. Both went to companies tied to the same developer. Both were signed over for $0 on the exact same day. Annual county property records show the other 5 also moved to that developer's companies between 2024 and 2025. But their deeds have not been checked yet. All 7 properties have a total value of $3.12M.
 - **How to Verify Before Drawing Conclusions:**  
   1. Pull the live county property-tax records and deed history (not just an older county map snapshot) for both the purchased parking lot and all 7 transferred public properties.
   2. Read the public meeting notes, closed-session notices, and any development agreement to see whether the transfers were part of a documented land swap, joint-development offset, or public-infrastructure commitment.

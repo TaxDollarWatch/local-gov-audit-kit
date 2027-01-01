@@ -272,6 +272,32 @@
 <li><strong>Plan for that budget.</strong> Build the request plan that gets the most for that amount. Start with the cheapest and most specific documents, such as a named contract, a list of bills (invoices), or a list of payments (check register) for a set period. Add broad email searches only if the budget allows. Limit each one to named people, a short date range, and exact search words.</li>
 <li><strong>Keep it small by default.</strong> Keep requests narrow and cheap unless the user says they have a large budget.</li>
 </ol>
+<h3>Six more checks before you flag, request, or publish</h3>
+<ol>
+<li><strong>Confirm on the live source before flagging.</strong> Before you call anything a flag, check the live source. Look up appraisals (the county's value for a property) on the live assessor site, not a saved map snapshot. Add up sums again from the original documents. Check deeds in the live deed records.</li>
+<li><strong>Use backup steps when portals fail.</strong>
+<ul>
+<li><strong>Blocked sites:</strong> If a site is blocked or shows an error such as 403 (access denied), save the exact link. Then try the agency's other public pages, or plan a narrow records request.</li>
+<li><strong>Missing indexes:</strong> If a search index is missing, compare the search results with the full list of posted files, and note what the search left out.</li>
+<li><strong>Scanned PDFs:</strong> If a PDF is a scan, use text recognition (OCR, which turns a picture of a page into text). A few pages take minutes. Hundreds of pages can take hours, so sort the files first and read the pages that matter.</li>
+<li><strong>Garbled PDFs:</strong> If the text looks garbled, compare other versions of the same report before you rely on it.</li>
+<li><strong>Viewer won't display:</strong> If a viewer won't show a public file, try the download button or another reader. If the file needs a login or password, don't try to get around it; ask the records office for it.</li>
+<li><strong>Rate limits:</strong> If a site limits how fast you can load pages, go slow and be polite. Wait between requests.</li>
+<li><strong>Forms that ask for personal details:</strong> Does a web form demand a name, address, or phone number? If so, use the agency's records email instead. Do this only if state law and agency rules allow requests by email.</li>
+</ul></li>
+<li><strong>Track every records request.</strong> Keep one tracker for every request. Count each deadline in business days, and skip weekends and official holidays. Late December is often slow, so do not treat a holiday delay as a refusal. Watch for portals that change the date of a request or close it as a duplicate. Send one request per submission, and give each request a clear, different title. The tracker and polite letters for follow-up, missed deadlines, reopening, and escalation are in <code>templates/records_request_tracker.md</code> (<a href="https://taxdollarwatch.com/kit/templates/records_request_tracker.md">kit copy</a>).</li>
+<li><strong>Map the county before you start.</strong> List what is usually online and what usually needs a request. Also check the separate authorities. These are the development authority, housing authority, hospital authority, library board, urban redevelopment agency, school district, board of health, and water and sewer authority. Their audits and minutes are often on their own websites, in the county board packet, or at the state audit office. If a county has no public checkbook or purchasing-card (P-Card) log, use budgets, audits, meeting packets, and bid awards first, then request the missing payment list. See <code>templates/county_starter_map.md</code> (<a href="https://taxdollarwatch.com/kit/templates/county_starter_map.md">kit copy</a>).</li>
+<li><strong>Run the new screens.</strong> A match is a lead to check, not proof of wrongdoing.
+<ul>
+<li>Add up the line items on a card statement and compare that sum with the printed total.</li>
+<li>Compare the true change-order percent with the percent written on its label, including the running total of all change orders.</li>
+<li>Follow a land vote in a closed session to the deed, and then to the appraisal.</li>
+<li>Look at each tax-increment or incentive district. Such a district is often called a TAD or a TIF. TAD means tax allocation district. TIF means tax increment financing. Compare it with parcel sales. Do the same for any other incentive.</li>
+<li>A name match on the SAM.gov exclusion list (the federal list of banned contractors) can be a different person or company with the same name. Confirm it with other identifiers, such as a unique entity ID, a tax ID, or an address. Never assume the match is the same party.</li>
+<li>Verify current law. Check the official state legislature or state code site, not a copy posted by a county, which can be outdated.</li>
+</ul></li>
+<li><strong>Check claim accuracy before publishing.</strong> Say whether something was filed, or only offered. If you checked only some items, say "X of Y checked." Do not say all items were checked. Use the correct tense and neutral wording. In a roll-up, if some records are still outstanding, say the finding is partial. Label a timing overlap, such as a donation near a contract, as "Questions to Verify," never as an allegation.</li>
+</ol>
 <h3>Core spending and vendor checks</h3>
 <p>Start every payment ledger sweep with these seven baseline checks (see Section 8 for ready-to-run Python scripts):</p>
 <ul>
@@ -457,6 +483,8 @@
 <li>Optional offline ZIP copy (not required to start): <a href="https://taxdollarwatch.com/downloads/local-gov-audit-kit.zip">local-gov-audit-kit.zip</a></li>
 <li>Templates for people: <a href="https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates">https://github.com/TaxDollarWatch/local-gov-audit-kit/tree/main/templates</a></li>
 <li>On-demand Master Findings Roll-Up template (all cases, 4 formats): <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md">templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md</a> (site copy: <a href="/kit/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md">/kit/templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md</a>)</li>
+<li>Records-request tracker and letter templates: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/templates/records_request_tracker.md">templates/records_request_tracker.md</a> (site copy: <a href="https://taxdollarwatch.com/kit/templates/records_request_tracker.md">kit copy</a>)</li>
+<li>County starter map: <a href="https://raw.githubusercontent.com/TaxDollarWatch/local-gov-audit-kit/main/templates/county_starter_map.md">templates/county_starter_map.md</a> (site copy: <a href="https://taxdollarwatch.com/kit/templates/county_starter_map.md">kit copy</a>)</li>
 </ul>
         </div>
       </details>
@@ -472,7 +500,7 @@
       <div class="footer-inner">
         <p class="footer-brand">
           <span class="footer-name">TaxDollarWatch</span>
-          <span class="footer-license">v1.5.3 · MIT License · © 2026 TaxDollarWatch</span>
+          <span class="footer-license">v1.6.0 · MIT License · © 2026 TaxDollarWatch</span>
         </p>
         <nav class="footer-links" aria-label="Footer">
           <a href="mailto:hello@taxdollarwatch.com">hello@taxdollarwatch.com</a>

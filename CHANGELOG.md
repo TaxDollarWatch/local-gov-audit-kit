@@ -5,6 +5,16 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.6.0] — 2026-12-31
+### Added
+- **Six More Checks:** Confirm on the live source before flagging; backup steps when portals fail; a records-request tracker; a county starter map; new screens; and a claim-accuracy check before publishing. Added to /ai/, /ai.txt, /llms.txt, PLAYBOOK.md, the kit checklist, and the copies written for people.
+- **Records Request Tracker:** templates/records_request_tracker.md has a tracker, business-day deadline math, portal tips, and polite follow-up, missed-deadline, reopen, and escalation letters.
+- **County Starter Map:** templates/county_starter_map.md lists what is usually online vs. what usually needs a request, the separate authorities to check, and a plan for counties with no public checkbook or P-Card log.
+- **Roll-Up Guidance:** templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md explains partial findings while records are outstanding and labels timing overlaps as "Questions to Verify".
+### Changed
+- **Case Study Pattern 2:** Says only 2 of the 7 deeds were checked. The other 5 moved per annual property records, but their deeds have not been checked yet.
+- **Version Stamp:** Bumped the site footer, /ai.txt, /llms.txt, and version.json to 1.6.0 (2026-12-31). The kit download now holds 33 files.
+
 ## [1.5.3] — 2026-12-31
 ### Changed
 - **Budget First:** The AI goes through all free public records first. It then explains that some other records may cost money and asks how much the user wants to spend. It plans narrow, low-cost requests that fit that budget. This applies to /ai/, /ai.txt, /llms.txt, the kit's playbook and request templates, and the copies written for people.

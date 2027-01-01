@@ -249,6 +249,12 @@ Put human readability first: in all four formats, target an **11th-grade reading
 - Keep exact record IDs out of the story. Put parcel numbers (the county's ID for a piece of land), contract numbers, invoice numbers, and filing IDs in each case's dedicated **"How to Verify"** block. Include the original document title, date, page, and public link or saved file there. If the story needs a source marker, use only a short reference such as S1.1.
 - Apply these rules to all four modes, including the attorney packet. Keep every exact citation; only move it out of the narrative.
 
+## Partial Findings and Timing Overlaps
+
+- **Partial findings.** If some records are still outstanding, say the finding is partial. Say which records are still missing, and do not describe a partial finding as final.
+- **How many items were checked.** If only some items were checked, say "X of Y checked." Say whether something was filed, or only offered. Use the correct tense and neutral wording.
+- **Timing overlaps.** Label a timing overlap, such as a donation near a contract, as **"Questions to Verify"**, never as an allegation.
+
 ## Final Check Before Handing It Over
 
 - [ ] Every `[BRACKET]` and `[EXAMPLE]` has been replaced or removed.
