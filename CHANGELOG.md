@@ -5,6 +5,11 @@ Citizen AIs can check `https://taxdollarwatch.com/version.json` periodically to 
 
 ---
 
+## [1.5.3] — 2026-12-31
+### Changed
+- **Budget First:** The AI goes through all free public records first. It then explains that some other records may cost money and asks how much the user wants to spend. It plans narrow, low-cost requests that fit that budget. This applies to /ai/, /ai.txt, /llms.txt, the kit's playbook and request templates, and the copies written for people.
+- **Version Stamp:** Bumped the site footer, /ai.txt, /llms.txt, and version.json to 1.5.3 (2026-12-31).
+
 ## [1.5.2] — 2026-12-28
 ### Changed
 - **One Baseline for All Four Formats:** The Journalist / Press Packet now sets the exact content and order for every Master Findings Roll-Up: (1) a calm **"About this packet"** intro, (2) **Records Reviewed**, (3) **Flagged for Closer Review**, showing the exact flagged dollar total with each dollar counted once and 2 or 3 verified standout facts, (4) the **"Leads, not accusations"** disclaimer, (5) a **clickable case list** sorted highest to lowest by dollar amount, with no arbitrary limit on cases, and (6) **straight into Cases 1…N**, with one airy page per case, a **"How to Verify"** box, and **"↑ Back to Contents"**.

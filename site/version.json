@@ -1,7 +1,8 @@
 {
-  "version": "1.5.2",
-  "updated_at": "2026-12-28",
+  "version": "1.5.3",
+  "updated_at": "2026-12-31",
   "highlights": [
+    "v1.5.3 — Ask about the budget before requesting records. The AI first goes through all free public records, explains that some other records may cost money, asks how much the user wants to spend, and plans narrow, low-cost requests to fit that budget.",
     "v1.5.2 — One Clean Layout for Every Findings Packet: the Journalist / Press Packet sets the baseline for all four formats, in this order: (1) a calm \"About this packet\" intro, (2) Records Reviewed, (3) Flagged for Closer Review with the exact flagged dollar total and standout facts, (4) \"Leads, not accusations\", (5) a clickable case list sorted highest to lowest by dollar amount with no arbitrary case limit, and (6) straight into Cases 1…N, one page per case with \"How to Verify\" and \"↑ Back to Contents\"; only the emphasis inside each case card changes for residents, reporters, attorneys, or public meetings",
     "v1.5.1 — Easier-to-Read Roll-Up: all four formats target an 11th-grade reading level with short, active sentences and everyday words, explain technical, statistical, legal, and accounting terms in plain English, and put exact record IDs in a separate \"How to Verify\" citation block",
     "On-Demand Master Findings Roll-Up Document: templates/MASTER_FINDINGS_ROLLUP_TEMPLATE.md builds one easy-to-navigate document summing up all suspicious cases found so far whenever the user asks, with a quick-jump table of contents, cases sorted highest to lowest by dollar amount, plain-English case sections with exact primary-source citations, confirmed facts vs. open questions, and lawful next steps; different from the single-case 2-page Case Brief Builder",

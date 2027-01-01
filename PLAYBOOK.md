@@ -94,6 +94,7 @@ Separate **production** from **verification**. Every report, CSV, and public-rec
 
 ### Step 5 — Surgical 1–3 Document Public-Records Requests Under Fee Caps
 Only after Steps 2–4 isolate concrete, unanswered questions, file narrow Open Records / FOIA requests:
+- **Ask the user's budget first.** Follow the budget steps in [`templates/surgical_records_request_template.md`](./templates/surgical_records_request_template.md) before writing any request. Ask the user how much they want to spend, and plan to fit that amount.
 - **Start With Structured Exports:** If not already posted online, request 2–3 years of AP Check Registers and P-Card Transaction Logs in native CSV/Excel format first—these are usually cheap and unlock dozens of downstream checks.
 - **Keep Follow-Up Requests Surgical:** Ask for **1–3 specific documents** per request (e.g., a named lease agreement, a specific change-order memo, or a liquidated-damages release) with exact dates, contract numbers, and dollar figures so agencies cannot justify broad search/redaction fees.
 - **Set a Hard Fee Cap & Budget:** State a modest auto-approval fee cap (e.g., `$25` per request) and track a strict total project FOIA budget at a patient, paced cadence. Never approve a surprise multi-hundred-dollar estimate without first narrowing the request.

@@ -14,6 +14,16 @@ When you ask for "all emails and contracts from the last five years," local offi
 
 ---
 
+## Ask about the budget before requesting records
+
+1. **Start with all free records.** First, go through **all** free public records, such as online records sites, posted budgets, meeting minutes, online checkbooks, and audits.
+2. **Then explain the choice.** Only after that, tell the user in plain words: "A lot of public records are free. You can ask for more, but offices may charge to find and copy them."
+3. **Ask about the budget.** Ask the user: "How much do you want to spend? For example, $0, $25, $100, or more." Wait for the answer.
+4. **Plan for that budget.** Build the request plan that gets the most for that amount. Start with the cheapest and most specific documents, such as a named contract, a list of bills (invoices), or a list of payments (check register) for a set period. Add broad email searches only if the budget allows. Limit each one to named people, a short date range, and exact search words.
+5. **Keep it small by default.** Keep requests narrow and cheap unless the user says they have a large budget.
+
+---
+
 ## Copy-and-Paste Request Letter
 
 > **Subject:** Public Records Request — [Short Topic, e.g., Road Contract #2026-041]

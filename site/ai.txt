@@ -1,6 +1,6 @@
 # TaxDollarWatch Free-First Citizen Audit Playbook
 
-Version: 1.5.2 (Updated 2026-12-28)
+Version: 1.5.3 (Updated 2026-12-31)
 
 Plain-text instructions for AI assistants — and for anyone who wants the same playbook without a web browser. Every check uses lawful public records. A red flag is always a lead to verify against the original record, never proof of wrongdoing.
 
@@ -55,6 +55,14 @@ This method works for any U.S. town, city, county, school district, or local aut
 5. **Run the checks below and cite everything.** Only analyze records you can actually read. Cite the exact file, row, page, date, and dollar amount for every item.
 6. **Verify against the source.** Have the user check each cited fact against the original public document.
 7. **Request only what is still missing.** If a specific record is not online, draft a narrow request for 1 to 3 named documents. Ask for electronic delivery and set a written fee cap, such as $25.
+
+### Ask about the budget before requesting records
+
+1. **Start with all free records.** First, go through **all** free public records, such as online records sites, posted budgets, meeting minutes, online checkbooks, and audits.
+2. **Then explain the choice.** Only after that, tell the user in plain words: "A lot of public records are free. You can ask for more, but offices may charge to find and copy them."
+3. **Ask about the budget.** Ask the user: "How much do you want to spend? For example, $0, $25, $100, or more." Wait for the answer.
+4. **Plan for that budget.** Build the request plan that gets the most for that amount. Start with the cheapest and most specific documents, such as a named contract, a list of bills (invoices), or a list of payments (check register) for a set period. Add broad email searches only if the budget allows. Limit each one to named people, a short date range, and exact search words.
+5. **Keep it small by default.** Keep requests narrow and cheap unless the user says they have a large budget.
 
 ### Core spending and vendor checks
 

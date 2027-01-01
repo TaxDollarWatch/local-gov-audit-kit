@@ -42,3 +42,5 @@ Once you finish this checklist, list only the **specific primary documents** tha
 - An unpublished internal P-Card manual or departmental policy.
 
 Then use [`surgical_records_request_template.md`](./surgical_records_request_template.md) to request those 1–3 exact records electronically with a written `$25.00` fee-estimate cap.
+
+Before drafting any request, follow the budget steps in [`surgical_records_request_template.md`](./surgical_records_request_template.md). Ask the user what they want to spend, and set the fee cap to fit that amount.

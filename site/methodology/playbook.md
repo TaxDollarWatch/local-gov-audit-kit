@@ -109,6 +109,14 @@ File a narrow open-records or FOIA request only after Steps 2 through 4 have iso
 - **Set a fee cap and a project budget.** State a modest fee that you will approve without a further question, such as `$25` per request, and track a firm total budget for records requests. Work at a steady pace. Never approve a surprise estimate of several hundred dollars before you narrow the request.
 - **Track legal deadlines.** Keep one log, `submissions_log.md`, with ticket numbers, submission dates, legal response deadlines, fee quotes, and the paths of the files you receive. Depending on state law, the response window is often 3 to 5 business days.
 
+### Ask about the budget before requesting records
+
+1. **Start with all free records.** First, go through **all** free public records, such as online records sites, posted budgets, meeting minutes, online checkbooks, and audits.
+2. **Then explain the choice.** Only after that, tell the user in plain words: "A lot of public records are free. You can ask for more, but offices may charge to find and copy them."
+3. **Ask about the budget.** Ask the user: "How much do you want to spend? For example, $0, $25, $100, or more." Wait for the answer.
+4. **Plan for that budget.** Build the request plan that gets the most for that amount. Start with the cheapest and most specific documents, such as a named contract, a list of bills (invoices), or a list of payments (check register) for a set period. Add broad email searches only if the budget allows. Limit each one to named people, a short date range, and exact search words.
+5. **Keep it small by default.** Keep requests narrow and cheap unless the user says they have a large budget.
+
 ## Step 6 — Decide what to do with verified evidence
 
 The human operator always has the final say, and once the review step confirms a set of findings, the AI's job is to lock a permanent evidence packet and then stop. That packet contains the archived government records, exact file paths, row and page numbers, dates, dollar amounts, SHA-256 hashes, and a plain chronological timeline with no legal accusations. The AI never contacts an agency, a reporter, or a public platform on its own, and it presents this menu and waits for your decision.

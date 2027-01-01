@@ -37,3 +37,11 @@ Before you ever pay for a public records request, check what is already posted o
 As you go through this list, write down only the **1 to 3 specific documents** you could not find online — for example, a signed contract, a single change-order approval memo, or one year of the public checkbook spreadsheet.
 
 Then use the **Fill-in-the-Blank Public Records Request Letter** (`surgical_records_request_template.md`) to ask for just those exact items electronically with a written **$25 fee cap**.
+
+## Ask about the budget before requesting records
+
+1. **Start with all free records.** First, go through **all** free public records, such as online records sites, posted budgets, meeting minutes, online checkbooks, and audits.
+2. **Then explain the choice.** Only after that, tell the user in plain words: "A lot of public records are free. You can ask for more, but offices may charge to find and copy them."
+3. **Ask about the budget.** Ask the user: "How much do you want to spend? For example, $0, $25, $100, or more." Wait for the answer.
+4. **Plan for that budget.** Build the request plan that gets the most for that amount. Start with the cheapest and most specific documents, such as a named contract, a list of bills (invoices), or a list of payments (check register) for a set period. Add broad email searches only if the budget allows. Limit each one to named people, a short date range, and exact search words.
+5. **Keep it small by default.** Keep requests narrow and cheap unless the user says they have a large budget.
